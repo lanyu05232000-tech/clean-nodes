@@ -1,0 +1,996 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+proxies:
+- name: 'VLESS组  机房 vless 94ms #001'
+  network: ws
+  port: 443
+  server: passgertuntls04.passershopir9803.top
+  servername: passgerdir02.passershopir9803.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: a049f3d8-e46c-48ce-9dfc-f90aeb2b60a0
+- name: 'VLESS组 美国Newark 机房 vless 95ms #002'
+  type: vless
+  network: ws
+  server: 172.67.143.24
+  port: 443
+  uuid: 69818a96-0c2b-42fb-b978-27ff5faab87c
+  servername: wislore2.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: wislore2.kdns.fr
+    path: /vless
+- name: 'VLESS组 德国Frankfurt am Main 机房 vless 95ms #003'
+  type: vless
+  network: tcp
+  server: 109.120.177.84
+  port: 443
+  uuid: ba9ddd0d-5ffd-4d40-b76d-df32ecb092a1
+  servername: decdn7.suio.me
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: 'VLESS组  机房 vless 96ms #004'
+  type: vless
+  network: ws
+  server: vip.black-tuunel.shop
+  port: 443
+  uuid: b37f0ada-79ea-4bf6-9bfd-858e8ff7e6c4
+  servername: vip.black-tuunel.shop
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: vip.black-tuunel.shop
+    path: /Black-tunnel
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 'VLESS组 RussiaMoscow 机房 vless 98ms #005'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: FH7eGHkZqQDyIlj7IZXUR9YWFPB6g9C-fr9OFxX4lxE
+    short-id: 2d2827cae1afe6fb
+  server: 176.108.240.45
+  servername: sbmicro226.grizpliz.am
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+- name: 'VLESS组 德国Marktredwitz 机房 vless 98ms #006'
+  type: vless
+  network: ws
+  server: 81.95.4.189
+  port: 443
+  uuid: b585dc5e-55bf-4a8b-913a-27c9ccac05c3
+  servername: bab-6.site
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: ''
+  ws-opts:
+    headers:
+      Host: bab-6.site
+    path: /vws/
+- name: 'VLESS组 德国Frankfurt 机房 vless 98ms #007'
+  type: vless
+  network: tcp
+  server: 3.126.31.60
+  port: 443
+  uuid: fa12c1f5-24be-4119-8506-aad16f3bcd35
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 'VLESS组 The NetherlandsAmsterdam 机房 vless 99ms #008'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8
+    short-id: ''
+  server: 50.7.176.65
+  servername: smart2.khinikadze.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
+- name: 'VLESS组 美国Chicago 机房 vless 99ms #009'
+  type: vless
+  network: xhttp
+  server: 146.75.57.111
+  port: 443
+  uuid: 0632a4e7-d55a-4d17-a47b-9958b471be90
+  servername: cdn.akamai.steamstatic.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+- name: 'VLESS组  机房 vless 100ms #010'
+  type: vless
+  network: ws
+  server: python-graysongon.wasmer.app
+  port: 443
+  uuid: 7bd180e8-1142-4387-93f5-03e8d750a896
+  servername: python-graysongon.wasmer.app
+  tls: true
+  udp: true
+  encryption: none
+  xudp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: python-graysongon.wasmer.app
+      User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
+        Slackware/Chrome/12.0.742.100 Safari/534.30
+    path: /7bd180e8
+- name: 'VLESS组  机房 vless 102ms #011'
+  type: vless
+  network: ws
+  server: multipanel-production-f5dd.up.railway.app
+  port: 443
+  uuid: 24ea8ecb-83ee-d74c-60f0-6ba19b174bd9
+  servername: multipanel-production-f5dd.up.railway.app
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: multipanel-production-f5dd.up.railway.app
+    path: /ws/24ea8ecb-83ee-d74c-60f0-6ba19b174bd9
+- name: 'VLESS组 德国Frankfurt Am Main 机房 vless 107ms #012'
+  type: vless
+  network: ws
+  server: 178.22.26.54
+  port: 443
+  uuid: 659a9075-d5ab-4fd2-bf34-b37043fae832
+  servername: nbhhh.mrcool.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: nbhhh.mrcool.kdns.fr
+    path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
+- name: 'VLESS组  机房 vless 107ms #013'
+  type: vless
+  network: ws
+  server: subgift3.gcorecdn.com
+  port: 443
+  uuid: 06874d4d-8eaa-4b85-9206-2bd972621b0c
+  servername: subgift3.gcorecdn.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: subgift3.gcorecdn.com
+    path: /t.me-SubGift
+- client-fingerprint: firefox
+  name: 'VLESS组 香港Hong Kong 家宽 vless 122ms #014'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
+    short-id: 392a64e80208ccbf
+  server: 82.24.145.123
+  servername: ac41bet.lt1.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
+- name: 'VLESS组 美国Chicago 机房 vless 123ms #015'
+  type: vless
+  network: ws
+  server: 146.75.57.238
+  port: 443
+  uuid: 69eb5502-0090-47be-a602-2c61c2074d93
+  servername: polandboijji.global.ssl.fastly.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: polandboijji.global.ssl.fastly.net
+- name: 'VLESS组 美国Newark 机房 vless 141ms #016'
+  type: vless
+  network: ws
+  server: 104.17.72.206
+  port: 443
+  uuid: 06ef598c-1555-4887-b3f9-08214a2f6792
+  servername: 2026.hhhhh.eu.org
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: 2026.hhhhh.eu.org
+    path: /222.167.202.31:7443
+- name: 'VLESS组 美国Los Angeles 机房 vless 142ms #017'
+  server: 172.235.32.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  tls: true
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 'VLESS组 日本Yokohama 机房 vless 143ms #018'
+  server: 43.170.8.95
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 'VLESS组 美国Newark 机房 vless 146ms #019'
+  type: vless
+  network: ws
+  server: 104.19.250.20
+  port: 443
+  uuid: 24d49ddd-67c1-4821-b5b9-f12107366978
+  servername: bahari.kiamobilepart.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: bahari.kiamobilepart.com
+    path: /api
+- name: 'VLESS组 法国Lauterbourg 机房 vless 151ms #020'
+  type: vless
+  network: ws
+  server: 169.58.143.21
+  port: 443
+  uuid: 25f3beef-a4b6-40bc-aa74-17a0f89f683c
+  servername: telegram.us
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: telegram.us
+    path: /
+- name: 'VLESS组 英国London 机房 vless 154ms #021'
+  type: vless
+  network: tcp
+  server: 13.40.188.81
+  port: 443
+  uuid: 7e6a38f4-7150-4eff-ae68-579852357ddb
+  skip-cert-verify: false
+  tls: false
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+- name: 'VLESS组  机房 vless 163ms #022'
+  network: ws
+  port: 443
+  server: leviko-de6039.shopingggg.ir
+  type: vless
+  udp: true
+  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+- name: 'VLESS组 美国Redwood City 机房 vless 164ms #023'
+  type: vless
+  network: ws
+  server: 199.181.197.1
+  port: 443
+  uuid: 12cb0a24-0438-4980-8617-9c93205895fa
+  servername: kakoolnews.hellowhatnow.workers.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  packet-encoding: xudp
+  encryption: none
+  ws-opts:
+    headers:
+      Host: kakoolnews.hellowhatnow.workers.dev
+    path: /
+- name: 'VLESS组 美国Newark 机房 vless 166ms #024'
+  type: vless
+  network: ws
+  server: 104.17.121.98
+  port: 443
+  uuid: 0ac0a6f0-d3f0-47f1-8de4-ce785e515a5c
+  servername: unnes.ac.id.yxls.eu.cc
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: unnes.ac.id.yxls.eu.cc
+    path: /ca-cl
+- name: 'VLESS组 RussiaSt Petersburg 家宽 vless 167ms #025'
+  type: vless
+  network: tcp
+  server: 212.41.28.104
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: akzvjfpucditncujua.fcloudservices.site
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: ''
+- name: 'VLESS组 美国Newark 机房 vless 171ms #026'
+  type: vless
+  network: ws
+  server: 172.67.74.177
+  port: 443
+  uuid: 99c5b713-dedf-4a10-8070-916ff3f49b0e
+  servername: fs.qicai99.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: fs.qicai99.com
+    path: /?---
+- name: 'VLESS组 PolandWarsaw 移动 vless 172ms #027'
+  server: 177.3.252.155
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6b8c81fc-a8a8-4888-b063-163b35eb93d5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rn.q1t.fun
+  skip-cert-verify: false
+- name: 'VLESS组  机房 vless 178ms #028'
+  type: vless
+  network: ws
+  server: wallweb-fae2.shipzo.tech
+  port: 443
+  uuid: 6b08d5f8-26dc-4188-9367-08383530a4a2
+  servername: wallweb-fae2.shipzo.tech
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: wallweb-fae2.shipzo.tech
+    path: /vless
+- name: 'VLESS组 英国London 家宽 vless 183ms #029'
+  type: vless
+  network: tcp
+  server: 85.234.114.53
+  port: 443
+  uuid: afcac633-0e1a-46c3-bef2-cc01cc0097c8
+  servername: r1.mizulina.top
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  xudp: true
+  encryption: none
+  packet-encoding: xudp
+- name: 'VLESS组 美国Redwood City 机房 vless 185ms #030'
+  type: vless
+  network: ws
+  server: 199.181.197.176
+  port: 443
+  uuid: AlfredConfig
+  servername: alfi.yas-nowin.ir
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: alfi.yas-nowin.ir
+    path: /?ed=2048
+- client-fingerprint: chrome
+  name: 'VLESS组  机房 vless 186ms #031'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
+    short-id: 392a64e80208ccbf
+  server: ac41bet.lt1.hopnode.icu
+  servername: ac41bet.lt1.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
+- name: 'VLESS组  机房 vless 187ms #032'
+  type: vless
+  network: ws
+  server: yx.l110.us.ci
+  port: 443
+  uuid: 99c5b713-dedf-4a10-8070-916ff3f49b0e
+  servername: fs.qicai99.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: fs.qicai99.com
+    path: /
+- name: 'VLESS组 美国San Francisco 机房 vless 187ms #033'
+  type: vless
+  network: xhttp
+  server: 216.24.57.1
+  port: 443
+  uuid: 9c654da5-6cbf-4bbb-ae53-2a17b3452570
+  servername: us-cdn.nexavps.com.tr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+- name: 'VLESS组 AustriaLangenzersdorf 机房 vless 188ms #034'
+  type: vless
+  network: ws
+  server: 193.219.97.198
+  port: 443
+  uuid: 99c5b713-dedf-4a10-8070-916ff3f49b0e
+  servername: fs.qicai99.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: fs.qicai99.com
+    path: /
+- name: 'VLESS组 IndiaPune 机房 vless 190ms #035'
+  type: vless
+  network: ws
+  server: 40.80.94.58
+  port: 443
+  uuid: 6b08d5f8-26dc-4188-9367-08383530a4a2
+  servername: wallweb-fae2.shipzo.tech
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: wallweb-fae2.shipzo.tech
+    path: /vless
+- name: 'VLESS组  机房 vless 191ms #036'
+  type: vless
+  network: ws
+  server: time.is
+  port: 443
+  uuid: 9bf5713f-3d65-b629-d5a5-11019ea57433
+  servername: a.v2boxerfree3.workers.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: a.v2boxerfree3.workers.dev
+    path: /v2
+- name: 'VLESS组 SerbiaBelgrade 机房 vless 192ms #037'
+  type: vless
+  network: ws
+  server: 45.130.125.66
+  port: 443
+  uuid: AlfredConfig
+  servername: alfi.yas-nowin.ir
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: alfi.yas-nowin.ir
+    path: /?ed=2048
+- name: 'VLESS组 美国Newark 机房 vless 193ms #038'
+  type: vless
+  network: ws
+  server: 104.17.107.134
+  port: 443
+  uuid: AlfredConfig
+  servername: alfi.yas-nowin.ir
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: alfi.yas-nowin.ir
+    path: /?ed=2048
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 'VLESS组  机房 vless 195ms #039'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+  server: tarakan.belka.tv
+  servername: tarakan.belka.tv
+  tls: true
+  type: vless
+  udp: true
+  uuid: ebc5fb17-d57c-40b0-8512-026328de3b94
+- name: 'VLESS组 美国San Francisco 机房 vless 195ms #040'
+  type: vless
+  network: ws
+  server: 69.46.46.117
+  port: 443
+  uuid: Default
+  servername: ezaccess1-slv-ezaccess1-c8e8.up.railway.app
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: ezaccess1-slv-ezaccess1-c8e8.up.railway.app
+    path: /ws/vless/Default?ed=2048
+- name: 'VLESS组 加拿大Toronto 机房 vless 196ms #041'
+  type: vless
+  network: ws
+  server: 173.245.49.16
+  port: 443
+  uuid: 615b457e-fb2a-4bb7-854b-99c0e2c16b2a
+  servername: sd.cbb.j3.ink
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: sd.cbb.j3.ink
+    max-early-data: 2560
+    path: /home/china
+- name: 'VLESS组  机房 vless 197ms #042'
+  type: vless
+  network: xhttp
+  server: holand.nexavps.ir
+  port: 443
+  uuid: 9c654da5-6cbf-4bbb-ae53-2a17b3452570
+  servername: holand.nexavps.ir.
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 'VLESS组 英国London 机房 vless 197ms #043'
+  type: vless
+  network: ws
+  server: 164.38.155.135
+  port: 443
+  uuid: AlfredConfig
+  servername: alfi.yas-nowin.ir
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: alfi.yas-nowin.ir
+    path: /?ed=2048
+- name: 'VLESS组  机房 vless 200ms #044'
+  type: vless
+  network: ws
+  server: rvg-g6qmnw.fly.dev
+  port: 443
+  uuid: 23fdf851-06e0-80d1-b19b-52e18a9667f4
+  servername: rvg-g6qmnw.fly.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: rvg-g6qmnw.fly.dev
+    path: /ws/23fdf851-06e0-80d1-b19b-52e18a9667f4
+- name: 'VLESS组 美国South Bend 机房 vless 202ms #045'
+  type: vless
+  network: ws
+  server: 159.246.55.251
+  port: 443
+  uuid: AlfredConfig
+  servername: alfi.yas-nowin.ir
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: alfi.yas-nowin.ir
+    path: /?ed=2048
+- name: 'VLESS组 美国Newark 机房 vless 210ms #046'
+  type: vless
+  network: ws
+  server: 104.19.229.21
+  port: 443
+  uuid: cc752a3e-1537-4e86-bb50-1b897bf7b33c
+  servername: cyylr.eu.cc
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: cyylr.eu.cc
+    path: /sg-melbi
+- name: 'VLESS组 加拿大Toronto 机房 vless 213ms #047'
+  network: ws
+  port: 443
+  server: 162.159.128.113
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: 'VLESS组 美国Charlotte 家宽 vless 216ms #048'
+  server: 82.148.230.250
+  port: 443
+  udp: true
+  type: vless
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 'VLESS组 美国Los Angeles 家宽 vless 219ms #049'
+  server: 38.76.150.25
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  servername: gateway.icloud.com
+  client-fingerprint: random
+- name: 'VLESS组 美国Newark 机房 vless 219ms #050'
+  type: vless
+  network: ws
+  server: 104.24.196.20
+  port: 443
+  uuid: 99c5b713-dedf-4a10-8070-916ff3f49b0e
+  servername: fs.qicai99.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: fs.qicai99.com
+    path: /?---
+- name: 'VLESS组  机房 vless 220ms #051'
+  type: vless
+  network: tcp
+  server: trt5.mobileemdad.top
+  port: 443
+  uuid: 054f4679-2dfe-4718-af5c-bcaf267f9eee
+  servername: trt5.mobileemdad.top
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 'VLESS组  机房 vless 222ms #052'
+  type: vless
+  network: xhttp
+  server: render.com
+  port: 443
+  uuid: 9c654da5-6cbf-4bbb-ae53-2a17b3452570
+  servername: uk-tunned.nexavps.ir
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 'VLESS组 英国Manchester 机房 vless 224ms #053'
+  type: vless
+  network: ws
+  server: 151.101.56.6
+  port: 443
+  uuid: cc3ec459-8d76-4066-ab4b-2614608f1afb
+  servername: c12.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: c12.com
+    path: /?TELEGRAM--KANAL--
+- name: 'VLESS组 法国Paris 家宽 vless 227ms #054'
+  network: tcp
+  port: 443
+  server: 45.80.215.8
+  servername: kuruish.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 'VLESS组 香港Hong Kong 机房 vless 227ms #055'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  server: 8.210.92.38
+  servername: www.ebay.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+- name: 'VLESS组 英国Canary Wharf 家宽 vless 230ms #056'
+  server: 185.212.62.17
+  port: 443
+  udp: true
+  type: vless
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  tls: true
+  servername: senflarelink-node-3g39sp.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-3g39sp.pages.dev
+- name: 'VLESS组 澳大利亚Sydney 机房 vless 232ms #057'
+  type: vless
+  network: tcp
+  server: 172.105.169.70
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: 172.105.169.70
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  encryption: none
+  xudp: true
+  packet-encoding: xudp
+- name: 'VLESS组 加拿大Toronto 机房 vless 236ms #058'
+  type: vless
+  network: ws
+  server: 198.41.211.251
+  port: 443
+  uuid: 615b457e-fb2a-4bb7-854b-99c0e2c16b2a
+  servername: sd.cbb.j3.ink
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: sd.cbb.j3.ink
+    max-early-data: 2560
+    path: /messages
+- name: 'VLESS组 加拿大Montreal 机房 vless 239ms #059'
+  network: tcp
+  port: 443
+  server: 66.163.113.9
+  servername: kuruish.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 'VLESS组 德国Frankfurt am Main 机房 vless 239ms #060'
+  type: vless
+  network: ws
+  server: 18.66.102.11
+  port: 443
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  servername: d1i8nexdpcy6d.cloudfront.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: d1i8nexdpcy6d.cloudfront.net
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+proxy-groups:
+- name: 自动测速
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 'VLESS组  机房 vless 94ms #001'
+  - 'VLESS组 美国Newark 机房 vless 95ms #002'
+  - 'VLESS组 德国Frankfurt am Main 机房 vless 95ms #003'
+  - 'VLESS组  机房 vless 96ms #004'
+  - 'VLESS组 RussiaMoscow 机房 vless 98ms #005'
+  - 'VLESS组 德国Marktredwitz 机房 vless 98ms #006'
+  - 'VLESS组 德国Frankfurt 机房 vless 98ms #007'
+  - 'VLESS组 The NetherlandsAmsterdam 机房 vless 99ms #008'
+  - 'VLESS组 美国Chicago 机房 vless 99ms #009'
+  - 'VLESS组  机房 vless 100ms #010'
+  - 'VLESS组  机房 vless 102ms #011'
+  - 'VLESS组 德国Frankfurt Am Main 机房 vless 107ms #012'
+  - 'VLESS组  机房 vless 107ms #013'
+  - 'VLESS组 香港Hong Kong 家宽 vless 122ms #014'
+  - 'VLESS组 美国Chicago 机房 vless 123ms #015'
+  - 'VLESS组 美国Newark 机房 vless 141ms #016'
+  - 'VLESS组 美国Los Angeles 机房 vless 142ms #017'
+  - 'VLESS组 日本Yokohama 机房 vless 143ms #018'
+  - 'VLESS组 美国Newark 机房 vless 146ms #019'
+  - 'VLESS组 法国Lauterbourg 机房 vless 151ms #020'
+  - 'VLESS组 英国London 机房 vless 154ms #021'
+  - 'VLESS组  机房 vless 163ms #022'
+  - 'VLESS组 美国Redwood City 机房 vless 164ms #023'
+  - 'VLESS组 美国Newark 机房 vless 166ms #024'
+  - 'VLESS组 RussiaSt Petersburg 家宽 vless 167ms #025'
+  - 'VLESS组 美国Newark 机房 vless 171ms #026'
+  - 'VLESS组 PolandWarsaw 移动 vless 172ms #027'
+  - 'VLESS组  机房 vless 178ms #028'
+  - 'VLESS组 英国London 家宽 vless 183ms #029'
+  - 'VLESS组 美国Redwood City 机房 vless 185ms #030'
+  - 'VLESS组  机房 vless 186ms #031'
+  - 'VLESS组  机房 vless 187ms #032'
+  - 'VLESS组 美国San Francisco 机房 vless 187ms #033'
+  - 'VLESS组 AustriaLangenzersdorf 机房 vless 188ms #034'
+  - 'VLESS组 IndiaPune 机房 vless 190ms #035'
+  - 'VLESS组  机房 vless 191ms #036'
+  - 'VLESS组 SerbiaBelgrade 机房 vless 192ms #037'
+  - 'VLESS组 美国Newark 机房 vless 193ms #038'
+  - 'VLESS组  机房 vless 195ms #039'
+  - 'VLESS组 美国San Francisco 机房 vless 195ms #040'
+  - 'VLESS组 加拿大Toronto 机房 vless 196ms #041'
+  - 'VLESS组  机房 vless 197ms #042'
+  - 'VLESS组 英国London 机房 vless 197ms #043'
+  - 'VLESS组  机房 vless 200ms #044'
+  - 'VLESS组 美国South Bend 机房 vless 202ms #045'
+  - 'VLESS组 美国Newark 机房 vless 210ms #046'
+  - 'VLESS组 加拿大Toronto 机房 vless 213ms #047'
+  - 'VLESS组 美国Charlotte 家宽 vless 216ms #048'
+  - 'VLESS组 美国Los Angeles 家宽 vless 219ms #049'
+  - 'VLESS组 美国Newark 机房 vless 219ms #050'
+  - 'VLESS组  机房 vless 220ms #051'
+  - 'VLESS组  机房 vless 222ms #052'
+  - 'VLESS组 英国Manchester 机房 vless 224ms #053'
+  - 'VLESS组 法国Paris 家宽 vless 227ms #054'
+  - 'VLESS组 香港Hong Kong 机房 vless 227ms #055'
+  - 'VLESS组 英国Canary Wharf 家宽 vless 230ms #056'
+  - 'VLESS组 澳大利亚Sydney 机房 vless 232ms #057'
+  - 'VLESS组 加拿大Toronto 机房 vless 236ms #058'
+  - 'VLESS组 加拿大Montreal 机房 vless 239ms #059'
+  - 'VLESS组 德国Frankfurt am Main 机房 vless 239ms #060'
+- name: 手动选择
+  type: select
+  proxies:
+  - 自动测速
+  - 'VLESS组  机房 vless 94ms #001'
+  - 'VLESS组 美国Newark 机房 vless 95ms #002'
+  - 'VLESS组 德国Frankfurt am Main 机房 vless 95ms #003'
+  - 'VLESS组  机房 vless 96ms #004'
+  - 'VLESS组 RussiaMoscow 机房 vless 98ms #005'
+  - 'VLESS组 德国Marktredwitz 机房 vless 98ms #006'
+  - 'VLESS组 德国Frankfurt 机房 vless 98ms #007'
+  - 'VLESS组 The NetherlandsAmsterdam 机房 vless 99ms #008'
+  - 'VLESS组 美国Chicago 机房 vless 99ms #009'
+  - 'VLESS组  机房 vless 100ms #010'
+  - 'VLESS组  机房 vless 102ms #011'
+  - 'VLESS组 德国Frankfurt Am Main 机房 vless 107ms #012'
+  - 'VLESS组  机房 vless 107ms #013'
+  - 'VLESS组 香港Hong Kong 家宽 vless 122ms #014'
+  - 'VLESS组 美国Chicago 机房 vless 123ms #015'
+  - 'VLESS组 美国Newark 机房 vless 141ms #016'
+  - 'VLESS组 美国Los Angeles 机房 vless 142ms #017'
+  - 'VLESS组 日本Yokohama 机房 vless 143ms #018'
+  - 'VLESS组 美国Newark 机房 vless 146ms #019'
+  - 'VLESS组 法国Lauterbourg 机房 vless 151ms #020'
+  - 'VLESS组 英国London 机房 vless 154ms #021'
+  - 'VLESS组  机房 vless 163ms #022'
+  - 'VLESS组 美国Redwood City 机房 vless 164ms #023'
+  - 'VLESS组 美国Newark 机房 vless 166ms #024'
+  - 'VLESS组 RussiaSt Petersburg 家宽 vless 167ms #025'
+  - 'VLESS组 美国Newark 机房 vless 171ms #026'
+  - 'VLESS组 PolandWarsaw 移动 vless 172ms #027'
+  - 'VLESS组  机房 vless 178ms #028'
+  - 'VLESS组 英国London 家宽 vless 183ms #029'
+  - 'VLESS组 美国Redwood City 机房 vless 185ms #030'
+  - 'VLESS组  机房 vless 186ms #031'
+  - 'VLESS组  机房 vless 187ms #032'
+  - 'VLESS组 美国San Francisco 机房 vless 187ms #033'
+  - 'VLESS组 AustriaLangenzersdorf 机房 vless 188ms #034'
+  - 'VLESS组 IndiaPune 机房 vless 190ms #035'
+  - 'VLESS组  机房 vless 191ms #036'
+  - 'VLESS组 SerbiaBelgrade 机房 vless 192ms #037'
+  - 'VLESS组 美国Newark 机房 vless 193ms #038'
+  - 'VLESS组  机房 vless 195ms #039'
+  - 'VLESS组 美国San Francisco 机房 vless 195ms #040'
+  - 'VLESS组 加拿大Toronto 机房 vless 196ms #041'
+  - 'VLESS组  机房 vless 197ms #042'
+  - 'VLESS组 英国London 机房 vless 197ms #043'
+  - 'VLESS组  机房 vless 200ms #044'
+  - 'VLESS组 美国South Bend 机房 vless 202ms #045'
+  - 'VLESS组 美国Newark 机房 vless 210ms #046'
+  - 'VLESS组 加拿大Toronto 机房 vless 213ms #047'
+  - 'VLESS组 美国Charlotte 家宽 vless 216ms #048'
+  - 'VLESS组 美国Los Angeles 家宽 vless 219ms #049'
+  - 'VLESS组 美国Newark 机房 vless 219ms #050'
+  - 'VLESS组  机房 vless 220ms #051'
+  - 'VLESS组  机房 vless 222ms #052'
+  - 'VLESS组 英国Manchester 机房 vless 224ms #053'
+  - 'VLESS组 法国Paris 家宽 vless 227ms #054'
+  - 'VLESS组 香港Hong Kong 机房 vless 227ms #055'
+  - 'VLESS组 英国Canary Wharf 家宽 vless 230ms #056'
+  - 'VLESS组 澳大利亚Sydney 机房 vless 232ms #057'
+  - 'VLESS组 加拿大Toronto 机房 vless 236ms #058'
+  - 'VLESS组 加拿大Montreal 机房 vless 239ms #059'
+  - 'VLESS组 德国Frankfurt am Main 机房 vless 239ms #060'
+rules:
+- MATCH,手动选择

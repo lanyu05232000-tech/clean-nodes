@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-15 16:29:10 +0000",
+ "sources": [
+  "snakem982/proxypool",
+  "meroseem/acaesub",
+  "cheshi888/freesub-v2家宽",
+  "F0rc3Run",
+  "Au1rxx/free-vpn-subscriptions",
+  "lemonnova/free-clash-nodes",
+  "free18/v2ray",
+  "735754647/Free-Nodes",
+  "ghafas/hamyarvpnproxy-sub",
+  "anaer/Sub",
+  "ermaozi/get_subscribe"
+ ],
+ "pool": 4670,
+ "tested": 4670,
+ "alive": 2065,
+ "home_found": 223,
+ "clean_found": 793,
+ "groups": {
+  "g1-home-clean.yaml": {
+   "nodes": 80,
+   "v2ray_links": 80
+  },
+  "g2-clean.yaml": {
+   "nodes": 80,
+   "v2ray_links": 78
+  },
+  "g3-fast.yaml": {
+   "nodes": 80,
+   "v2ray_links": 78
+  },
+  "g4-fast-clean.yaml": {
+   "nodes": 80,
+   "v2ray_links": 79
+  },
+  "g5-best.yaml": {
+   "nodes": 50,
+   "v2ray_links": 50
+  },
+  "jp.yaml": {
+   "nodes": 48,
+   "v2ray_links": 48
+  },
+  "us.yaml": {
+   "nodes": 60,
+   "v2ray_links": 57
+  },
+  "hk.yaml": {
+   "nodes": 21,
+   "v2ray_links": 21
+  },
+  "hy2.yaml": {
+   "nodes": 60,
+   "v2ray_links": 60
+  },
+  "vless.yaml": {
+   "nodes": 60,
+   "v2ray_links": 60
+  },
+  "clash.yaml": {
+   "nodes": 250,
+   "v2ray_links": 245
+  }
+ },
+ "latency_note": "CONNECT经出口代理延迟,非用户本地延迟"
+}

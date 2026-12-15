@@ -1,0 +1,311 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+proxies:
+- name: '香港组 香港Hong Kong 机房 hysteria2 94ms #001'
+  server: 192.253.229.199
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- client-fingerprint: firefox
+  name: '香港组 香港Hong Kong 家宽 vless 122ms #002'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
+    short-id: 392a64e80208ccbf
+  server: 82.24.145.123
+  servername: ac41bet.lt1.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
+- name: '香港组 香港Fo Tan 机房 hysteria2 219ms #003'
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vk.com
+  skip-cert-verify: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '香港组 香港Hong Kong 机房 vless 227ms #004'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  server: 8.210.92.38
+  servername: www.ebay.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+- name: '香港组 香港Fo Tan 机房 hysteria2 271ms #005'
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2
+  skip-cert-verify: true
+- name: '香港组 香港Hong Kong 机房 vless 287ms #006'
+  type: vless
+  network: ws
+  server: 43.132.231.159
+  port: 443
+  uuid: 03d73bc8-01a9-46a7-90b9-3d27065ed328
+  servername: c.eoa.ccwu.cc
+  skip-cert-verify: true
+  tls: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: c.eoa.ccwu.cc
+    path: /
+- name: '香港组 香港Hong Kong 家宽 vless 411ms #007'
+  network: tcp
+  port: 443
+  server: 91.199.84.134
+  servername: ekb.eg
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: '香港组 香港Hong Kong 机房 trojan 431ms #008'
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: false
+- name: '香港组 香港San Po Kong 机房 vmess 480ms #009'
+  type: vmess
+  network: ws
+  server: 161.129.34.102
+  port: 443
+  uuid: ec736482-173e-3eff-9114-b49df8056e7d
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 161.129.34.102
+    path: /
+- name: '香港组 香港Fo Tan 机房 hysteria2 723ms #010'
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%89%a1%c6%92%c3%a7%c2%bf%e2%89%a1%c6%92%c3%a7%e2%94%82
+  skip-cert-verify: true
+- name: '香港组 香港Hong Kong 机房 vless 739ms #011'
+  server: 47.75.104.211
+  port: 443
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  tls: true
+  servername: senflarelink-node-7353ek.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-7353ek.pages.dev
+    v2ray-http-upgrade: false
+- name: '香港组 香港Fo Tan 机房 hysteria2 793ms #012'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.54
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
+  type: hysteria2
+- client-fingerprint: chrome
+  name: '香港组 香港Lau Fau Shan 家宽 vless 811ms #013'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  server: 210.0.244.253
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+- name: '香港组 香港Hong Kong 机房 vless 987ms #014'
+  type: vless
+  network: ws
+  server: 103.219.195.65
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: unsafe
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+- name: '香港组 香港Hong Kong 机房 vmess 1074ms #015'
+  type: vmess
+  network: ws
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '香港组 香港Hong Kong 机房 vless 1089ms #016'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
+    short-id: c11a9913
+  server: 159.138.129.147
+  servername: dl.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1235431b-b6b8-4add-bff4-a6d71bcc4d71
+- name: '香港组 香港Hong Kong 机房 vless 1168ms #017'
+  type: vless
+  network: ws
+  server: 8.217.123.91
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  servername: senflarelink-node-zg8qg8.pages.dev
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: senflarelink-node-zg8qg8.pages.dev
+    path: /
+- name: '香港组 香港Kwai Chung 家宽 trojan 1705ms #018'
+  type: trojan
+  network: tcp
+  server: 119.246.1.143
+  port: 443
+  password: BxceQaOe
+  skip-cert-verify: true
+  sni: t.me/ripaojiedian
+- name: '香港组 香港Hong Kong 机房 vless 1899ms #019'
+  type: vless
+  network: ws
+  server: 43.159.4.43
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  servername: senflarelink-node-d0tqfk.pages.dev
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: senflarelink-node-d0tqfk.pages.dev
+    path: /
+- name: '香港组 香港Hong Kong 机房 vless 1997ms #020'
+  server: 8.217.1.203
+  port: 8443
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '香港组 香港Central 家宽 vmess 2220ms #021'
+  type: vmess
+  network: ws
+  server: 219.76.13.180
+  port: 443
+  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: clash6.ssr-free.xyz
+    path: /
+proxy-groups:
+- name: 自动测速
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - '香港组 香港Hong Kong 机房 hysteria2 94ms #001'
+  - '香港组 香港Hong Kong 家宽 vless 122ms #002'
+  - '香港组 香港Fo Tan 机房 hysteria2 219ms #003'
+  - '香港组 香港Hong Kong 机房 vless 227ms #004'
+  - '香港组 香港Fo Tan 机房 hysteria2 271ms #005'
+  - '香港组 香港Hong Kong 机房 vless 287ms #006'
+  - '香港组 香港Hong Kong 家宽 vless 411ms #007'
+  - '香港组 香港Hong Kong 机房 trojan 431ms #008'
+  - '香港组 香港San Po Kong 机房 vmess 480ms #009'
+  - '香港组 香港Fo Tan 机房 hysteria2 723ms #010'
+  - '香港组 香港Hong Kong 机房 vless 739ms #011'
+  - '香港组 香港Fo Tan 机房 hysteria2 793ms #012'
+  - '香港组 香港Lau Fau Shan 家宽 vless 811ms #013'
+  - '香港组 香港Hong Kong 机房 vless 987ms #014'
+  - '香港组 香港Hong Kong 机房 vmess 1074ms #015'
+  - '香港组 香港Hong Kong 机房 vless 1089ms #016'
+  - '香港组 香港Hong Kong 机房 vless 1168ms #017'
+  - '香港组 香港Kwai Chung 家宽 trojan 1705ms #018'
+  - '香港组 香港Hong Kong 机房 vless 1899ms #019'
+  - '香港组 香港Hong Kong 机房 vless 1997ms #020'
+  - '香港组 香港Central 家宽 vmess 2220ms #021'
+- name: 手动选择
+  type: select
+  proxies:
+  - 自动测速
+  - '香港组 香港Hong Kong 机房 hysteria2 94ms #001'
+  - '香港组 香港Hong Kong 家宽 vless 122ms #002'
+  - '香港组 香港Fo Tan 机房 hysteria2 219ms #003'
+  - '香港组 香港Hong Kong 机房 vless 227ms #004'
+  - '香港组 香港Fo Tan 机房 hysteria2 271ms #005'
+  - '香港组 香港Hong Kong 机房 vless 287ms #006'
+  - '香港组 香港Hong Kong 家宽 vless 411ms #007'
+  - '香港组 香港Hong Kong 机房 trojan 431ms #008'
+  - '香港组 香港San Po Kong 机房 vmess 480ms #009'
+  - '香港组 香港Fo Tan 机房 hysteria2 723ms #010'
+  - '香港组 香港Hong Kong 机房 vless 739ms #011'
+  - '香港组 香港Fo Tan 机房 hysteria2 793ms #012'
+  - '香港组 香港Lau Fau Shan 家宽 vless 811ms #013'
+  - '香港组 香港Hong Kong 机房 vless 987ms #014'
+  - '香港组 香港Hong Kong 机房 vmess 1074ms #015'
+  - '香港组 香港Hong Kong 机房 vless 1089ms #016'
+  - '香港组 香港Hong Kong 机房 vless 1168ms #017'
+  - '香港组 香港Kwai Chung 家宽 trojan 1705ms #018'
+  - '香港组 香港Hong Kong 机房 vless 1899ms #019'
+  - '香港组 香港Hong Kong 机房 vless 1997ms #020'
+  - '香港组 香港Central 家宽 vmess 2220ms #021'
+rules:
+- MATCH,手动选择
