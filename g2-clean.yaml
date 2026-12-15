@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: '非家宽干净组 香港Hong Kong 机房 hysteria2 94ms #001'
+- name: '干净组 香港Hong Kong 机房 hysteria2 94ms #001'
   server: 192.253.229.199
   port: 443
   udp: true
@@ -13,21 +13,21 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
-- name: '非家宽干净组 法国Paris 机房 ss 94ms #002'
+- name: '干净组 法国Paris 机房 ss 94ms #002'
   type: ss
   server: 35.180.44.17
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '非家宽干净组 法国Paris 机房 ss 94ms #003'
+- name: '干净组 法国Paris 机房 ss 94ms #003'
   type: ss
   server: 15.237.126.35
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '非家宽干净组 日本Tokyo 机房 trojan 95ms #004'
+- name: '干净组 日本Tokyo 机房 trojan 95ms #004'
   password: UX82473651
   port: 443
   server: 94.177.131.173
@@ -35,7 +35,7 @@ proxies:
   sni: logical-kodiak.otter826.click
   type: trojan
   udp: true
-- name: '非家宽干净组 美国Newark 机房 vless 95ms #005'
+- name: '干净组 美国Newark 机房 vless 95ms #005'
   type: vless
   network: ws
   server: 172.67.143.24
@@ -51,28 +51,28 @@ proxies:
     headers:
       Host: wislore2.kdns.fr
     path: /vless
-- name: '非家宽干净组 德国Frankfurt 机房 ss 96ms #006'
+- name: '干净组 德国Frankfurt 机房 ss 96ms #006'
   type: ss
   server: 18.185.110.115
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '非家宽干净组 IrelandDublin 机房 ss 96ms #007'
+- name: '干净组 IrelandDublin 机房 ss 96ms #007'
   type: ss
   server: 54.77.72.192
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '非家宽干净组 法国Paris 机房 ss 96ms #008'
+- name: '干净组 法国Paris 机房 ss 96ms #008'
   type: ss
   server: 13.38.54.58
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '非家宽干净组 美国Chicago 机房 vless 99ms #009'
+- name: '干净组 美国Chicago 机房 vless 99ms #009'
   type: vless
   network: xhttp
   server: 146.75.57.111
@@ -84,28 +84,28 @@ proxies:
   udp: true
   tfo: false
   client-fingerprint: chrome
-- name: '非家宽干净组 法国Paris 机房 ss 100ms #010'
+- name: '干净组 法国Paris 机房 ss 100ms #010'
   type: ss
   server: 15.188.74.235
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '非家宽干净组 IrelandDublin 机房 ss 102ms #011'
+- name: '干净组 IrelandDublin 机房 ss 102ms #011'
   type: ss
   server: 108.129.137.23
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '非家宽干净组 SpainBarcelona 机房 ss 103ms #012'
+- name: '干净组 SpainBarcelona 机房 ss 103ms #012'
   type: ss
   server: 108.181.121.178
   port: 443
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
   udp: true
-- name: '非家宽干净组 德国Frankfurt Am Main 机房 vless 107ms #013'
+- name: '干净组 德国Frankfurt Am Main 机房 vless 107ms #013'
   type: vless
   network: ws
   server: 178.22.26.54
@@ -120,19 +120,19 @@ proxies:
     headers:
       Host: nbhhh.mrcool.kdns.fr
     path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
-- name: '非家宽干净组 德国Frankfurt am Main 机房 hysteria2 110ms #014'
+- name: '干净组 德国Frankfurt am Main 机房 hysteria2 110ms #014'
   type: hysteria2
   server: 150.241.107.130
   port: 443
   password: 121c1466-88d1-4747-8a3a-90cdfe6c9c01
   sni: play2.garden-notes.casa
-- name: '非家宽干净组 LatviaRiga 机房 hysteria2 119ms #015'
+- name: '干净组 LatviaRiga 机房 hysteria2 119ms #015'
   type: hysteria2
   server: 185.236.22.181
   port: 443
   password: 1e66c28d-0132-43a2-9cd7-713bce32aed7
   sni: media.embrofree.org
-- name: '非家宽干净组 IrelandDublin 机房 ss 120ms #016'
+- name: '干净组 IrelandDublin 机房 ss 120ms #016'
   server: 34.240.190.51
   port: 443
   udp: true
@@ -141,7 +141,7 @@ proxies:
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - alterId: 0
   cipher: auto
-  name: '非家宽干净组 美国Newark 机房 vmess 120ms #017'
+  name: '干净组 美国Newark 机房 vmess 120ms #017'
   network: ws
   port: 443
   server: 172.67.190.164
@@ -151,7 +151,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-- name: '非家宽干净组 美国Chicago 机房 vless 123ms #018'
+- name: '干净组 美国Chicago 机房 vless 123ms #018'
   type: vless
   network: ws
   server: 146.75.57.238
@@ -165,14 +165,14 @@ proxies:
   ws-opts:
     headers:
       Host: polandboijji.global.ssl.fastly.net
-- name: '非家宽干净组 美国Seattle 机房 ss 134ms #019'
+- name: '干净组 美国Seattle 机房 ss 134ms #019'
   type: ss
   server: 154.12.240.141
   port: 443
   cipher: aes-256-gcm
   password: 0A1XMqChmURuRChe
   udp: true
-- name: '非家宽干净组 美国Newark 机房 vless 141ms #020'
+- name: '干净组 美国Newark 机房 vless 141ms #020'
   type: vless
   network: ws
   server: 104.17.72.206
@@ -187,7 +187,7 @@ proxies:
     headers:
       Host: 2026.hhhhh.eu.org
     path: /222.167.202.31:7443
-- name: '非家宽干净组 美国Los Angeles 机房 vless 142ms #021'
+- name: '干净组 美国Los Angeles 机房 vless 142ms #021'
   server: 172.235.32.253
   port: 443
   udp: true
@@ -202,7 +202,7 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: '非家宽干净组 美国Seattle 机房 vmess 143ms #022'
+- name: '干净组 美国Seattle 机房 vmess 143ms #022'
   type: vmess
   network: http
   server: 96.43.86.4
@@ -211,7 +211,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: '非家宽干净组 美国Newark 机房 vless 146ms #023'
+- name: '干净组 美国Newark 机房 vless 146ms #023'
   type: vless
   network: ws
   server: 104.19.250.20
@@ -227,13 +227,13 @@ proxies:
     headers:
       Host: bahari.kiamobilepart.com
     path: /api
-- name: '非家宽干净组 新加坡Singapore 机房 hysteria2 149ms #024'
+- name: '干净组 新加坡Singapore 机房 hysteria2 149ms #024'
   type: hysteria2
   server: 47.129.189.148
   port: 443
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   skip-cert-verify: true
-- name: '非家宽干净组 美国Redwood City 机房 vless 164ms #025'
+- name: '干净组 美国Redwood City 机房 vless 164ms #025'
   type: vless
   network: ws
   server: 199.181.197.1
@@ -250,7 +250,7 @@ proxies:
     headers:
       Host: kakoolnews.hellowhatnow.workers.dev
     path: /
-- name: '非家宽干净组 美国Newark 机房 vless 166ms #026'
+- name: '干净组 美国Newark 机房 vless 166ms #026'
   type: vless
   network: ws
   server: 104.17.121.98
@@ -266,7 +266,7 @@ proxies:
     headers:
       Host: unnes.ac.id.yxls.eu.cc
     path: /ca-cl
-- name: '非家宽干净组 美国Newark 机房 vless 171ms #027'
+- name: '干净组 美国Newark 机房 vless 171ms #027'
   type: vless
   network: ws
   server: 172.67.74.177
@@ -282,7 +282,7 @@ proxies:
     headers:
       Host: fs.qicai99.com
     path: /?---
-- name: '非家宽干净组 PolandWarsaw 移动 vless 172ms #028'
+- name: '干净组 PolandWarsaw 移动 vless 172ms #028'
   server: 177.3.252.155
   port: 443
   udp: true
@@ -292,7 +292,7 @@ proxies:
   tls: true
   servername: rn.q1t.fun
   skip-cert-verify: false
-- name: '非家宽干净组 加拿大Toronto 机房 vmess 183ms #029'
+- name: '干净组 加拿大Toronto 机房 vmess 183ms #029'
   type: vmess
   server: 188.114.96.1
   port: 443
@@ -306,7 +306,7 @@ proxies:
     headers:
       Host: www.windowsmsidownloads.com
   servername: www.windowsmsidownloads.com
-- name: '非家宽干净组 IndiaPune 机房 vless 190ms #030'
+- name: '干净组 IndiaPune 机房 vless 190ms #030'
   type: vless
   network: ws
   server: 40.80.94.58
@@ -322,7 +322,7 @@ proxies:
     headers:
       Host: wallweb-fae2.shipzo.tech
     path: /vless
-- name: '非家宽干净组 美国Newark 机房 vmess 192ms #031'
+- name: '干净组 美国Newark 机房 vmess 192ms #031'
   type: vmess
   server: 104.18.42.163
   port: 443
@@ -334,7 +334,7 @@ proxies:
   ws-opts:
     path: /hls/cctv5phd.m3u8
   servername: guanwang.awsno.com
-- name: '非家宽干净组 美国Newark 机房 vless 193ms #032'
+- name: '干净组 美国Newark 机房 vless 193ms #032'
   type: vless
   network: ws
   server: 104.17.107.134
@@ -350,7 +350,7 @@ proxies:
     headers:
       Host: alfi.yas-nowin.ir
     path: /?ed=2048
-- name: '非家宽干净组 加拿大Toronto 机房 vless 196ms #033'
+- name: '干净组 加拿大Toronto 机房 vless 196ms #033'
   type: vless
   network: ws
   server: 173.245.49.16
@@ -367,7 +367,7 @@ proxies:
       Host: sd.cbb.j3.ink
     max-early-data: 2560
     path: /home/china
-- name: '非家宽干净组 美国Newark 机房 vmess 197ms #034'
+- name: '干净组 美国Newark 机房 vmess 197ms #034'
   type: vmess
   server: 172.66.0.1
   port: 443
@@ -383,13 +383,13 @@ proxies:
     headers:
       Host: guanwang.awsno.com
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '非家宽干净组 德国Frankfurt 机房 ss 201ms #035'
+  name: '干净组 德国Frankfurt 机房 ss 201ms #035'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 18.184.73.95
   type: ss
   udp: true
-- name: '非家宽干净组 美国St Louis 机房 vmess 208ms #036'
+- name: '干净组 美国St Louis 机房 vmess 208ms #036'
   type: vmess
   server: 209.126.84.189
   port: 443
@@ -402,7 +402,7 @@ proxies:
     path: /vmessws
     headers:
       Host: 209.126.84.189
-- name: '非家宽干净组 美国Newark 机房 vless 210ms #037'
+- name: '干净组 美国Newark 机房 vless 210ms #037'
   type: vless
   network: ws
   server: 104.19.229.21
@@ -417,14 +417,14 @@ proxies:
     headers:
       Host: cyylr.eu.cc
     path: /sg-melbi
-- name: '非家宽干净组 IrelandDublin 机房 ss 212ms #038'
+- name: '干净组 IrelandDublin 机房 ss 212ms #038'
   type: ss
   server: 3.252.189.28
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '非家宽干净组 加拿大Toronto 机房 vless 213ms #039'
+- name: '干净组 加拿大Toronto 机房 vless 213ms #039'
   network: ws
   port: 443
   server: 162.159.128.113
@@ -434,14 +434,14 @@ proxies:
   type: vless
   udp: true
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: '非家宽干净组 IrelandDublin 机房 ss 215ms #040'
+- name: '干净组 IrelandDublin 机房 ss 215ms #040'
   type: ss
   server: 54.247.220.198
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '非家宽干净组 澳大利亚South Brisbane 机房 vmess 215ms #041'
+- name: '干净组 澳大利亚South Brisbane 机房 vmess 215ms #041'
   type: vmess
   network: ws
   server: 1.1.1.1
@@ -457,7 +457,7 @@ proxies:
     headers:
       Host: usbk.cfip.top
     path: /cctv13/hd.m3u8
-- name: '非家宽干净组 美国Newark 机房 vless 219ms #042'
+- name: '干净组 美国Newark 机房 vless 219ms #042'
   type: vless
   network: ws
   server: 104.24.196.20
@@ -472,7 +472,7 @@ proxies:
     headers:
       Host: fs.qicai99.com
     path: /?---
-- name: '非家宽干净组 英国Blackburn 机房 vmess 220ms #043'
+- name: '干净组 英国Blackburn 机房 vmess 220ms #043'
   type: vmess
   network: ws
   server: 57.128.189.143
@@ -486,7 +486,7 @@ proxies:
     headers:
       Host: lammaland.org
     path: linkvws
-- name: '非家宽干净组 英国Manchester 机房 vless 224ms #044'
+- name: '干净组 英国Manchester 机房 vless 224ms #044'
   type: vless
   network: ws
   server: 151.101.56.6
@@ -502,14 +502,14 @@ proxies:
     headers:
       Host: c12.com
     path: /?TELEGRAM--KANAL--
-- name: '非家宽干净组 IrelandDublin 机房 ss 225ms #045'
+- name: '干净组 IrelandDublin 机房 ss 225ms #045'
   type: ss
   server: 54.247.223.133
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '非家宽干净组 澳大利亚Sydney 机房 vless 232ms #046'
+- name: '干净组 澳大利亚Sydney 机房 vless 232ms #046'
   type: vless
   network: tcp
   server: 172.105.169.70
@@ -522,7 +522,7 @@ proxies:
   encryption: none
   xudp: true
   packet-encoding: xudp
-- name: '非家宽干净组 加拿大Toronto 机房 vless 236ms #047'
+- name: '干净组 加拿大Toronto 机房 vless 236ms #047'
   type: vless
   network: ws
   server: 198.41.211.251
@@ -539,7 +539,7 @@ proxies:
       Host: sd.cbb.j3.ink
     max-early-data: 2560
     path: /messages
-- name: '非家宽干净组 德国Frankfurt am Main 机房 vmess 238ms #048'
+- name: '干净组 德国Frankfurt am Main 机房 vmess 238ms #048'
   type: vmess
   network: ws
   server: 57.129.24.131
@@ -553,14 +553,14 @@ proxies:
     headers:
       Host: kampong.org
     path: linkvws
-- name: '非家宽干净组 IrelandDublin 机房 ss 239ms #049'
+- name: '干净组 IrelandDublin 机房 ss 239ms #049'
   type: ss
   server: 176.34.158.52
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
   udp: true
-- name: '非家宽干净组 德国Frankfurt am Main 机房 vless 239ms #050'
+- name: '干净组 德国Frankfurt am Main 机房 vless 239ms #050'
   type: vless
   network: ws
   server: 18.66.102.11
@@ -576,7 +576,7 @@ proxies:
     headers:
       Host: d1i8nexdpcy6d.cloudfront.net
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-- name: '非家宽干净组 美国Newark 机房 vless 242ms #051'
+- name: '干净组 美国Newark 机房 vless 242ms #051'
   type: vless
   network: ws
   server: 104.21.60.73
@@ -592,21 +592,21 @@ proxies:
     headers:
       Host: fs.qicai99.com
     path: /?---
-- name: '非家宽干净组 IranFarrāshband 机房 hysteria2 246ms #052'
+- name: '干净组 IranFarrāshband 机房 hysteria2 246ms #052'
   type: hysteria2
   server: 45.81.19.251
   port: 443
   password: DBUklcvOyH
   sni: web.bale.ai
   skip-cert-verify: true
-- name: '非家宽干净组 IrelandDublin 机房 ss 249ms #053'
+- name: '干净组 IrelandDublin 机房 ss 249ms #053'
   type: ss
   server: 54.246.13.192
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '非家宽干净组 美国Newark 机房 vless 249ms #054'
+- name: '干净组 美国Newark 机房 vless 249ms #054'
   type: vless
   network: ws
   server: 104.18.38.33
@@ -621,7 +621,7 @@ proxies:
     headers:
       Host: fs.qicai99.com
     path: /?---
-- name: '非家宽干净组 美国Newark 机房 vless 254ms #055'
+- name: '干净组 美国Newark 机房 vless 254ms #055'
   type: vless
   network: xhttp
   server: 104.18.152.233
@@ -634,13 +634,13 @@ proxies:
   tfo: false
   client-fingerprint: chrome
 - cipher: aes-256-cfb
-  name: '非家宽干净组 MalaysiaKuala Lumpur 机房 ss 257ms #056'
+  name: '干净组 MalaysiaKuala Lumpur 机房 ss 257ms #056'
   password: amazonskr05
   port: 443
   server: 47.250.112.63
   type: ss
   udp: true
-- name: '非家宽干净组 美国Newark 机房 vless 264ms #057'
+- name: '干净组 美国Newark 机房 vless 264ms #057'
   type: vless
   network: ws
   server: 104.21.74.63
@@ -657,7 +657,7 @@ proxies:
     headers:
       Host: amooaliii.net
     path: /jdhfyws
-- name: '非家宽干净组 美国Columbus 机房 hysteria2 267ms #058'
+- name: '干净组 美国Columbus 机房 hysteria2 267ms #058'
   server: 3.16.50.88
   port: 443
   udp: true
@@ -665,7 +665,7 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: 'off'
   skip-cert-verify: true
-- name: '非家宽干净组 新加坡Singapore 机房 vless 268ms #059'
+- name: '干净组 新加坡Singapore 机房 vless 268ms #059'
   type: vless
   network: ws
   server: 43.156.2.91
@@ -680,7 +680,7 @@ proxies:
     headers:
       Host: c.eoa.ccwu.cc
     path: /
-- name: '非家宽干净组 美国Los Angeles 机房 vmess 272ms #060'
+- name: '干净组 美国Los Angeles 机房 vmess 272ms #060'
   type: vmess
   network: ws
   server: 142.171.215.99
@@ -694,7 +694,7 @@ proxies:
     headers:
       Host: www.62644213.xyz
     path: /path/1704188270531
-- name: '非家宽干净组 日本Tokyo 机房 vmess 273ms #061'
+- name: '干净组 日本Tokyo 机房 vmess 273ms #061'
   type: vmess
   network: ws
   server: 92.38.178.93
@@ -708,20 +708,20 @@ proxies:
     headers:
       Host: 92.38.178.93
     path: linkvws
-- name: '非家宽干净组 韩国Incheon 机房 hysteria2 280ms #062'
+- name: '干净组 韩国Incheon 机房 hysteria2 280ms #062'
   type: hysteria2
   server: 3.36.96.245
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   skip-cert-verify: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '非家宽干净组 法国Paris 机房 ss 282ms #063'
+  name: '干净组 法国Paris 机房 ss 282ms #063'
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   port: 443
   server: 13.38.80.102
   type: ss
   udp: true
-- name: '非家宽干净组 荷兰Amsterdam 机房 vless 295ms #064'
+- name: '干净组 荷兰Amsterdam 机房 vless 295ms #064'
   server: 150.241.102.119
   port: 443
   udp: true
@@ -734,14 +734,14 @@ proxies:
     short-id: 6115ddcda222a62f
   servername: edge-3f5f9a.cdn-edge-cache.art
   client-fingerprint: firefox
-- name: '非家宽干净组 IrelandDublin 机房 ss 302ms #065'
+- name: '干净组 IrelandDublin 机房 ss 302ms #065'
   type: ss
   server: 20.166.17.41
   port: 443
   cipher: chacha20-ietf-poly1305
   password: Sq9ujgU0tneWYNpy
   udp: true
-- name: '非家宽干净组 美国Chicago 机房 vless 303ms #066'
+- name: '干净组 美国Chicago 机房 vless 303ms #066'
   type: vless
   network: ws
   server: 151.101.109.223
@@ -757,27 +757,27 @@ proxies:
       Host: pan1.global.ssl.fastly.net
     path: /
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '非家宽干净组 IrelandDublin 机房 ss 307ms #067'
+  name: '干净组 IrelandDublin 机房 ss 307ms #067'
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   port: 443
   server: 176.34.154.74
   type: ss
   udp: true
-- name: '非家宽干净组 IrelandDublin 机房 ss 309ms #068'
+- name: '干净组 IrelandDublin 机房 ss 309ms #068'
   type: ss
   server: 34.243.251.175
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '非家宽干净组 日本Tokyo 机房 hysteria2 311ms #069'
+- name: '干净组 日本Tokyo 机房 hysteria2 311ms #069'
   password: 9df5fd4683520f3ca1b87bf140efd3e3
   port: 443
   server: 185.184.223.135
   skip-cert-verify: true
   sni: bing.com
   type: hysteria2
-- name: '非家宽干净组 美国Chicago 机房 vless 317ms #070'
+- name: '干净组 美国Chicago 机房 vless 317ms #070'
   type: vless
   network: ws
   server: 199.232.245.90
@@ -793,7 +793,7 @@ proxies:
     headers:
       Host: newip.global.ssl.fastly.neT.
     path: /
-- name: '非家宽干净组 美国Newark 机房 vless 319ms #071'
+- name: '干净组 美国Newark 机房 vless 319ms #071'
   type: vless
   network: ws
   server: 172.67.143.104
@@ -809,7 +809,7 @@ proxies:
     headers:
       Host: wallweb-285c.acq.lat
     path: /vless
-- name: '非家宽干净组 ItalyFigino 机房 vmess 325ms #072'
+- name: '干净组 ItalyFigino 机房 vmess 325ms #072'
   type: vmess
   network: ws
   server: 217.138.197.171
@@ -823,7 +823,7 @@ proxies:
     headers:
       Host: www.29870011.xyz
     path: /path/191019072927
-- name: '非家宽干净组 美国Phoenix 机房 tuic 326ms #073'
+- name: '干净组 美国Phoenix 机房 tuic 326ms #073'
   type: tuic
   server: 147.224.251.52
   port: 443
@@ -835,7 +835,7 @@ proxies:
   skip-cert-verify: false
   alpn:
   - h3
-- name: '非家宽干净组 德国Nuremberg 机房 vless 328ms #074'
+- name: '干净组 德国Nuremberg 机房 vless 328ms #074'
   type: vless
   network: tcp
   server: 167.233.183.188
@@ -848,7 +848,7 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: ''
-- name: '非家宽干净组 德国Frankfurt am Main 机房 vless 332ms #075'
+- name: '干净组 德国Frankfurt am Main 机房 vless 332ms #075'
   type: vless
   network: ws
   server: 18.66.102.79
@@ -864,20 +864,20 @@ proxies:
     headers:
       Host: d1y5cwafaum5pz.cloudfront.net
     path: /
-- name: '非家宽干净组 新加坡Singapore 机房 hysteria2 337ms #076'
+- name: '干净组 新加坡Singapore 机房 hysteria2 337ms #076'
   type: hysteria2
   server: 18.141.233.65
   port: 443
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   skip-cert-verify: true
-- name: '非家宽干净组 法国Paris 机房 ss 340ms #077'
+- name: '干净组 法国Paris 机房 ss 340ms #077'
   type: ss
   server: 51.44.165.46
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '非家宽干净组 美国Newark 机房 vless 343ms #078'
+- name: '干净组 美国Newark 机房 vless 343ms #078'
   type: vless
   network: ws
   server: 104.18.45.137
@@ -899,7 +899,7 @@ proxies:
   - http/1.1
   client-fingerprint: unsafe
   encryption: none
-  name: '非家宽干净组 加拿大Toronto 机房 vless 348ms #079'
+  name: '干净组 加拿大Toronto 机房 vless 348ms #079'
   network: xhttp
   port: 443
   server: 188.114.98.0
@@ -919,7 +919,7 @@ proxies:
     sc-min-posts-interval-ms: 30
     x-padding-bytes: 100-1000
   xudp: true
-- name: '非家宽干净组 美国Newark 机房 http 348ms #080'
+- name: '干净组 美国Newark 机房 http 348ms #080'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
@@ -933,169 +933,169 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - '非家宽干净组 香港Hong Kong 机房 hysteria2 94ms #001'
-  - '非家宽干净组 法国Paris 机房 ss 94ms #002'
-  - '非家宽干净组 法国Paris 机房 ss 94ms #003'
-  - '非家宽干净组 日本Tokyo 机房 trojan 95ms #004'
-  - '非家宽干净组 美国Newark 机房 vless 95ms #005'
-  - '非家宽干净组 德国Frankfurt 机房 ss 96ms #006'
-  - '非家宽干净组 IrelandDublin 机房 ss 96ms #007'
-  - '非家宽干净组 法国Paris 机房 ss 96ms #008'
-  - '非家宽干净组 美国Chicago 机房 vless 99ms #009'
-  - '非家宽干净组 法国Paris 机房 ss 100ms #010'
-  - '非家宽干净组 IrelandDublin 机房 ss 102ms #011'
-  - '非家宽干净组 SpainBarcelona 机房 ss 103ms #012'
-  - '非家宽干净组 德国Frankfurt Am Main 机房 vless 107ms #013'
-  - '非家宽干净组 德国Frankfurt am Main 机房 hysteria2 110ms #014'
-  - '非家宽干净组 LatviaRiga 机房 hysteria2 119ms #015'
-  - '非家宽干净组 IrelandDublin 机房 ss 120ms #016'
-  - '非家宽干净组 美国Newark 机房 vmess 120ms #017'
-  - '非家宽干净组 美国Chicago 机房 vless 123ms #018'
-  - '非家宽干净组 美国Seattle 机房 ss 134ms #019'
-  - '非家宽干净组 美国Newark 机房 vless 141ms #020'
-  - '非家宽干净组 美国Los Angeles 机房 vless 142ms #021'
-  - '非家宽干净组 美国Seattle 机房 vmess 143ms #022'
-  - '非家宽干净组 美国Newark 机房 vless 146ms #023'
-  - '非家宽干净组 新加坡Singapore 机房 hysteria2 149ms #024'
-  - '非家宽干净组 美国Redwood City 机房 vless 164ms #025'
-  - '非家宽干净组 美国Newark 机房 vless 166ms #026'
-  - '非家宽干净组 美国Newark 机房 vless 171ms #027'
-  - '非家宽干净组 PolandWarsaw 移动 vless 172ms #028'
-  - '非家宽干净组 加拿大Toronto 机房 vmess 183ms #029'
-  - '非家宽干净组 IndiaPune 机房 vless 190ms #030'
-  - '非家宽干净组 美国Newark 机房 vmess 192ms #031'
-  - '非家宽干净组 美国Newark 机房 vless 193ms #032'
-  - '非家宽干净组 加拿大Toronto 机房 vless 196ms #033'
-  - '非家宽干净组 美国Newark 机房 vmess 197ms #034'
-  - '非家宽干净组 德国Frankfurt 机房 ss 201ms #035'
-  - '非家宽干净组 美国St Louis 机房 vmess 208ms #036'
-  - '非家宽干净组 美国Newark 机房 vless 210ms #037'
-  - '非家宽干净组 IrelandDublin 机房 ss 212ms #038'
-  - '非家宽干净组 加拿大Toronto 机房 vless 213ms #039'
-  - '非家宽干净组 IrelandDublin 机房 ss 215ms #040'
-  - '非家宽干净组 澳大利亚South Brisbane 机房 vmess 215ms #041'
-  - '非家宽干净组 美国Newark 机房 vless 219ms #042'
-  - '非家宽干净组 英国Blackburn 机房 vmess 220ms #043'
-  - '非家宽干净组 英国Manchester 机房 vless 224ms #044'
-  - '非家宽干净组 IrelandDublin 机房 ss 225ms #045'
-  - '非家宽干净组 澳大利亚Sydney 机房 vless 232ms #046'
-  - '非家宽干净组 加拿大Toronto 机房 vless 236ms #047'
-  - '非家宽干净组 德国Frankfurt am Main 机房 vmess 238ms #048'
-  - '非家宽干净组 IrelandDublin 机房 ss 239ms #049'
-  - '非家宽干净组 德国Frankfurt am Main 机房 vless 239ms #050'
-  - '非家宽干净组 美国Newark 机房 vless 242ms #051'
-  - '非家宽干净组 IranFarrāshband 机房 hysteria2 246ms #052'
-  - '非家宽干净组 IrelandDublin 机房 ss 249ms #053'
-  - '非家宽干净组 美国Newark 机房 vless 249ms #054'
-  - '非家宽干净组 美国Newark 机房 vless 254ms #055'
-  - '非家宽干净组 MalaysiaKuala Lumpur 机房 ss 257ms #056'
-  - '非家宽干净组 美国Newark 机房 vless 264ms #057'
-  - '非家宽干净组 美国Columbus 机房 hysteria2 267ms #058'
-  - '非家宽干净组 新加坡Singapore 机房 vless 268ms #059'
-  - '非家宽干净组 美国Los Angeles 机房 vmess 272ms #060'
-  - '非家宽干净组 日本Tokyo 机房 vmess 273ms #061'
-  - '非家宽干净组 韩国Incheon 机房 hysteria2 280ms #062'
-  - '非家宽干净组 法国Paris 机房 ss 282ms #063'
-  - '非家宽干净组 荷兰Amsterdam 机房 vless 295ms #064'
-  - '非家宽干净组 IrelandDublin 机房 ss 302ms #065'
-  - '非家宽干净组 美国Chicago 机房 vless 303ms #066'
-  - '非家宽干净组 IrelandDublin 机房 ss 307ms #067'
-  - '非家宽干净组 IrelandDublin 机房 ss 309ms #068'
-  - '非家宽干净组 日本Tokyo 机房 hysteria2 311ms #069'
-  - '非家宽干净组 美国Chicago 机房 vless 317ms #070'
-  - '非家宽干净组 美国Newark 机房 vless 319ms #071'
-  - '非家宽干净组 ItalyFigino 机房 vmess 325ms #072'
-  - '非家宽干净组 美国Phoenix 机房 tuic 326ms #073'
-  - '非家宽干净组 德国Nuremberg 机房 vless 328ms #074'
-  - '非家宽干净组 德国Frankfurt am Main 机房 vless 332ms #075'
-  - '非家宽干净组 新加坡Singapore 机房 hysteria2 337ms #076'
-  - '非家宽干净组 法国Paris 机房 ss 340ms #077'
-  - '非家宽干净组 美国Newark 机房 vless 343ms #078'
-  - '非家宽干净组 加拿大Toronto 机房 vless 348ms #079'
-  - '非家宽干净组 美国Newark 机房 http 348ms #080'
+  - '干净组 香港Hong Kong 机房 hysteria2 94ms #001'
+  - '干净组 法国Paris 机房 ss 94ms #002'
+  - '干净组 法国Paris 机房 ss 94ms #003'
+  - '干净组 日本Tokyo 机房 trojan 95ms #004'
+  - '干净组 美国Newark 机房 vless 95ms #005'
+  - '干净组 德国Frankfurt 机房 ss 96ms #006'
+  - '干净组 IrelandDublin 机房 ss 96ms #007'
+  - '干净组 法国Paris 机房 ss 96ms #008'
+  - '干净组 美国Chicago 机房 vless 99ms #009'
+  - '干净组 法国Paris 机房 ss 100ms #010'
+  - '干净组 IrelandDublin 机房 ss 102ms #011'
+  - '干净组 SpainBarcelona 机房 ss 103ms #012'
+  - '干净组 德国Frankfurt Am Main 机房 vless 107ms #013'
+  - '干净组 德国Frankfurt am Main 机房 hysteria2 110ms #014'
+  - '干净组 LatviaRiga 机房 hysteria2 119ms #015'
+  - '干净组 IrelandDublin 机房 ss 120ms #016'
+  - '干净组 美国Newark 机房 vmess 120ms #017'
+  - '干净组 美国Chicago 机房 vless 123ms #018'
+  - '干净组 美国Seattle 机房 ss 134ms #019'
+  - '干净组 美国Newark 机房 vless 141ms #020'
+  - '干净组 美国Los Angeles 机房 vless 142ms #021'
+  - '干净组 美国Seattle 机房 vmess 143ms #022'
+  - '干净组 美国Newark 机房 vless 146ms #023'
+  - '干净组 新加坡Singapore 机房 hysteria2 149ms #024'
+  - '干净组 美国Redwood City 机房 vless 164ms #025'
+  - '干净组 美国Newark 机房 vless 166ms #026'
+  - '干净组 美国Newark 机房 vless 171ms #027'
+  - '干净组 PolandWarsaw 移动 vless 172ms #028'
+  - '干净组 加拿大Toronto 机房 vmess 183ms #029'
+  - '干净组 IndiaPune 机房 vless 190ms #030'
+  - '干净组 美国Newark 机房 vmess 192ms #031'
+  - '干净组 美国Newark 机房 vless 193ms #032'
+  - '干净组 加拿大Toronto 机房 vless 196ms #033'
+  - '干净组 美国Newark 机房 vmess 197ms #034'
+  - '干净组 德国Frankfurt 机房 ss 201ms #035'
+  - '干净组 美国St Louis 机房 vmess 208ms #036'
+  - '干净组 美国Newark 机房 vless 210ms #037'
+  - '干净组 IrelandDublin 机房 ss 212ms #038'
+  - '干净组 加拿大Toronto 机房 vless 213ms #039'
+  - '干净组 IrelandDublin 机房 ss 215ms #040'
+  - '干净组 澳大利亚South Brisbane 机房 vmess 215ms #041'
+  - '干净组 美国Newark 机房 vless 219ms #042'
+  - '干净组 英国Blackburn 机房 vmess 220ms #043'
+  - '干净组 英国Manchester 机房 vless 224ms #044'
+  - '干净组 IrelandDublin 机房 ss 225ms #045'
+  - '干净组 澳大利亚Sydney 机房 vless 232ms #046'
+  - '干净组 加拿大Toronto 机房 vless 236ms #047'
+  - '干净组 德国Frankfurt am Main 机房 vmess 238ms #048'
+  - '干净组 IrelandDublin 机房 ss 239ms #049'
+  - '干净组 德国Frankfurt am Main 机房 vless 239ms #050'
+  - '干净组 美国Newark 机房 vless 242ms #051'
+  - '干净组 IranFarrāshband 机房 hysteria2 246ms #052'
+  - '干净组 IrelandDublin 机房 ss 249ms #053'
+  - '干净组 美国Newark 机房 vless 249ms #054'
+  - '干净组 美国Newark 机房 vless 254ms #055'
+  - '干净组 MalaysiaKuala Lumpur 机房 ss 257ms #056'
+  - '干净组 美国Newark 机房 vless 264ms #057'
+  - '干净组 美国Columbus 机房 hysteria2 267ms #058'
+  - '干净组 新加坡Singapore 机房 vless 268ms #059'
+  - '干净组 美国Los Angeles 机房 vmess 272ms #060'
+  - '干净组 日本Tokyo 机房 vmess 273ms #061'
+  - '干净组 韩国Incheon 机房 hysteria2 280ms #062'
+  - '干净组 法国Paris 机房 ss 282ms #063'
+  - '干净组 荷兰Amsterdam 机房 vless 295ms #064'
+  - '干净组 IrelandDublin 机房 ss 302ms #065'
+  - '干净组 美国Chicago 机房 vless 303ms #066'
+  - '干净组 IrelandDublin 机房 ss 307ms #067'
+  - '干净组 IrelandDublin 机房 ss 309ms #068'
+  - '干净组 日本Tokyo 机房 hysteria2 311ms #069'
+  - '干净组 美国Chicago 机房 vless 317ms #070'
+  - '干净组 美国Newark 机房 vless 319ms #071'
+  - '干净组 ItalyFigino 机房 vmess 325ms #072'
+  - '干净组 美国Phoenix 机房 tuic 326ms #073'
+  - '干净组 德国Nuremberg 机房 vless 328ms #074'
+  - '干净组 德国Frankfurt am Main 机房 vless 332ms #075'
+  - '干净组 新加坡Singapore 机房 hysteria2 337ms #076'
+  - '干净组 法国Paris 机房 ss 340ms #077'
+  - '干净组 美国Newark 机房 vless 343ms #078'
+  - '干净组 加拿大Toronto 机房 vless 348ms #079'
+  - '干净组 美国Newark 机房 http 348ms #080'
 - name: 手动选择
   type: select
   proxies:
   - 自动测速
-  - '非家宽干净组 香港Hong Kong 机房 hysteria2 94ms #001'
-  - '非家宽干净组 法国Paris 机房 ss 94ms #002'
-  - '非家宽干净组 法国Paris 机房 ss 94ms #003'
-  - '非家宽干净组 日本Tokyo 机房 trojan 95ms #004'
-  - '非家宽干净组 美国Newark 机房 vless 95ms #005'
-  - '非家宽干净组 德国Frankfurt 机房 ss 96ms #006'
-  - '非家宽干净组 IrelandDublin 机房 ss 96ms #007'
-  - '非家宽干净组 法国Paris 机房 ss 96ms #008'
-  - '非家宽干净组 美国Chicago 机房 vless 99ms #009'
-  - '非家宽干净组 法国Paris 机房 ss 100ms #010'
-  - '非家宽干净组 IrelandDublin 机房 ss 102ms #011'
-  - '非家宽干净组 SpainBarcelona 机房 ss 103ms #012'
-  - '非家宽干净组 德国Frankfurt Am Main 机房 vless 107ms #013'
-  - '非家宽干净组 德国Frankfurt am Main 机房 hysteria2 110ms #014'
-  - '非家宽干净组 LatviaRiga 机房 hysteria2 119ms #015'
-  - '非家宽干净组 IrelandDublin 机房 ss 120ms #016'
-  - '非家宽干净组 美国Newark 机房 vmess 120ms #017'
-  - '非家宽干净组 美国Chicago 机房 vless 123ms #018'
-  - '非家宽干净组 美国Seattle 机房 ss 134ms #019'
-  - '非家宽干净组 美国Newark 机房 vless 141ms #020'
-  - '非家宽干净组 美国Los Angeles 机房 vless 142ms #021'
-  - '非家宽干净组 美国Seattle 机房 vmess 143ms #022'
-  - '非家宽干净组 美国Newark 机房 vless 146ms #023'
-  - '非家宽干净组 新加坡Singapore 机房 hysteria2 149ms #024'
-  - '非家宽干净组 美国Redwood City 机房 vless 164ms #025'
-  - '非家宽干净组 美国Newark 机房 vless 166ms #026'
-  - '非家宽干净组 美国Newark 机房 vless 171ms #027'
-  - '非家宽干净组 PolandWarsaw 移动 vless 172ms #028'
-  - '非家宽干净组 加拿大Toronto 机房 vmess 183ms #029'
-  - '非家宽干净组 IndiaPune 机房 vless 190ms #030'
-  - '非家宽干净组 美国Newark 机房 vmess 192ms #031'
-  - '非家宽干净组 美国Newark 机房 vless 193ms #032'
-  - '非家宽干净组 加拿大Toronto 机房 vless 196ms #033'
-  - '非家宽干净组 美国Newark 机房 vmess 197ms #034'
-  - '非家宽干净组 德国Frankfurt 机房 ss 201ms #035'
-  - '非家宽干净组 美国St Louis 机房 vmess 208ms #036'
-  - '非家宽干净组 美国Newark 机房 vless 210ms #037'
-  - '非家宽干净组 IrelandDublin 机房 ss 212ms #038'
-  - '非家宽干净组 加拿大Toronto 机房 vless 213ms #039'
-  - '非家宽干净组 IrelandDublin 机房 ss 215ms #040'
-  - '非家宽干净组 澳大利亚South Brisbane 机房 vmess 215ms #041'
-  - '非家宽干净组 美国Newark 机房 vless 219ms #042'
-  - '非家宽干净组 英国Blackburn 机房 vmess 220ms #043'
-  - '非家宽干净组 英国Manchester 机房 vless 224ms #044'
-  - '非家宽干净组 IrelandDublin 机房 ss 225ms #045'
-  - '非家宽干净组 澳大利亚Sydney 机房 vless 232ms #046'
-  - '非家宽干净组 加拿大Toronto 机房 vless 236ms #047'
-  - '非家宽干净组 德国Frankfurt am Main 机房 vmess 238ms #048'
-  - '非家宽干净组 IrelandDublin 机房 ss 239ms #049'
-  - '非家宽干净组 德国Frankfurt am Main 机房 vless 239ms #050'
-  - '非家宽干净组 美国Newark 机房 vless 242ms #051'
-  - '非家宽干净组 IranFarrāshband 机房 hysteria2 246ms #052'
-  - '非家宽干净组 IrelandDublin 机房 ss 249ms #053'
-  - '非家宽干净组 美国Newark 机房 vless 249ms #054'
-  - '非家宽干净组 美国Newark 机房 vless 254ms #055'
-  - '非家宽干净组 MalaysiaKuala Lumpur 机房 ss 257ms #056'
-  - '非家宽干净组 美国Newark 机房 vless 264ms #057'
-  - '非家宽干净组 美国Columbus 机房 hysteria2 267ms #058'
-  - '非家宽干净组 新加坡Singapore 机房 vless 268ms #059'
-  - '非家宽干净组 美国Los Angeles 机房 vmess 272ms #060'
-  - '非家宽干净组 日本Tokyo 机房 vmess 273ms #061'
-  - '非家宽干净组 韩国Incheon 机房 hysteria2 280ms #062'
-  - '非家宽干净组 法国Paris 机房 ss 282ms #063'
-  - '非家宽干净组 荷兰Amsterdam 机房 vless 295ms #064'
-  - '非家宽干净组 IrelandDublin 机房 ss 302ms #065'
-  - '非家宽干净组 美国Chicago 机房 vless 303ms #066'
-  - '非家宽干净组 IrelandDublin 机房 ss 307ms #067'
-  - '非家宽干净组 IrelandDublin 机房 ss 309ms #068'
-  - '非家宽干净组 日本Tokyo 机房 hysteria2 311ms #069'
-  - '非家宽干净组 美国Chicago 机房 vless 317ms #070'
-  - '非家宽干净组 美国Newark 机房 vless 319ms #071'
-  - '非家宽干净组 ItalyFigino 机房 vmess 325ms #072'
-  - '非家宽干净组 美国Phoenix 机房 tuic 326ms #073'
-  - '非家宽干净组 德国Nuremberg 机房 vless 328ms #074'
-  - '非家宽干净组 德国Frankfurt am Main 机房 vless 332ms #075'
-  - '非家宽干净组 新加坡Singapore 机房 hysteria2 337ms #076'
-  - '非家宽干净组 法国Paris 机房 ss 340ms #077'
-  - '非家宽干净组 美国Newark 机房 vless 343ms #078'
-  - '非家宽干净组 加拿大Toronto 机房 vless 348ms #079'
-  - '非家宽干净组 美国Newark 机房 http 348ms #080'
+  - '干净组 香港Hong Kong 机房 hysteria2 94ms #001'
+  - '干净组 法国Paris 机房 ss 94ms #002'
+  - '干净组 法国Paris 机房 ss 94ms #003'
+  - '干净组 日本Tokyo 机房 trojan 95ms #004'
+  - '干净组 美国Newark 机房 vless 95ms #005'
+  - '干净组 德国Frankfurt 机房 ss 96ms #006'
+  - '干净组 IrelandDublin 机房 ss 96ms #007'
+  - '干净组 法国Paris 机房 ss 96ms #008'
+  - '干净组 美国Chicago 机房 vless 99ms #009'
+  - '干净组 法国Paris 机房 ss 100ms #010'
+  - '干净组 IrelandDublin 机房 ss 102ms #011'
+  - '干净组 SpainBarcelona 机房 ss 103ms #012'
+  - '干净组 德国Frankfurt Am Main 机房 vless 107ms #013'
+  - '干净组 德国Frankfurt am Main 机房 hysteria2 110ms #014'
+  - '干净组 LatviaRiga 机房 hysteria2 119ms #015'
+  - '干净组 IrelandDublin 机房 ss 120ms #016'
+  - '干净组 美国Newark 机房 vmess 120ms #017'
+  - '干净组 美国Chicago 机房 vless 123ms #018'
+  - '干净组 美国Seattle 机房 ss 134ms #019'
+  - '干净组 美国Newark 机房 vless 141ms #020'
+  - '干净组 美国Los Angeles 机房 vless 142ms #021'
+  - '干净组 美国Seattle 机房 vmess 143ms #022'
+  - '干净组 美国Newark 机房 vless 146ms #023'
+  - '干净组 新加坡Singapore 机房 hysteria2 149ms #024'
+  - '干净组 美国Redwood City 机房 vless 164ms #025'
+  - '干净组 美国Newark 机房 vless 166ms #026'
+  - '干净组 美国Newark 机房 vless 171ms #027'
+  - '干净组 PolandWarsaw 移动 vless 172ms #028'
+  - '干净组 加拿大Toronto 机房 vmess 183ms #029'
+  - '干净组 IndiaPune 机房 vless 190ms #030'
+  - '干净组 美国Newark 机房 vmess 192ms #031'
+  - '干净组 美国Newark 机房 vless 193ms #032'
+  - '干净组 加拿大Toronto 机房 vless 196ms #033'
+  - '干净组 美国Newark 机房 vmess 197ms #034'
+  - '干净组 德国Frankfurt 机房 ss 201ms #035'
+  - '干净组 美国St Louis 机房 vmess 208ms #036'
+  - '干净组 美国Newark 机房 vless 210ms #037'
+  - '干净组 IrelandDublin 机房 ss 212ms #038'
+  - '干净组 加拿大Toronto 机房 vless 213ms #039'
+  - '干净组 IrelandDublin 机房 ss 215ms #040'
+  - '干净组 澳大利亚South Brisbane 机房 vmess 215ms #041'
+  - '干净组 美国Newark 机房 vless 219ms #042'
+  - '干净组 英国Blackburn 机房 vmess 220ms #043'
+  - '干净组 英国Manchester 机房 vless 224ms #044'
+  - '干净组 IrelandDublin 机房 ss 225ms #045'
+  - '干净组 澳大利亚Sydney 机房 vless 232ms #046'
+  - '干净组 加拿大Toronto 机房 vless 236ms #047'
+  - '干净组 德国Frankfurt am Main 机房 vmess 238ms #048'
+  - '干净组 IrelandDublin 机房 ss 239ms #049'
+  - '干净组 德国Frankfurt am Main 机房 vless 239ms #050'
+  - '干净组 美国Newark 机房 vless 242ms #051'
+  - '干净组 IranFarrāshband 机房 hysteria2 246ms #052'
+  - '干净组 IrelandDublin 机房 ss 249ms #053'
+  - '干净组 美国Newark 机房 vless 249ms #054'
+  - '干净组 美国Newark 机房 vless 254ms #055'
+  - '干净组 MalaysiaKuala Lumpur 机房 ss 257ms #056'
+  - '干净组 美国Newark 机房 vless 264ms #057'
+  - '干净组 美国Columbus 机房 hysteria2 267ms #058'
+  - '干净组 新加坡Singapore 机房 vless 268ms #059'
+  - '干净组 美国Los Angeles 机房 vmess 272ms #060'
+  - '干净组 日本Tokyo 机房 vmess 273ms #061'
+  - '干净组 韩国Incheon 机房 hysteria2 280ms #062'
+  - '干净组 法国Paris 机房 ss 282ms #063'
+  - '干净组 荷兰Amsterdam 机房 vless 295ms #064'
+  - '干净组 IrelandDublin 机房 ss 302ms #065'
+  - '干净组 美国Chicago 机房 vless 303ms #066'
+  - '干净组 IrelandDublin 机房 ss 307ms #067'
+  - '干净组 IrelandDublin 机房 ss 309ms #068'
+  - '干净组 日本Tokyo 机房 hysteria2 311ms #069'
+  - '干净组 美国Chicago 机房 vless 317ms #070'
+  - '干净组 美国Newark 机房 vless 319ms #071'
+  - '干净组 ItalyFigino 机房 vmess 325ms #072'
+  - '干净组 美国Phoenix 机房 tuic 326ms #073'
+  - '干净组 德国Nuremberg 机房 vless 328ms #074'
+  - '干净组 德国Frankfurt am Main 机房 vless 332ms #075'
+  - '干净组 新加坡Singapore 机房 hysteria2 337ms #076'
+  - '干净组 法国Paris 机房 ss 340ms #077'
+  - '干净组 美国Newark 机房 vless 343ms #078'
+  - '干净组 加拿大Toronto 机房 vless 348ms #079'
+  - '干净组 美国Newark 机房 http 348ms #080'
 rules:
 - MATCH,手动选择

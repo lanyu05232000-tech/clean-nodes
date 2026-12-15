@@ -199,7 +199,7 @@ def main():
     home_clean = sorted([r for r in recs if r["home"] and r["clean"]], key=lambda r: r["lat"])
     groups = {}
     groups["g1-home-clean.yaml"] = prep(home_clean[:80], "家宽干净组")
-    groups["g2-clean.yaml"] = prep(sorted([r for r in recs if r["clean"] and not r["home"]], key=lambda r: r["lat"])[:80], "非家宽干净组")
+    groups["g2-clean.yaml"] = prep(sorted([r for r in recs if r["clean"] and not r["home"]], key=lambda r: r["lat"])[:80], "干净组")
     groups["g3-fast.yaml"] = prep(sorted(recs, key=lambda r: r["lat"])[:80], "速度组")
     groups["g4-fast-clean.yaml"] = prep(sorted([r for r in recs if r["clean"]], key=lambda r: r["lat"])[:80], "速度干净组")
     groups["g5-best.yaml"] = prep(home_clean[:50], "最优组")
