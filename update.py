@@ -152,6 +152,60 @@ def write_sub(filename, proxies, group_name):
         f.write(base64.b64encode("\n".join(links).encode()).decode())
     return len(links)
 
+def _key(p):
+    return (p.get("type"), str(p["server"]).lower(), p["port"],
+            str(p.get("uuid") or p.get("password") or ""))
+
+def write_merged(named_groups, extra):
+    """单文件 clash.yaml: 五组 url-test + 总选择组, 节点去重合并。"""
+    merged, name_of, used_names = [], {}, set()
+    for _gname, proxies in named_groups:
+        for p in proxies:
+            k = _key(p)
+            if k in name_of:
+                continue
+            q = dict(p)
+            # 去掉组别前缀, 保留国家/属性/延迟; 重名加序号
+            base = str(q.get("name", "node")).split(" ", 1)[-1]
+            name, i = base, 2
+            while name in used_names:
+                name = f"{base} ({i})"; i += 1
+            used_names.add(name); q["name"] = name
+            name_of[k] = name; merged.append(q)
+    for p in extra:
+        if len(merged) >= 250:
+            break
+        k = _key(p)
+        if k in name_of:
+            continue
+        q = dict(p)
+        base = str(q.get("name", "node")).split(" ", 1)[-1]
+        name, i = base, 2
+        while name in used_names:
+            name = f"{base} ({i})"; i += 1
+        used_names.add(name); q["name"] = name
+        name_of[k] = name; merged.append(q)
+    proxy_groups, group_counts = [], {}
+    for gname, proxies in named_groups:
+        names = list(dict.fromkeys(name_of[_key(p)] for p in proxies if _key(p) in name_of))
+        group_counts[gname] = len(names)
+        proxy_groups.append({"name": gname, "type": "url-test",
+                             "url": "http://www.gstatic.com/generate_204",
+                             "interval": 300, "tolerance": 50, "proxies": names})
+    proxy_groups.insert(0, {"name": "总选择", "type": "select",
+                            "proxies": [g for g, _ in named_groups] + [p["name"] for p in merged]})
+    clash = {"port": 7890, "socks-port": 7891, "allow-lan": True, "mode": "rule",
+             "log-level": "info", "external-controller": "127.0.0.1:9090",
+             "proxies": merged, "proxy-groups": proxy_groups,
+             "rules": ["MATCH,总选择"]}
+    with open(os.path.join(OUT, "clash.yaml"), "w") as f:
+        yaml.safe_dump(clash, f, allow_unicode=True, sort_keys=False)
+    links = [l for l in (to_link(p) for p in merged) if l]
+    for txt in ("clash.txt", "v2ray.txt"):
+        with open(os.path.join(OUT, txt), "w") as f:
+            f.write(base64.b64encode("\n".join(links).encode()).decode())
+    return len(merged), len(links), group_counts
+
 COUNTRY_CN = {"Japan": "日本", "United States": "美国", "Hong Kong": "香港", "Singapore": "新加坡",
               "Taiwan": "台湾", "South Korea": "韩国", "Germany": "德国", "Netherlands": "荷兰",
               "United Kingdom": "英国", "France": "法国", "Canada": "加拿大", "Australia": "澳大利亚"}
@@ -209,27 +263,21 @@ def main():
     for proto, fn in [(("hysteria2", "hy2"), "hy2.yaml"), (("vless",), "vless.yaml")]:
         rs = sorted([r for r in recs if r["p"].get("type") in proto], key=lambda r: r["lat"])[:60]
         if rs: groups[fn] = prep(rs, proto[0].upper() + "组")
-    # 合并总订阅: 家宽+干净+速度 去重, 不足200用其余存活补
-    merged, seen = [], set()
-    for fn in ("g5-best.yaml", "g1-home-clean.yaml", "g4-fast-clean.yaml", "g2-clean.yaml", "g3-fast.yaml"):
-        for p in groups[fn]:
-            k = (p.get("type"), str(p["server"]).lower(), p["port"], str(p.get("uuid") or p.get("password") or ""))
-            if k not in seen: seen.add(k); merged.append(p)
-    if len(merged) < 220:
-        extra = prep(sorted(recs, key=lambda r: r["lat"])[len(merged):], "补充组")
-        for p in extra:
-            k = (p.get("type"), str(p["server"]).lower(), p["port"], str(p.get("uuid") or p.get("password") or ""))
-            if k not in seen: seen.add(k); merged.append(p)
-            if len(merged) >= 250: break
-    groups["clash.yaml"] = merged[:250]
     summary = {}
     for fn, proxies in groups.items():
         n = write_sub(fn, proxies, "手动选择")
         summary[fn] = {"nodes": len(proxies), "v2ray_links": n}
         print(fn, summary[fn])
-    # v2ray.txt = 合并组链接 (write_sub 已生成 clash.txt, 复制为 v2ray.txt)
-    with open(os.path.join(OUT, "clash.txt")) as f: data = f.read()
-    with open(os.path.join(OUT, "v2ray.txt"), "w") as f: f.write(data)
+    # 单文件合并订阅 clash.yaml: 五组 url-test + 总选择, 节点去重约250条
+    named_groups = [("家宽干净", groups["g1-home-clean.yaml"]),
+                    ("非家宽干净", groups["g2-clean.yaml"]),
+                    ("速度快", groups["g3-fast.yaml"]),
+                    ("速度快干净", groups["g4-fast-clean.yaml"]),
+                    ("最优组", groups["g5-best.yaml"])]
+    extra = prep(sorted(recs, key=lambda r: r["lat"]), "补充组")
+    n_nodes, n_links, group_counts = write_merged(named_groups, extra)
+    summary["clash.yaml"] = {"nodes": n_nodes, "v2ray_links": n_links, "proxy_groups": group_counts}
+    print("clash.yaml", summary["clash.yaml"])
     with open(os.path.join(OUT, "cache.json"), "w") as f:
         json.dump([{"p": {k: v for k, v in r["p"].items()}, "lat": r["lat"], "row": r["row"]} for r in recs], f, ensure_ascii=False, default=str)
     report = {"generated_at": time.strftime("%Y-%m-%d %H:%M:%S %z"),

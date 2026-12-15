@@ -3,7 +3,8 @@
 每天自动筛选更新，链接固定不变，内容换新。
 
 ## 订阅链接（Clash / FlClash）
-- 合并总订阅（250条）: https://raw.githubusercontent.com/lanyu05232000-tech/clean-nodes/main/clash.yaml
+- 单链接合并订阅（250条，内含五组 url-test + 总选择组）: https://raw.githubusercontent.com/lanyu05232000-tech/clean-nodes/main/clash.yaml
+  组: 家宽干净 / 非家宽干净 / 速度快 / 速度快干净 / 最优组（速度快干净家宽），在客户端里切换组即可
 - 合并总订阅 V2Ray: https://raw.githubusercontent.com/lanyu05232000-tech/clean-nodes/main/v2ray.txt
 - 1 家宽+干净: https://raw.githubusercontent.com/lanyu05232000-tech/clean-nodes/main/g1-home-clean.yaml
 - 2 非家宽但干净: https://raw.githubusercontent.com/lanyu05232000-tech/clean-nodes/main/g2-clean.yaml
