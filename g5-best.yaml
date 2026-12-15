@@ -5,150 +5,20 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: '最优组 日本Tokyo 家宽 vless 99ms #001'
-  type: vless
-  server: 23.175.24.80
-  port: 443
-  uuid: 1666cdd5-b83f-4dfd-bc46-3af4325e5d87
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE
-    short-id: 9c29d5bf24cadfba
-  flow: xtls-rprx-vision
-- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 105ms #002'
-  type: hysteria2
-  server: 45.139.196.60
-  port: 443
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  sni: cache.oneokser.com
-- name: '最优组 美国San Jose 家宽 hysteria2 121ms #003'
-  server: 173.249.207.119
-  port: 443
-  udp: true
-  type: hysteria2
-  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-  sni: cfg.summerleaf.me
-  skip-cert-verify: false
-- client-fingerprint: chrome
-  name: '最优组 香港Lau Fau Shan 家宽 vless 126ms #004'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  server: 210.0.244.253
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 143ms #005'
-  type: hysteria2
-  server: 178.17.58.55
-  port: 443
-  password: M2NbFywBXjS9Ova8SgqRrQkp
-  sni: de-tg.fastlanehosting.ru
-- name: '最优组 KyrgyzstanBishkek 家宽 vmess 164ms #006'
-  type: vmess
-  network: ws
-  server: 185.48.136.150
-  port: 443
-  uuid: 14bb927f-a4ec-4de7-90fb-388c1f69dbc1
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: sazgar22.zapto.org
-    path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '最优组 美国San Jose 家宽 vless 182ms #007'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
-    short-id: d1c51c91c8878dc1
-  server: 173.249.207.201
-  servername: aws.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
-- name: '最优组 澳大利亚Sydney 家宽 trojan 205ms #008'
-  password: UX82473651
-  port: 443
-  server: 87.121.33.113
-  skip-cert-verify: false
-  sni: glad-mallard.otter826.click
-  type: trojan
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '最优组 PolandWarsaw 家宽 vless 259ms #009'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  server: 31.59.159.22
-  servername: plk.milas.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
-- name: '最优组 德国Frankfurt am Main 家宽 vless 261ms #010'
-  type: vless
-  network: ws
-  server: 31.25.88.11
-  port: 443
-  uuid: 659a9075-d5ab-4fd2-bf34-b37043fae832
-  servername: nbhhh.mrcool.kdns.fr
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  packet-encoding: xudp
-  ws-opts:
-    headers:
-      Host: nbhhh.mrcool.kdns.fr
-    path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
-- name: '最优组 美国Los Angeles 家宽 vmess 279ms #011'
-  type: vmess
-  network: ws
-  server: 148.135.33.140
-  port: 443
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  skip-cert-verify: true
-  tls: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.31270022.xyz
-    path: /path/1704188270531
-- name: '最优组 美国Charlotte 家宽 vless 297ms #012'
-  server: 82.148.230.250
+- name: '最优组 美国Los Angeles 家宽 vless 97ms #001'
+  server: 38.76.150.25
   port: 443
   udp: true
   type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: '最优组 RussiaMoscow 家宽 hysteria2 304ms #013'
-  password: 95317ccf-0184-0001-a6c9-2157338f3f94
-  port: 443
-  server: 81.177.219.9
-  tls: false
-  type: hysteria2
-- name: '最优组 美国San Jose 家宽 vless 335ms #014'
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  servername: gateway.icloud.com
+  client-fingerprint: random
+- name: '最优组 美国San Jose 家宽 vless 114ms #002'
   server: 38.59.242.66
   port: 443
   udp: true
@@ -162,7 +32,84 @@ proxies:
     path: /
     headers:
       Host: senflarelink-node-6fsn9b.pages.dev
-- name: '最优组 FinlandHelsinki 家宽 vless 344ms #015'
+- name: '最优组 美国San Francisco 家宽 vmess 254ms #003'
+  type: vmess
+  server: 165.140.216.142
+  port: 443
+  uuid: b65a2d69-5634-42a2-e4be-54e8a6176900
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: '最优组 美国Charlotte 家宽 vless 300ms #004'
+  server: 82.148.230.250
+  port: 443
+  udp: true
+  type: vless
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  servername: www.apple.com
+  client-fingerprint: firefox
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '最优组 PolandWarsaw 家宽 vless 419ms #005'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  server: 31.59.159.25
+  servername: plk.milas.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
+- name: '最优组 美国San Jose 家宽 hysteria2 451ms #006'
+  server: 173.249.207.119
+  port: 443
+  udp: true
+  type: hysteria2
+  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
+  sni: cfg.summerleaf.me
+  skip-cert-verify: false
+- name: '最优组 日本Tokyo 家宽 vless 470ms #007'
+  type: vless
+  server: 23.175.24.80
+  port: 443
+  uuid: 1666cdd5-b83f-4dfd-bc46-3af4325e5d87
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE
+    short-id: 9c29d5bf24cadfba
+  flow: xtls-rprx-vision
+- name: '最优组 FinlandHelsinki 家宽 vless 533ms #008'
+  type: vless
+  network: ws
+  server: 193.233.199.59
+  port: 443
+  uuid: ff0b6ba8-bed0-4c4d-bbc9-23af47582615
+  servername: wstg.datasynctrue.online
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: wstg.datasynctrue.online
+    path: /api/connect
+- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 534ms #009'
+  type: hysteria2
+  server: 45.139.196.56
+  port: 443
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: edge1.oneokser.com
+- name: '最优组 FinlandHelsinki 家宽 vless 537ms #010'
   type: vless
   network: ws
   server: 62.60.229.255
@@ -179,62 +126,32 @@ proxies:
     headers:
       Host: billowing-scene-fd36.amirmohammad13860008.workers.dev
     path: /proxyip=13.192.18.59
-- name: '最优组 美国San Francisco 家宽 vmess 359ms #016'
-  type: vmess
-  server: 165.140.216.142
+- name: '最优组 美国New York 家宽 vless 538ms #011'
+  server: 217.60.132.11
   port: 443
-  uuid: b65a2d69-5634-42a2-e4be-54e8a6176900
-  alterId: 0
-  cipher: auto
-  tls: false
-- name: '最优组 IranTehran 家宽 vless 360ms #017'
+  udp: true
   type: vless
-  network: tcp
-  server: 176.120.18.155
-  port: 443
-  uuid: 91ae0ee9-8e0e-40fa-a641-8521d822ebfc
-  skip-cert-verify: false
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
   tls: true
-  udp: true
-  tfo: false
-- name: '最优组 日本Tokyo 家宽 hysteria2 376ms #018'
-  server: 38.207.136.9
+  reality-opts:
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
+  client-fingerprint: firefox
+- name: '最优组 美国Ashburn 家宽 vless 541ms #012'
+  server: 84.75.64.196
   port: 443
   udp: true
-  type: hysteria2
-  password: FuxeHy2_2026Pass
-  sni: jp.fuxe-source.top
-  skip-cert-verify: true
-- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 409ms #019'
-  type: hysteria2
-  server: 45.139.196.59
-  port: 443
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  sni: proxy.oneokser.com
-- name: '最优组 台湾New Taipei City 家宽 vless 412ms #020'
   type: vless
-  network: ws
-  server: 118.166.9.114
-  port: 443
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  servername: senflarelink-node-572hnr.pages.dev
+  uuid: cd600c44-1030-4a83-aab0-39ce3504c22d
   tls: true
-  udp: true
-  client-fingerprint: chrome
-  packet-encoding: xudp
-  ws-opts:
-    headers:
-      Host: senflarelink-node-572hnr.pages.dev
-    path: /
-- name: '最优组 澳大利亚Sydney 家宽 trojan 444ms #021'
-  password: UX82473651
-  port: 443
-  server: 87.121.33.206
-  skip-cert-verify: true
-  sni: inviting-serval.otter826.click
-  type: trojan
-  udp: true
-- name: '最优组 IsraelTel Aviv 家宽 vless 471ms #022'
+  reality-opts:
+    public-key: TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE
+    short-id: 8885adebb7620569
+  servername: 794b2ft.us9.hopnode.icu
+  client-fingerprint: ''
+- name: '最优组 IsraelTel Aviv 家宽 vless 613ms #013'
   server: 109.66.98.204
   port: 443
   udp: true
@@ -246,62 +163,68 @@ proxies:
     short-id: 9c698194d4fe48f4
   servername: e82d71t.pl10.hopnode.icu
   client-fingerprint: firefox
-- name: '最优组 台湾Taoyuan 家宽 vless 509ms #023'
-  server: 203.69.23.30
+- name: '最优组 澳大利亚Sydney 家宽 trojan 621ms #014'
+  server: 87.121.33.34
   port: 443
-  type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  tls: true
-  servername: senflarelink-node-6w75nm.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-6w75nm.pages.dev
-    v2ray-http-upgrade: false
-- name: '最优组 美国Los Angeles 家宽 vmess 523ms #024'
-  type: vmess
-  network: ws
-  server: 148.135.31.171
-  port: 443
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: liked-doe.otter826.click
   skip-cert-verify: true
-  tls: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.72672771.xyz
-    path: /path/1703924658447
-- name: '最优组 美国Los Angeles 家宽 vless 528ms #025'
-  server: 38.76.150.25
+- name: '最优组 RussiaMoscow 家宽 hysteria2 637ms #015'
+  password: 95317ccf-0184-0001-a6c9-2157338f3f94
+  port: 443
+  server: 81.177.219.9
+  tls: false
+  type: hysteria2
+- name: '最优组 德国Düsseldorf 家宽 vless 646ms #016'
+  server: 151.241.173.112
   port: 443
   udp: true
   type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: random
-- name: '最优组 美国Los Angeles 家宽 vmess 542ms #026'
-  type: vmess
+    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
+    short-id: 8a8fb1485bee7c6b
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: '最优组 日本Osaka 家宽 vless 648ms #017'
+  type: vless
   network: ws
-  server: 148.135.38.107
+  server: 66.245.218.247
   port: 443
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  skip-cert-verify: true
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
   tls: true
-  alterId: 64
-  cipher: auto
+  udp: true
+  client-fingerprint: chrome
+  encryption: none
+  ech-opts:
+    _dns: https://dns.alidns.com/dns-query
+    enable: true
+    query-server-name: cloudflare-ech.com
+  packet-encoding: xudp
   ws-opts:
     headers:
-      Host: www.13861936.xyz
-    path: /path/1704363182493
-- name: '最优组 KuwaitKuwait City 家宽 vmess 556ms #027'
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: '最优组 The NetherlandsAmsterdam 家宽 vless 708ms #018'
+  type: vless
+  server: 78.40.197.42
+  port: 443
+  uuid: 1faed7da-db1b-43e6-a5c6-9d765c230c22
+  network: tcp
+  tls: true
+  servername: www.blokker.nl
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
+    short-id: 99b8d353e73e0b27
+  flow: xtls-rprx-vision
+- name: '最优组 KuwaitKuwait City 家宽 vmess 733ms #019'
   type: vmess
   network: ws
   server: 94.128.12.238
@@ -315,58 +238,7 @@ proxies:
     headers:
       Host: sazgar.serveirc.com
     path: /
-- name: '最优组 美国San Francisco 家宽 vmess 580ms #028'
-  type: vmess
-  server: 165.140.216.141
-  port: 443
-  uuid: e7d72a8d-26f2-4b54-b366-0c43e0bcba7d
-  alterId: 0
-  cipher: auto
-  tls: false
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '最优组 IndonesiaCikarang 家宽 vless 603ms #029'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  server: 31.59.197.10
-  servername: nld.milas.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
-- name: '最优组 台湾New Taipei City 家宽 vless 639ms #030'
-  type: vless
-  network: ws
-  server: 140.115.53.51
-  port: 443
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  servername: senflarelink-node-p46avr.pages.dev
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  packet-encoding: xudp
-  ws-opts:
-    headers:
-      Host: senflarelink-node-p46avr.pages.dev
-    path: /
-- name: '最优组 KazakhstanAlmaty 家宽 vmess 671ms #031'
-  type: vmess
-  network: ws
-  server: 217.76.64.195
-  port: 443
-  uuid: 4abdf58e-0516-468d-9571-fe25cb4897ef
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: skuone.serveminecraft.net
-    path: /
-- name: '最优组 MongoliaUlan Bator 家宽 vmess 673ms #032'
+- name: '最优组 MongoliaUlan Bator 家宽 vmess 747ms #020'
   type: vmess
   network: ws
   server: 180.149.90.66
@@ -380,82 +252,47 @@ proxies:
     headers:
       Host: tabyan777.sytes.net
     path: /
-- name: '最优组 AlbaniaTirana 家宽 vless 691ms #033'
-  type: vless
-  server: 130.49.189.27
+- name: '最优组 KazakhstanAlmaty 家宽 vmess 756ms #021'
+  type: vmess
+  network: ws
+  server: 217.76.64.195
   port: 443
-  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
-  network: grpc
+  uuid: 4abdf58e-0516-468d-9571-fe25cb4897ef
+  skip-cert-verify: true
   tls: true
-  grpc-opts:
-    grpc-service-name: grpc
-  servername: dji.com
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: skuone.serveminecraft.net
+    path: /
+- name: '最优组 美国Ashburn 家宽 vless 763ms #022'
+  server: 84.75.64.231
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl26.hopnode.icu
   client-fingerprint: firefox
-  reality-opts:
-    public-key: Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0
-    short-id: 09487e55
-- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 695ms #034'
+- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 772ms #023'
   type: hysteria2
-  server: 45.139.196.53
+  server: 45.139.196.59
   port: 443
   password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  sni: us.oneokser.com
-- name: '最优组 美国Ashburn 家宽 vless 706ms #035'
-  server: 84.75.64.196
-  port: 443
-  udp: true
-  type: vless
-  uuid: cd600c44-1030-4a83-aab0-39ce3504c22d
-  tls: true
-  reality-opts:
-    public-key: TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE
-    short-id: 8885adebb7620569
-  servername: 794b2ft.us9.hopnode.icu
-  client-fingerprint: ''
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '最优组 IsraelTel Aviv 家宽 vless 709ms #036'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
-    short-id: 174f04d72624a174
-  server: 109.66.98.59
-  servername: e9cc2et.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 90b92c89-a06d-4e83-8ea9-75f95bdb3824
-- name: '最优组 新加坡Singapore 家宽 vless 712ms #037'
-  server: 163.128.98.245
-  port: 443
-  udp: true
-  type: vless
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-    short-id: f85930b7b7fd1b57
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 730ms #038'
+  sni: proxy.oneokser.com
+- name: '最优组 德国Limburg an der Lahn 家宽 hysteria2 772ms #024'
   type: hysteria2
-  server: 45.139.196.56
+  server: 185.250.41.245
   port: 443
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  sni: edge1.oneokser.com
-- name: '最优组 The NetherlandsAmsterdam 家宽 vless 736ms #039'
-  type: vless
-  network: xhttp
-  server: 185.19.33.54
-  port: 443
-  uuid: Nitro_Skybot
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: '最优组 美国New York 家宽 vless 738ms #040'
+  password: cFihfSrWtH
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: T.me/V2RayyNGvpn
+- name: '最优组 美国New York 家宽 vless 792ms #025'
   server: 38.125.120.177
   port: 443
   udp: true
@@ -468,9 +305,78 @@ proxies:
     short-id: 472c65f5eb2cec18
   servername: www.apple.com
   client-fingerprint: chrome
+- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 792ms #026'
+  type: hysteria2
+  server: 45.139.196.53
+  port: 443
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: us.oneokser.com
+- name: '最优组 日本Shinagawa 家宽 vless 798ms #027'
+  server: 103.56.219.242
+  port: 443
+  udp: true
+  type: vless
+  uuid: c6216cae-2895-4289-bd19-f1aafb8319ef
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: XPYDkIriMjoMkMynC1H0p4eRs2-6-Jrwl9iUwHcjQxQ
+    short-id: 34f8e58be7d7693c
+  servername: www.apple.com
+  client-fingerprint: chrome
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '最优组 IsraelTel Aviv 家宽 vless 764ms #041'
+  name: '最优组 IndonesiaCikarang 家宽 vless 798ms #028'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  server: 31.59.197.10
+  servername: nld.milas.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
+- name: '最优组 日本Minato 家宽 vless 815ms #029'
+  type: vless
+  network: ws
+  server: 207.65.189.9
+  port: 443
+  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
+  servername: spsudu.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: spsudu.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '最优组 香港Lau Fau Shan 家宽 vless 824ms #030'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  server: 210.0.244.253
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+- name: '最优组 新加坡Singapore 家宽 trojan 827ms #031'
+  server: 45.135.228.80
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: faithful-lemming.otter826.click
+  skip-cert-verify: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '最优组 IsraelTel Aviv 家宽 vless 834ms #032'
   network: tcp
   port: 443
   reality-opts:
@@ -482,7 +388,68 @@ proxies:
   type: vless
   udp: true
   uuid: e9ba22e6-6a65-404a-a117-7a512332506e
-- name: '最优组 美国Ashburn 家宽 vless 772ms #042'
+- name: '最优组 德国Düsseldorf 家宽 vless 840ms #033'
+  server: 151.241.173.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9be4a83d-3717-418d-a845-e49147cf7d63
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
+    short-id: c0129ed0f372d951
+  servername: www.apple.com
+  client-fingerprint: chrome
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '最优组 IsraelTel Aviv 家宽 vless 840ms #034'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  server: 109.66.98.59
+  servername: e9cc2et.se-p1.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90b92c89-a06d-4e83-8ea9-75f95bdb3824
+- name: '最优组 IsraelTel Aviv 家宽 vless 841ms #035'
+  server: 109.66.98.234
+  port: 443
+  udp: true
+  type: vless
+  uuid: 80d28ffe-b740-43cf-afb5-ed81bc67ef44
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KgB6-yQIke7GAT3ff88xCnaiTRko2D3OteXtHGka4Sc
+    short-id: 880a58547b9d2908
+  servername: 0bc585t.nl14.hopnode.icu
+  client-fingerprint: firefox
+- name: '最优组 美国Kansas City 家宽 vless 851ms #036'
+  server: 109.104.152.88
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: '最优组 日本Tokyo 家宽 hysteria2 878ms #037'
+  server: 38.207.136.9
+  port: 443
+  udp: true
+  type: hysteria2
+  password: FuxeHy2_2026Pass
+  sni: jp.fuxe-source.top
+  skip-cert-verify: true
+- name: '最优组 美国Ashburn 家宽 vless 894ms #038'
   type: vless
   server: 84.75.64.239
   port: 443
@@ -493,96 +460,41 @@ proxies:
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
     short-id: 3c32e1d148f1b29c
-- name: '最优组 德国Limburg an der Lahn 家宽 hysteria2 774ms #043'
-  type: hysteria2
-  server: 185.250.41.245
-  port: 443
-  password: cFihfSrWtH
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: T.me/V2RayyNGvpn
-- name: '最优组 The NetherlandsAmsterdam 家宽 vless 792ms #044'
-  type: vless
-  server: 78.40.197.42
-  port: 443
-  uuid: 1faed7da-db1b-43e6-a5c6-9d765c230c22
-  network: tcp
-  tls: true
-  servername: www.blokker.nl
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
-    short-id: 99b8d353e73e0b27
-  flow: xtls-rprx-vision
-- name: '最优组 美国Los Angeles 家宽 vmess 804ms #045'
+- name: '最优组 美国San Francisco 家宽 vmess 901ms #039'
   type: vmess
-  network: ws
-  server: 148.135.14.99
+  server: 165.140.216.141
   port: 443
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  skip-cert-verify: true
-  tls: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.20414124.xyz
-    path: /path/1704188270531
-- name: '最优组 德国Düsseldorf 家宽 vless 807ms #046'
-  server: 151.241.173.112
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
-    short-id: 8a8fb1485bee7c6b
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: '最优组 RussiaMoscow 家宽 vless 825ms #047'
-  server: 83.141.93.103
-  port: 443
-  udp: true
-  type: vless
-  uuid: c763540b-7d25-4490-b01a-47893514ff58
-  tls: true
-  reality-opts:
-    public-key: Kd-CdSxYQm2p-0p_tF_lkXN07vafGfvg0OpbKEG9QUk
-    short-id: 9c644068d147f1ac
-  servername: assets.sosun4ik.top
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-matryoshka-rufi2
-- name: '最优组 美国Los Angeles 家宽 vmess 843ms #048'
-  type: vmess
-  network: ws
-  server: 128.14.162.48
-  port: 443
-  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-  skip-cert-verify: true
-  tls: true
+  uuid: e7d72a8d-26f2-4b54-b366-0c43e0bcba7d
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: clash6.ssr-free.xyz
-    path: /dongtaiwang.com
-- name: '最优组 德国Frankfurt am Main 家宽 vless 853ms #049'
-  type: vless
-  server: 179.254.166.3
+  tls: false
+- name: '最优组 美国Kansas City 家宽 ss 934ms #040'
+  server: 109.104.152.88
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 944ms #041'
+  type: hysteria2
+  server: 178.17.58.55
   port: 443
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-  network: grpc
-  tls: true
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  servername: graphregion.cleanfoodshop.org
-  client-fingerprint: firefox
+  password: M2NbFywBXjS9Ova8SgqRrQkp
+  sni: de-tg.fastlanehosting.ru
 - client-fingerprint: firefox
-  name: '最优组 香港Hong Kong 家宽 vless 896ms #050'
+  name: '最优组 香港Hong Kong 家宽 vless 967ms #042'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
+    short-id: 392a64e80208ccbf
+  server: 82.24.145.123
+  servername: ac41bet.lt1.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
+- client-fingerprint: firefox
+  name: '最优组 香港Hong Kong 家宽 vless 1002ms #043'
   network: tcp
   port: 443
   reality-opts:
@@ -594,6 +506,88 @@ proxies:
   type: vless
   udp: true
   uuid: 6ea4aaa2-644d-46b1-bafe-d28c08cf3f98
+- name: '最优组 德国Frankfurt am Main 家宽 hysteria2 1006ms #044'
+  type: hysteria2
+  server: 45.139.196.60
+  port: 443
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: cache.oneokser.com
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '最优组 PolandWarsaw 家宽 vless 1024ms #045'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  server: 31.59.159.22
+  servername: plk.milas.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
+- name: '最优组 德国Frankfurt am Main 家宽 vless 1028ms #046'
+  type: vless
+  network: ws
+  server: 31.25.88.11
+  port: 443
+  uuid: 659a9075-d5ab-4fd2-bf34-b37043fae832
+  servername: nbhhh.mrcool.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: nbhhh.mrcool.kdns.fr
+    path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
+- name: '最优组 美国Santa Clara 家宽 vmess 1044ms #047'
+  server: 23.157.40.85
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '最优组 新加坡Singapore 家宽 vless 1058ms #048'
+  server: 163.128.98.245
+  port: 443
+  udp: true
+  type: vless
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: '最优组 BulgariaBurgas 家宽 vmess 1058ms #049'
+  type: vmess
+  network: grpc
+  server: 95.164.37.67
+  port: 443
+  uuid: 81594e2a-a2a1-4190-9a62-dc389f829807
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '最优组 美国San Jose 家宽 vless 1069ms #050'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
+    short-id: d1c51c91c8878dc1
+  server: 173.249.207.201
+  servername: aws.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
 proxy-groups:
 - name: 自动测速
   type: url-test
@@ -601,109 +595,109 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - '最优组 日本Tokyo 家宽 vless 99ms #001'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 105ms #002'
-  - '最优组 美国San Jose 家宽 hysteria2 121ms #003'
-  - '最优组 香港Lau Fau Shan 家宽 vless 126ms #004'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 143ms #005'
-  - '最优组 KyrgyzstanBishkek 家宽 vmess 164ms #006'
-  - '最优组 美国San Jose 家宽 vless 182ms #007'
-  - '最优组 澳大利亚Sydney 家宽 trojan 205ms #008'
-  - '最优组 PolandWarsaw 家宽 vless 259ms #009'
-  - '最优组 德国Frankfurt am Main 家宽 vless 261ms #010'
-  - '最优组 美国Los Angeles 家宽 vmess 279ms #011'
-  - '最优组 美国Charlotte 家宽 vless 297ms #012'
-  - '最优组 RussiaMoscow 家宽 hysteria2 304ms #013'
-  - '最优组 美国San Jose 家宽 vless 335ms #014'
-  - '最优组 FinlandHelsinki 家宽 vless 344ms #015'
-  - '最优组 美国San Francisco 家宽 vmess 359ms #016'
-  - '最优组 IranTehran 家宽 vless 360ms #017'
-  - '最优组 日本Tokyo 家宽 hysteria2 376ms #018'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 409ms #019'
-  - '最优组 台湾New Taipei City 家宽 vless 412ms #020'
-  - '最优组 澳大利亚Sydney 家宽 trojan 444ms #021'
-  - '最优组 IsraelTel Aviv 家宽 vless 471ms #022'
-  - '最优组 台湾Taoyuan 家宽 vless 509ms #023'
-  - '最优组 美国Los Angeles 家宽 vmess 523ms #024'
-  - '最优组 美国Los Angeles 家宽 vless 528ms #025'
-  - '最优组 美国Los Angeles 家宽 vmess 542ms #026'
-  - '最优组 KuwaitKuwait City 家宽 vmess 556ms #027'
-  - '最优组 美国San Francisco 家宽 vmess 580ms #028'
-  - '最优组 IndonesiaCikarang 家宽 vless 603ms #029'
-  - '最优组 台湾New Taipei City 家宽 vless 639ms #030'
-  - '最优组 KazakhstanAlmaty 家宽 vmess 671ms #031'
-  - '最优组 MongoliaUlan Bator 家宽 vmess 673ms #032'
-  - '最优组 AlbaniaTirana 家宽 vless 691ms #033'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 695ms #034'
-  - '最优组 美国Ashburn 家宽 vless 706ms #035'
-  - '最优组 IsraelTel Aviv 家宽 vless 709ms #036'
-  - '最优组 新加坡Singapore 家宽 vless 712ms #037'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 730ms #038'
-  - '最优组 The NetherlandsAmsterdam 家宽 vless 736ms #039'
-  - '最优组 美国New York 家宽 vless 738ms #040'
-  - '最优组 IsraelTel Aviv 家宽 vless 764ms #041'
-  - '最优组 美国Ashburn 家宽 vless 772ms #042'
-  - '最优组 德国Limburg an der Lahn 家宽 hysteria2 774ms #043'
-  - '最优组 The NetherlandsAmsterdam 家宽 vless 792ms #044'
-  - '最优组 美国Los Angeles 家宽 vmess 804ms #045'
-  - '最优组 德国Düsseldorf 家宽 vless 807ms #046'
-  - '最优组 RussiaMoscow 家宽 vless 825ms #047'
-  - '最优组 美国Los Angeles 家宽 vmess 843ms #048'
-  - '最优组 德国Frankfurt am Main 家宽 vless 853ms #049'
-  - '最优组 香港Hong Kong 家宽 vless 896ms #050'
+  - '最优组 美国Los Angeles 家宽 vless 97ms #001'
+  - '最优组 美国San Jose 家宽 vless 114ms #002'
+  - '最优组 美国San Francisco 家宽 vmess 254ms #003'
+  - '最优组 美国Charlotte 家宽 vless 300ms #004'
+  - '最优组 PolandWarsaw 家宽 vless 419ms #005'
+  - '最优组 美国San Jose 家宽 hysteria2 451ms #006'
+  - '最优组 日本Tokyo 家宽 vless 470ms #007'
+  - '最优组 FinlandHelsinki 家宽 vless 533ms #008'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 534ms #009'
+  - '最优组 FinlandHelsinki 家宽 vless 537ms #010'
+  - '最优组 美国New York 家宽 vless 538ms #011'
+  - '最优组 美国Ashburn 家宽 vless 541ms #012'
+  - '最优组 IsraelTel Aviv 家宽 vless 613ms #013'
+  - '最优组 澳大利亚Sydney 家宽 trojan 621ms #014'
+  - '最优组 RussiaMoscow 家宽 hysteria2 637ms #015'
+  - '最优组 德国Düsseldorf 家宽 vless 646ms #016'
+  - '最优组 日本Osaka 家宽 vless 648ms #017'
+  - '最优组 The NetherlandsAmsterdam 家宽 vless 708ms #018'
+  - '最优组 KuwaitKuwait City 家宽 vmess 733ms #019'
+  - '最优组 MongoliaUlan Bator 家宽 vmess 747ms #020'
+  - '最优组 KazakhstanAlmaty 家宽 vmess 756ms #021'
+  - '最优组 美国Ashburn 家宽 vless 763ms #022'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 772ms #023'
+  - '最优组 德国Limburg an der Lahn 家宽 hysteria2 772ms #024'
+  - '最优组 美国New York 家宽 vless 792ms #025'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 792ms #026'
+  - '最优组 日本Shinagawa 家宽 vless 798ms #027'
+  - '最优组 IndonesiaCikarang 家宽 vless 798ms #028'
+  - '最优组 日本Minato 家宽 vless 815ms #029'
+  - '最优组 香港Lau Fau Shan 家宽 vless 824ms #030'
+  - '最优组 新加坡Singapore 家宽 trojan 827ms #031'
+  - '最优组 IsraelTel Aviv 家宽 vless 834ms #032'
+  - '最优组 德国Düsseldorf 家宽 vless 840ms #033'
+  - '最优组 IsraelTel Aviv 家宽 vless 840ms #034'
+  - '最优组 IsraelTel Aviv 家宽 vless 841ms #035'
+  - '最优组 美国Kansas City 家宽 vless 851ms #036'
+  - '最优组 日本Tokyo 家宽 hysteria2 878ms #037'
+  - '最优组 美国Ashburn 家宽 vless 894ms #038'
+  - '最优组 美国San Francisco 家宽 vmess 901ms #039'
+  - '最优组 美国Kansas City 家宽 ss 934ms #040'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 944ms #041'
+  - '最优组 香港Hong Kong 家宽 vless 967ms #042'
+  - '最优组 香港Hong Kong 家宽 vless 1002ms #043'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 1006ms #044'
+  - '最优组 PolandWarsaw 家宽 vless 1024ms #045'
+  - '最优组 德国Frankfurt am Main 家宽 vless 1028ms #046'
+  - '最优组 美国Santa Clara 家宽 vmess 1044ms #047'
+  - '最优组 新加坡Singapore 家宽 vless 1058ms #048'
+  - '最优组 BulgariaBurgas 家宽 vmess 1058ms #049'
+  - '最优组 美国San Jose 家宽 vless 1069ms #050'
 - name: 手动选择
   type: select
   proxies:
   - 自动测速
-  - '最优组 日本Tokyo 家宽 vless 99ms #001'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 105ms #002'
-  - '最优组 美国San Jose 家宽 hysteria2 121ms #003'
-  - '最优组 香港Lau Fau Shan 家宽 vless 126ms #004'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 143ms #005'
-  - '最优组 KyrgyzstanBishkek 家宽 vmess 164ms #006'
-  - '最优组 美国San Jose 家宽 vless 182ms #007'
-  - '最优组 澳大利亚Sydney 家宽 trojan 205ms #008'
-  - '最优组 PolandWarsaw 家宽 vless 259ms #009'
-  - '最优组 德国Frankfurt am Main 家宽 vless 261ms #010'
-  - '最优组 美国Los Angeles 家宽 vmess 279ms #011'
-  - '最优组 美国Charlotte 家宽 vless 297ms #012'
-  - '最优组 RussiaMoscow 家宽 hysteria2 304ms #013'
-  - '最优组 美国San Jose 家宽 vless 335ms #014'
-  - '最优组 FinlandHelsinki 家宽 vless 344ms #015'
-  - '最优组 美国San Francisco 家宽 vmess 359ms #016'
-  - '最优组 IranTehran 家宽 vless 360ms #017'
-  - '最优组 日本Tokyo 家宽 hysteria2 376ms #018'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 409ms #019'
-  - '最优组 台湾New Taipei City 家宽 vless 412ms #020'
-  - '最优组 澳大利亚Sydney 家宽 trojan 444ms #021'
-  - '最优组 IsraelTel Aviv 家宽 vless 471ms #022'
-  - '最优组 台湾Taoyuan 家宽 vless 509ms #023'
-  - '最优组 美国Los Angeles 家宽 vmess 523ms #024'
-  - '最优组 美国Los Angeles 家宽 vless 528ms #025'
-  - '最优组 美国Los Angeles 家宽 vmess 542ms #026'
-  - '最优组 KuwaitKuwait City 家宽 vmess 556ms #027'
-  - '最优组 美国San Francisco 家宽 vmess 580ms #028'
-  - '最优组 IndonesiaCikarang 家宽 vless 603ms #029'
-  - '最优组 台湾New Taipei City 家宽 vless 639ms #030'
-  - '最优组 KazakhstanAlmaty 家宽 vmess 671ms #031'
-  - '最优组 MongoliaUlan Bator 家宽 vmess 673ms #032'
-  - '最优组 AlbaniaTirana 家宽 vless 691ms #033'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 695ms #034'
-  - '最优组 美国Ashburn 家宽 vless 706ms #035'
-  - '最优组 IsraelTel Aviv 家宽 vless 709ms #036'
-  - '最优组 新加坡Singapore 家宽 vless 712ms #037'
-  - '最优组 德国Frankfurt am Main 家宽 hysteria2 730ms #038'
-  - '最优组 The NetherlandsAmsterdam 家宽 vless 736ms #039'
-  - '最优组 美国New York 家宽 vless 738ms #040'
-  - '最优组 IsraelTel Aviv 家宽 vless 764ms #041'
-  - '最优组 美国Ashburn 家宽 vless 772ms #042'
-  - '最优组 德国Limburg an der Lahn 家宽 hysteria2 774ms #043'
-  - '最优组 The NetherlandsAmsterdam 家宽 vless 792ms #044'
-  - '最优组 美国Los Angeles 家宽 vmess 804ms #045'
-  - '最优组 德国Düsseldorf 家宽 vless 807ms #046'
-  - '最优组 RussiaMoscow 家宽 vless 825ms #047'
-  - '最优组 美国Los Angeles 家宽 vmess 843ms #048'
-  - '最优组 德国Frankfurt am Main 家宽 vless 853ms #049'
-  - '最优组 香港Hong Kong 家宽 vless 896ms #050'
+  - '最优组 美国Los Angeles 家宽 vless 97ms #001'
+  - '最优组 美国San Jose 家宽 vless 114ms #002'
+  - '最优组 美国San Francisco 家宽 vmess 254ms #003'
+  - '最优组 美国Charlotte 家宽 vless 300ms #004'
+  - '最优组 PolandWarsaw 家宽 vless 419ms #005'
+  - '最优组 美国San Jose 家宽 hysteria2 451ms #006'
+  - '最优组 日本Tokyo 家宽 vless 470ms #007'
+  - '最优组 FinlandHelsinki 家宽 vless 533ms #008'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 534ms #009'
+  - '最优组 FinlandHelsinki 家宽 vless 537ms #010'
+  - '最优组 美国New York 家宽 vless 538ms #011'
+  - '最优组 美国Ashburn 家宽 vless 541ms #012'
+  - '最优组 IsraelTel Aviv 家宽 vless 613ms #013'
+  - '最优组 澳大利亚Sydney 家宽 trojan 621ms #014'
+  - '最优组 RussiaMoscow 家宽 hysteria2 637ms #015'
+  - '最优组 德国Düsseldorf 家宽 vless 646ms #016'
+  - '最优组 日本Osaka 家宽 vless 648ms #017'
+  - '最优组 The NetherlandsAmsterdam 家宽 vless 708ms #018'
+  - '最优组 KuwaitKuwait City 家宽 vmess 733ms #019'
+  - '最优组 MongoliaUlan Bator 家宽 vmess 747ms #020'
+  - '最优组 KazakhstanAlmaty 家宽 vmess 756ms #021'
+  - '最优组 美国Ashburn 家宽 vless 763ms #022'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 772ms #023'
+  - '最优组 德国Limburg an der Lahn 家宽 hysteria2 772ms #024'
+  - '最优组 美国New York 家宽 vless 792ms #025'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 792ms #026'
+  - '最优组 日本Shinagawa 家宽 vless 798ms #027'
+  - '最优组 IndonesiaCikarang 家宽 vless 798ms #028'
+  - '最优组 日本Minato 家宽 vless 815ms #029'
+  - '最优组 香港Lau Fau Shan 家宽 vless 824ms #030'
+  - '最优组 新加坡Singapore 家宽 trojan 827ms #031'
+  - '最优组 IsraelTel Aviv 家宽 vless 834ms #032'
+  - '最优组 德国Düsseldorf 家宽 vless 840ms #033'
+  - '最优组 IsraelTel Aviv 家宽 vless 840ms #034'
+  - '最优组 IsraelTel Aviv 家宽 vless 841ms #035'
+  - '最优组 美国Kansas City 家宽 vless 851ms #036'
+  - '最优组 日本Tokyo 家宽 hysteria2 878ms #037'
+  - '最优组 美国Ashburn 家宽 vless 894ms #038'
+  - '最优组 美国San Francisco 家宽 vmess 901ms #039'
+  - '最优组 美国Kansas City 家宽 ss 934ms #040'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 944ms #041'
+  - '最优组 香港Hong Kong 家宽 vless 967ms #042'
+  - '最优组 香港Hong Kong 家宽 vless 1002ms #043'
+  - '最优组 德国Frankfurt am Main 家宽 hysteria2 1006ms #044'
+  - '最优组 PolandWarsaw 家宽 vless 1024ms #045'
+  - '最优组 德国Frankfurt am Main 家宽 vless 1028ms #046'
+  - '最优组 美国Santa Clara 家宽 vmess 1044ms #047'
+  - '最优组 新加坡Singapore 家宽 vless 1058ms #048'
+  - '最优组 BulgariaBurgas 家宽 vmess 1058ms #049'
+  - '最优组 美国San Jose 家宽 vless 1069ms #050'
 rules:
 - MATCH,手动选择

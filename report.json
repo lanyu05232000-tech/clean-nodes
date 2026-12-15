@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15 16:43:15 +0000",
+ "generated_at": "2026-12-15 17:23:57 +0000",
  "sources": [
   "snakem982/proxypool",
   "meroseem/acaesub",
@@ -15,9 +15,9 @@
  ],
  "pool": 4665,
  "tested": 4665,
- "alive": 2062,
+ "alive": 2067,
  "home_found": 231,
- "clean_found": 777,
+ "clean_found": 816,
  "groups": {
   "g1-home-clean.yaml": {
    "nodes": 80,
@@ -25,27 +25,27 @@
   },
   "g2-clean.yaml": {
    "nodes": 80,
-   "v2ray_links": 79
+   "v2ray_links": 77
   },
   "g3-fast.yaml": {
    "nodes": 80,
-   "v2ray_links": 79
+   "v2ray_links": 74
   },
   "g4-fast-clean.yaml": {
    "nodes": 80,
-   "v2ray_links": 79
+   "v2ray_links": 77
   },
   "g5-best.yaml": {
    "nodes": 50,
    "v2ray_links": 50
   },
   "jp.yaml": {
-   "nodes": 50,
-   "v2ray_links": 50
+   "nodes": 52,
+   "v2ray_links": 52
   },
   "us.yaml": {
    "nodes": 60,
-   "v2ray_links": 58
+   "v2ray_links": 57
   },
   "hk.yaml": {
    "nodes": 21,
@@ -61,7 +61,7 @@
   },
   "clash.yaml": {
    "nodes": 250,
-   "v2ray_links": 244,
+   "v2ray_links": 240,
    "proxy_groups": {
     "家宽干净": 80,
     "非家宽干净": 80,
