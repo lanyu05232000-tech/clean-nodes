@@ -5,30 +5,7 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: '日本组 日本Tokyo 机房 trojan 925ms #001'
-  type: trojan
-  network: tcp
-  server: 154.31.114.10
-  port: 443
-  password: an70aOaIjcCF43gOlSB6eKER53Z38DYDx8l9RCSCpYTwXS3pueyAqyFZx2zDNA
-  skip-cert-verify: true
-  udp: true
-  sni: plowman.meijireform.com
-- name: '日本组 日本Tokyo 机房 trojan 1033ms #002'
-  type: trojan
-  network: tcp
-  server: 103.125.216.18
-  port: 443
-  password: T9qoEuuxUEa9Dk3KxnTWrs6J8ilng9sCIf
-  skip-cert-verify: false
-- name: '日本组 日本Tokyo 机房 trojan 1033ms #003'
-  type: trojan
-  network: tcp
-  server: 103.125.216.68
-  port: 443
-  password: T9qoEuuxUEa9Dk3KxnTWrs6J8ilng9sCIf
-  skip-cert-verify: false
-- name: '日本组 日本Tokyo 机房 trojan 1068ms #004'
+- name: '日本组 日本Tokyo 机房 trojan 95ms #001'
   type: trojan
   network: ws
   server: 172.104.120.92
@@ -46,7 +23,42 @@ proxies:
     headers:
       Host: hhcm.hhxaf.cc.cd
     path: /
-- name: '日本组 日本Tokyo 机房 trojan 1113ms #005'
+- name: '日本组 日本Tokyo 机房 trojan 96ms #002'
+  type: trojan
+  network: tcp
+  server: 103.125.216.18
+  port: 443
+  password: T9qoEuuxUEa9Dk3KxnTWrs6J8ilng9sCIf
+  skip-cert-verify: false
+- name: '日本组 日本Tokyo 机房 trojan 96ms #003'
+  type: trojan
+  network: tcp
+  server: 103.125.216.68
+  port: 443
+  password: T9qoEuuxUEa9Dk3KxnTWrs6J8ilng9sCIf
+  skip-cert-verify: false
+- name: '日本组 日本Tokyo 机房 trojan 98ms #004'
+  type: trojan
+  network: ws
+  server: 156.246.91.9
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 102ms #005'
+  type: trojan
+  network: tcp
+  server: 154.31.114.10
+  port: 443
+  password: an70aOaIjcCF43gOlSB6eKER53Z38DYDx8l9RCSCpYTwXS3pueyAqyFZx2zDNA
+  skip-cert-verify: true
+  udp: true
+  sni: plowman.meijireform.com
+- name: '日本组 日本Tokyo 机房 trojan 102ms #006'
   type: trojan
   network: ws
   server: 172.104.86.229
@@ -64,19 +76,46 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: '日本组 日本Tokyo 机房 trojan 1205ms #006'
-  type: trojan
+- name: '日本组 日本Tokyo 机房 vmess 104ms #007'
+  type: vmess
   network: ws
-  server: 156.246.91.9
+  server: 92.38.178.93
   port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  sni: hhcm.hhxaf.cc.cd
-  client-fingerprint: chrome
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: hhcm.hhxaf.cc.cd
-    path: /
-- name: '日本组 日本Tokyo 机房 vless 1301ms #007'
+      Host: 92.38.178.93
+    path: linkvws
+- name: '日本组 日本Tokyo 家宽 vless 141ms #008'
+  network: tcp
+  port: 443
+  server: 85.234.83.253
+  servername: 85.234.83.253
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- cipher: aes-256-gcm
+  name: '日本组 日本Tokyo 机房 ss 475ms #009'
+  password: 3eOFeNssde7PYYMv
+  port: 443
+  server: 84.247.155.196
+  type: ss
+  udp: true
+- name: '日本组 日本Tokyo 机房 hysteria2 510ms #010'
+  server: 185.184.223.135
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  sni: bing.com
+  skip-cert-verify: true
+- name: '日本组 日本Tokyo 机房 vless 524ms #011'
   server: 139.162.91.235
   port: 443
   udp: true
@@ -91,7 +130,20 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: '日本组 日本Tokyo 机房 vless 1743ms #008'
+- name: '日本组 日本Chiyoda City 家宽 vless 562ms #012'
+  server: 103.137.215.121
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: '日本组 日本Tokyo 机房 vless 573ms #013'
   server: 139.162.91.247
   port: 443
   udp: true
@@ -108,7 +160,27 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '日本组 日本Minamishinagawa 机房 vless 1901ms #009'
+- name: '日本组 日本Tokyo 机房 ss 759ms #014'
+  type: ss
+  server: 149.22.87.241
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: '日本组 日本Osaka 机房 vless 802ms #015'
+  type: vless
+  network: tcp
+  server: 133.167.38.153
+  port: 443
+  uuid: 2e8a036a-f353-4de7-8889-32eadb936822
+  servername: glc-jp1.windowsupdatea.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: '日本组 日本Minamishinagawa 机房 vless 836ms #016'
   server: 45.63.127.213
   port: 443
   udp: true
@@ -125,21 +197,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '日本组 日本Tokyo 机房 vmess 1981ms #010'
-  type: vmess
-  network: ws
-  server: 92.38.178.93
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 92.38.178.93
-    path: linkvws
-- name: '日本组 日本Tokyo 机房 vless 1994ms #011'
+- name: '日本组 日本Tokyo 机房 vless 892ms #017'
   server: 139.162.91.209
   port: 443
   udp: true
@@ -156,7 +214,98 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '日本组 日本Tokyo 机房 vless 2075ms #012'
+- name: '日本组 日本Tokyo 机房 trojan 905ms #018'
+  server: 94.177.131.173
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: logical-kodiak.otter826.click
+  skip-cert-verify: false
+- name: '日本组 日本Tokyo 机房 ss 972ms #019'
+  type: ss
+  server: 149.22.87.204
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: '日本组 日本Tokyo 家宽 hysteria2 1018ms #020'
+  server: 38.207.136.9
+  port: 443
+  udp: true
+  type: hysteria2
+  password: FuxeHy2_2026Pass
+  sni: jp.fuxe-source.top
+  skip-cert-verify: true
+- name: '日本组 日本Tokyo 家宽 vless 1020ms #021'
+  server: 38.207.136.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: '日本组 日本Tokyo 机房 ss 1021ms #022'
+  type: ss
+  server: 149.22.87.240
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: '日本组 日本Tokyo 家宽 vless 1150ms #023'
+  type: vless
+  server: 23.175.24.80
+  port: 443
+  uuid: 1666cdd5-b83f-4dfd-bc46-3af4325e5d87
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE
+    short-id: 9c29d5bf24cadfba
+  flow: xtls-rprx-vision
+- client-fingerprint: chrome
+  name: '日本组 日本Tokyo 机房 vless 1276ms #024'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  server: 139.162.91.182
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+- name: '日本组 日本Chiyoda City 家宽 vmess 1357ms #025'
+  type: vmess
+  network: tcp
+  server: 116.206.92.180
+  port: 443
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  delay: 292
+- client-fingerprint: chrome
+  name: '日本组 日本Minamishinagawa 机房 vless 1365ms #026'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+- name: '日本组 日本Tokyo 机房 vless 1411ms #027'
   server: 139.162.91.137
   port: 443
   udp: true
@@ -171,63 +320,189 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
+- name: '日本组 日本Tokyo 机房 vless 1446ms #028'
+  server: 158.101.151.157
+  port: 443
+  udp: true
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: chrome
 - client-fingerprint: chrome
-  name: '日本组 日本Tokyo 机房 vless 2705ms #013'
-  network: ws
+  flow: xtls-rprx-vision
+  name: '日本组 日本Chiyoda City 家宽 vless 1489ms #029'
+  network: raw
   port: 443
   reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  server: 139.162.91.182
-  servername: itunes.apple.com
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-- name: '日本组 日本Tokyo 机房 ss 2969ms #014'
-  type: ss
-  server: 149.22.87.204
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: '日本组 日本Minato 家宽 vless 3014ms #015'
-  network: ws
-  port: 443
-  server: 207.65.189.9
-  servername: spsudu.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
-- name: '日本组 日本Tokyo 机房 ss 3016ms #016'
-  type: ss
-  server: 149.22.87.241
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- client-fingerprint: chrome
-  name: '日本组 日本Minamishinagawa 机房 vless 3029ms #017'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-- name: '日本组 日本Tokyo 家宽 vless 3041ms #018'
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+- name: '日本组 日本Tokyo 家宽 vless 1547ms #030'
   port: 443
   server: 23.175.24.62
   tls: false
   type: vless
   uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-- name: '日本组 日本Minamishinagawa 机房 vless 3198ms #019'
+- name: '日本组 日本Tokyo 机房 trojan 1548ms #031'
+  type: trojan
+  network: ws
+  server: 168.138.212.80
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  skip-cert-verify: true
+  udp: true
+  sni: hhcm.hhxaf.cc.cd
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- type: vless
+  name: '日本组 日本Yokohama 机房 vless 1800ms #032'
+  server: 43.170.8.95
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- type: vless
+  name: '日本组 日本Tokyo 机房 vless 1872ms #033'
+  server: 172.105.197.24
+  port: 443
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: vless
+  name: '日本组 日本Tokyo 机房 vless 1988ms #034'
+  server: 172.81.96.221
+  port: 443
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+- type: vless
+  name: '日本组 日本Tokyo 家宽 vless 2083ms #035'
+  server: 107.148.1.37
+  port: 443
+  uuid: 290b1545-9212-4e0a-a803-46aa95c3f774
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: 8cba9f8699227340
+- type: vless
+  name: '日本组 日本Chiyoda City 家宽 vless 2106ms #036'
+  server: 104.192.82.94
+  port: 443
+  uuid: afb586ee-0aa2-4a08-a62e-fe43727263da
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+- name: '日本组 日本Osaka 机房 vless 2603ms #037'
+  type: vless
+  network: ws
+  server: 161.33.3.222
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  encryption: none
+  ech-opts:
+    _dns: https://dns.alidns.com/dns-query
+    enable: true
+    query-server-name: cloudflare-ech.com
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: '日本组 日本Osaka 机房 vless 2627ms #038'
+  type: vless
+  network: ws
+  server: 138.2.62.8
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: '日本组 日本Minamishinagawa 机房 vless 2628ms #039'
+  type: vless
+  network: ws
+  server: 202.182.118.182
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  encryption: none
+  ech-opts:
+    _dns: https://dns.alidns.com/dns-query
+    enable: true
+    query-server-name: cloudflare-ech.com
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: '日本组 日本Minamishinagawa 机房 vless 2650ms #040'
   type: vless
   network: ws
   server: 167.179.82.79
@@ -248,313 +523,20 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
     path: /
-- name: '日本组 日本Tokyo 家宽 vless 3273ms #020'
-  network: tcp
-  port: 443
-  server: 85.234.83.253
-  servername: 85.234.83.253
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- name: '日本组 日本Tokyo 机房 vless 3320ms #021'
-  type: vless
-  network: ws
-  server: 62.106.70.68
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: unsafe
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- name: '日本组 日本Tokyo 机房 ss 3369ms #022'
-  type: ss
-  server: 149.22.87.240
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: '日本组 日本Chiyoda City 家宽 vmess 3369ms #023'
-  type: vmess
-  network: tcp
-  server: 116.206.92.180
-  port: 443
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  delay: 292
-- name: '日本组 日本Tokyo 机房 vless 3494ms #024'
-  type: vless
-  network: tcp
-  server: 137.220.221.179
-  port: 443
-  uuid: a16a3336-c9ab-489f-9b85-c973f5e2cfa4
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: '日本组 日本Tokyo 机房 vmess 3496ms #025'
-  type: vmess
-  network: ws
-  server: 47.74.21.73
-  port: 443
-  uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: jp.sharecentre.online
-    path: /shirker
-- name: '日本组 日本Tokyo 机房 hysteria2 3559ms #026'
-  password: usqmqUKJFIlCmvkCNSY64L3k
-  port: 443
-  server: 8.209.247.109
-  skip-cert-verify: true
-  sni: 8.209.247.109"
-  type: hysteria2
-- type: vless
-  name: '日本组 日本Yokohama 机房 vless 3563ms #027'
-  server: 43.170.8.95
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- client-fingerprint: chrome
-  name: '日本组 日本Tokyo 机房 vless 3783ms #028'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-- name: '日本组 日本Tokyo 机房 trojan 3886ms #029'
+- name: '日本组 日本Tokyo 家宽 trojan 2703ms #041'
   type: trojan
   network: ws
-  server: 168.138.212.80
+  server: 125.192.207.63
   port: 443
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   skip-cert-verify: true
   udp: true
-  sni: hhcm.hhxaf.cc.cd
+  sni: tjsp.hhxaf.cc.cd
   ws-opts:
     headers:
-      Host: hhcm.hhxaf.cc.cd
+      Host: tjsp.hhxaf.cc.cd
     path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '日本组 日本Chiyoda City 家宽 vless 3935ms #030'
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  server: 116.206.93.33
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-- name: '日本组 日本Tokyo 机房 hysteria2 4113ms #031'
-  server: 185.184.223.135
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  sni: bing.com
-  skip-cert-verify: true
-- name: '日本组 日本Chiyoda City 机房 vmess 4115ms #032'
-  type: vmess
-  network: ws
-  server: 202.61.141.130
-  port: 443
-  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-  skip-cert-verify: true
-  tls: true
-  alterId: 4
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 202.61.141.130
-    path: /
-- name: '日本组 日本Tokyo 机房 vmess 4199ms #033'
-  type: vmess
-  network: ws
-  server: 147.78.244.7
-  port: 443
-  uuid: c2907a9a-5024-41fd-be3c-30885585e3ef
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: virmach.qweasdzxc.gq
-    path: /
-- name: '日本组 日本Tokyo 家宽 vless 4211ms #034'
-  type: vless
-  server: 23.175.24.80
-  port: 443
-  uuid: 1666cdd5-b83f-4dfd-bc46-3af4325e5d87
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE
-    short-id: 9c29d5bf24cadfba
-  flow: xtls-rprx-vision
-- name: '日本组 日本Tokyo 机房 vless 4353ms #035'
-  server: 158.101.151.157
-  port: 443
-  udp: true
-  type: vless
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: '日本组 日本Tokyo 机房 vmess 4617ms #036'
-  type: vmess
-  network: ws
-  server: 124.156.225.184
-  port: 443
-  uuid: 7a010436-7b4a-4e65-ade4-844ba074ad58
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: azjp.pengui.xyz
-    path: /
-- name: '日本组 日本Tokyo 机房 vmess 4867ms #037'
-  type: vmess
-  network: ws
-  server: 172.105.223.136
-  port: 443
-  uuid: 8964ea79-1422-460e-b6e2-a16e83a22aab
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.microsoft.com
-    path: /
-- name: '日本组 日本Chiyoda City 家宽 vless 4984ms #038'
-  server: 103.137.215.121
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: '日本组 日本Tokyo 机房 trojan 5232ms #039'
-  server: 94.177.131.173
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: logical-kodiak.otter826.click
-  skip-cert-verify: false
-- type: vless
-  name: '日本组 日本Tokyo 机房 vless 5310ms #040'
-  server: 172.81.96.221
-  port: 443
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.17173.com
-  sni: www.17173.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-- type: vless
-  name: '日本组 日本Tokyo 家宽 vless 5310ms #041'
-  server: 107.148.1.36
-  port: 443
-  uuid: d965e537-4647-4861-8e1e-186c8361c78d
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.17173.com
-  sni: www.17173.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-- name: '日本组 日本Tokyo 家宽 hysteria2 5345ms #042'
-  server: 38.207.136.9
-  port: 443
-  udp: true
-  type: hysteria2
-  password: FuxeHy2_2026Pass
-  sni: jp.fuxe-source.top
-  skip-cert-verify: true
-- name: '日本组 日本Tokyo 家宽 vless 5421ms #043'
-  server: 38.207.136.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  servername: www.apple.com
-  client-fingerprint: chrome
-- type: vless
-  name: '日本组 日本Chiyoda City 家宽 vless 5427ms #044'
-  server: 104.192.82.17
-  port: 443
-  uuid: 234a1fba-bb0b-4aeb-8e5d-fa7b70c0ec5a
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.17173.com
-  sni: www.17173.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-- name: '日本组 日本Yokohama 机房 trojan 5660ms #045'
+- name: '日本组 日本Yokohama 机房 trojan 2714ms #042'
   type: trojan
   network: ws
   server: 43.170.8.95
@@ -565,6 +547,229 @@ proxies:
   ws-opts:
     headers:
       Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Osaka 家宽 vless 2725ms #043'
+  type: vless
+  network: ws
+  server: 66.245.218.247
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  encryption: none
+  ech-opts:
+    _dns: https://dns.alidns.com/dns-query
+    enable: true
+    query-server-name: cloudflare-ech.com
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: '日本组 日本Akiruno 机房 trojan 2729ms #044'
+  type: trojan
+  network: ws
+  server: 209.33.173.167
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 2732ms #045'
+  type: trojan
+  network: ws
+  server: 172.237.13.221
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 家宽 trojan 2737ms #046'
+  type: trojan
+  network: ws
+  server: 151.241.129.141
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 2739ms #047'
+  type: trojan
+  network: ws
+  server: 45.192.242.10
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 2752ms #048'
+  type: trojan
+  network: tcp
+  server: 103.125.216.11
+  port: 443
+  password: T9qoEuuxUEa9Dk3KxnTWrs6J8ilng9sCIf
+  skip-cert-verify: true
+  sni: 103.125.216.11
+  client-fingerprint: chrome
+- name: '日本组 日本Osaka 机房 trojan 2759ms #049'
+  type: trojan
+  network: ws
+  server: 153.121.76.150
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 2784ms #050'
+  type: trojan
+  network: ws
+  server: 172.104.81.253
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 2802ms #051'
+  type: trojan
+  network: ws
+  server: 150.230.212.247
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 2803ms #052'
+  type: trojan
+  network: ws
+  server: 124.156.208.160
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Osaka 机房 trojan 2817ms #053'
+  type: trojan
+  network: ws
+  server: 96.126.130.217
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 2823ms #054'
+  type: trojan
+  network: ws
+  server: 160.16.59.9
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  skip-cert-verify: true
+  udp: true
+  sni: hhcm.hhxaf.cc.cd
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 家宽 trojan 2829ms #055'
+  type: trojan
+  network: ws
+  server: 158.51.110.12
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 2859ms #056'
+  type: trojan
+  network: ws
+  server: 153.121.32.71
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Minamishinagawa 机房 trojan 2873ms #057'
+  type: trojan
+  network: ws
+  server: 149.28.21.106
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 家宽 trojan 2934ms #058'
+  type: trojan
+  network: ws
+  server: 82.40.42.119
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Tokyo 机房 trojan 2943ms #059'
+  type: trojan
+  network: ws
+  server: 172.104.80.248
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: '日本组 日本Minamishinagawa 机房 trojan 2962ms #060'
+  type: trojan
+  network: ws
+  server: 198.13.60.163
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
     path: /
 proxy-groups:
 - name: 自动测速
@@ -573,99 +778,129 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - '日本组 日本Tokyo 机房 trojan 925ms #001'
-  - '日本组 日本Tokyo 机房 trojan 1033ms #002'
-  - '日本组 日本Tokyo 机房 trojan 1033ms #003'
-  - '日本组 日本Tokyo 机房 trojan 1068ms #004'
-  - '日本组 日本Tokyo 机房 trojan 1113ms #005'
-  - '日本组 日本Tokyo 机房 trojan 1205ms #006'
-  - '日本组 日本Tokyo 机房 vless 1301ms #007'
-  - '日本组 日本Tokyo 机房 vless 1743ms #008'
-  - '日本组 日本Minamishinagawa 机房 vless 1901ms #009'
-  - '日本组 日本Tokyo 机房 vmess 1981ms #010'
-  - '日本组 日本Tokyo 机房 vless 1994ms #011'
-  - '日本组 日本Tokyo 机房 vless 2075ms #012'
-  - '日本组 日本Tokyo 机房 vless 2705ms #013'
-  - '日本组 日本Tokyo 机房 ss 2969ms #014'
-  - '日本组 日本Minato 家宽 vless 3014ms #015'
-  - '日本组 日本Tokyo 机房 ss 3016ms #016'
-  - '日本组 日本Minamishinagawa 机房 vless 3029ms #017'
-  - '日本组 日本Tokyo 家宽 vless 3041ms #018'
-  - '日本组 日本Minamishinagawa 机房 vless 3198ms #019'
-  - '日本组 日本Tokyo 家宽 vless 3273ms #020'
-  - '日本组 日本Tokyo 机房 vless 3320ms #021'
-  - '日本组 日本Tokyo 机房 ss 3369ms #022'
-  - '日本组 日本Chiyoda City 家宽 vmess 3369ms #023'
-  - '日本组 日本Tokyo 机房 vless 3494ms #024'
-  - '日本组 日本Tokyo 机房 vmess 3496ms #025'
-  - '日本组 日本Tokyo 机房 hysteria2 3559ms #026'
-  - '日本组 日本Yokohama 机房 vless 3563ms #027'
-  - '日本组 日本Tokyo 机房 vless 3783ms #028'
-  - '日本组 日本Tokyo 机房 trojan 3886ms #029'
-  - '日本组 日本Chiyoda City 家宽 vless 3935ms #030'
-  - '日本组 日本Tokyo 机房 hysteria2 4113ms #031'
-  - '日本组 日本Chiyoda City 机房 vmess 4115ms #032'
-  - '日本组 日本Tokyo 机房 vmess 4199ms #033'
-  - '日本组 日本Tokyo 家宽 vless 4211ms #034'
-  - '日本组 日本Tokyo 机房 vless 4353ms #035'
-  - '日本组 日本Tokyo 机房 vmess 4617ms #036'
-  - '日本组 日本Tokyo 机房 vmess 4867ms #037'
-  - '日本组 日本Chiyoda City 家宽 vless 4984ms #038'
-  - '日本组 日本Tokyo 机房 trojan 5232ms #039'
-  - '日本组 日本Tokyo 机房 vless 5310ms #040'
-  - '日本组 日本Tokyo 家宽 vless 5310ms #041'
-  - '日本组 日本Tokyo 家宽 hysteria2 5345ms #042'
-  - '日本组 日本Tokyo 家宽 vless 5421ms #043'
-  - '日本组 日本Chiyoda City 家宽 vless 5427ms #044'
-  - '日本组 日本Yokohama 机房 trojan 5660ms #045'
+  - '日本组 日本Tokyo 机房 trojan 95ms #001'
+  - '日本组 日本Tokyo 机房 trojan 96ms #002'
+  - '日本组 日本Tokyo 机房 trojan 96ms #003'
+  - '日本组 日本Tokyo 机房 trojan 98ms #004'
+  - '日本组 日本Tokyo 机房 trojan 102ms #005'
+  - '日本组 日本Tokyo 机房 trojan 102ms #006'
+  - '日本组 日本Tokyo 机房 vmess 104ms #007'
+  - '日本组 日本Tokyo 家宽 vless 141ms #008'
+  - '日本组 日本Tokyo 机房 ss 475ms #009'
+  - '日本组 日本Tokyo 机房 hysteria2 510ms #010'
+  - '日本组 日本Tokyo 机房 vless 524ms #011'
+  - '日本组 日本Chiyoda City 家宽 vless 562ms #012'
+  - '日本组 日本Tokyo 机房 vless 573ms #013'
+  - '日本组 日本Tokyo 机房 ss 759ms #014'
+  - '日本组 日本Osaka 机房 vless 802ms #015'
+  - '日本组 日本Minamishinagawa 机房 vless 836ms #016'
+  - '日本组 日本Tokyo 机房 vless 892ms #017'
+  - '日本组 日本Tokyo 机房 trojan 905ms #018'
+  - '日本组 日本Tokyo 机房 ss 972ms #019'
+  - '日本组 日本Tokyo 家宽 hysteria2 1018ms #020'
+  - '日本组 日本Tokyo 家宽 vless 1020ms #021'
+  - '日本组 日本Tokyo 机房 ss 1021ms #022'
+  - '日本组 日本Tokyo 家宽 vless 1150ms #023'
+  - '日本组 日本Tokyo 机房 vless 1276ms #024'
+  - '日本组 日本Chiyoda City 家宽 vmess 1357ms #025'
+  - '日本组 日本Minamishinagawa 机房 vless 1365ms #026'
+  - '日本组 日本Tokyo 机房 vless 1411ms #027'
+  - '日本组 日本Tokyo 机房 vless 1446ms #028'
+  - '日本组 日本Chiyoda City 家宽 vless 1489ms #029'
+  - '日本组 日本Tokyo 家宽 vless 1547ms #030'
+  - '日本组 日本Tokyo 机房 trojan 1548ms #031'
+  - '日本组 日本Yokohama 机房 vless 1800ms #032'
+  - '日本组 日本Tokyo 机房 vless 1872ms #033'
+  - '日本组 日本Tokyo 机房 vless 1988ms #034'
+  - '日本组 日本Tokyo 家宽 vless 2083ms #035'
+  - '日本组 日本Chiyoda City 家宽 vless 2106ms #036'
+  - '日本组 日本Osaka 机房 vless 2603ms #037'
+  - '日本组 日本Osaka 机房 vless 2627ms #038'
+  - '日本组 日本Minamishinagawa 机房 vless 2628ms #039'
+  - '日本组 日本Minamishinagawa 机房 vless 2650ms #040'
+  - '日本组 日本Tokyo 家宽 trojan 2703ms #041'
+  - '日本组 日本Yokohama 机房 trojan 2714ms #042'
+  - '日本组 日本Osaka 家宽 vless 2725ms #043'
+  - '日本组 日本Akiruno 机房 trojan 2729ms #044'
+  - '日本组 日本Tokyo 机房 trojan 2732ms #045'
+  - '日本组 日本Tokyo 家宽 trojan 2737ms #046'
+  - '日本组 日本Tokyo 机房 trojan 2739ms #047'
+  - '日本组 日本Tokyo 机房 trojan 2752ms #048'
+  - '日本组 日本Osaka 机房 trojan 2759ms #049'
+  - '日本组 日本Tokyo 机房 trojan 2784ms #050'
+  - '日本组 日本Tokyo 机房 trojan 2802ms #051'
+  - '日本组 日本Tokyo 机房 trojan 2803ms #052'
+  - '日本组 日本Osaka 机房 trojan 2817ms #053'
+  - '日本组 日本Tokyo 机房 trojan 2823ms #054'
+  - '日本组 日本Tokyo 家宽 trojan 2829ms #055'
+  - '日本组 日本Tokyo 机房 trojan 2859ms #056'
+  - '日本组 日本Minamishinagawa 机房 trojan 2873ms #057'
+  - '日本组 日本Tokyo 家宽 trojan 2934ms #058'
+  - '日本组 日本Tokyo 机房 trojan 2943ms #059'
+  - '日本组 日本Minamishinagawa 机房 trojan 2962ms #060'
 - name: 手动选择
   type: select
   proxies:
   - 自动测速
-  - '日本组 日本Tokyo 机房 trojan 925ms #001'
-  - '日本组 日本Tokyo 机房 trojan 1033ms #002'
-  - '日本组 日本Tokyo 机房 trojan 1033ms #003'
-  - '日本组 日本Tokyo 机房 trojan 1068ms #004'
-  - '日本组 日本Tokyo 机房 trojan 1113ms #005'
-  - '日本组 日本Tokyo 机房 trojan 1205ms #006'
-  - '日本组 日本Tokyo 机房 vless 1301ms #007'
-  - '日本组 日本Tokyo 机房 vless 1743ms #008'
-  - '日本组 日本Minamishinagawa 机房 vless 1901ms #009'
-  - '日本组 日本Tokyo 机房 vmess 1981ms #010'
-  - '日本组 日本Tokyo 机房 vless 1994ms #011'
-  - '日本组 日本Tokyo 机房 vless 2075ms #012'
-  - '日本组 日本Tokyo 机房 vless 2705ms #013'
-  - '日本组 日本Tokyo 机房 ss 2969ms #014'
-  - '日本组 日本Minato 家宽 vless 3014ms #015'
-  - '日本组 日本Tokyo 机房 ss 3016ms #016'
-  - '日本组 日本Minamishinagawa 机房 vless 3029ms #017'
-  - '日本组 日本Tokyo 家宽 vless 3041ms #018'
-  - '日本组 日本Minamishinagawa 机房 vless 3198ms #019'
-  - '日本组 日本Tokyo 家宽 vless 3273ms #020'
-  - '日本组 日本Tokyo 机房 vless 3320ms #021'
-  - '日本组 日本Tokyo 机房 ss 3369ms #022'
-  - '日本组 日本Chiyoda City 家宽 vmess 3369ms #023'
-  - '日本组 日本Tokyo 机房 vless 3494ms #024'
-  - '日本组 日本Tokyo 机房 vmess 3496ms #025'
-  - '日本组 日本Tokyo 机房 hysteria2 3559ms #026'
-  - '日本组 日本Yokohama 机房 vless 3563ms #027'
-  - '日本组 日本Tokyo 机房 vless 3783ms #028'
-  - '日本组 日本Tokyo 机房 trojan 3886ms #029'
-  - '日本组 日本Chiyoda City 家宽 vless 3935ms #030'
-  - '日本组 日本Tokyo 机房 hysteria2 4113ms #031'
-  - '日本组 日本Chiyoda City 机房 vmess 4115ms #032'
-  - '日本组 日本Tokyo 机房 vmess 4199ms #033'
-  - '日本组 日本Tokyo 家宽 vless 4211ms #034'
-  - '日本组 日本Tokyo 机房 vless 4353ms #035'
-  - '日本组 日本Tokyo 机房 vmess 4617ms #036'
-  - '日本组 日本Tokyo 机房 vmess 4867ms #037'
-  - '日本组 日本Chiyoda City 家宽 vless 4984ms #038'
-  - '日本组 日本Tokyo 机房 trojan 5232ms #039'
-  - '日本组 日本Tokyo 机房 vless 5310ms #040'
-  - '日本组 日本Tokyo 家宽 vless 5310ms #041'
-  - '日本组 日本Tokyo 家宽 hysteria2 5345ms #042'
-  - '日本组 日本Tokyo 家宽 vless 5421ms #043'
-  - '日本组 日本Chiyoda City 家宽 vless 5427ms #044'
-  - '日本组 日本Yokohama 机房 trojan 5660ms #045'
+  - '日本组 日本Tokyo 机房 trojan 95ms #001'
+  - '日本组 日本Tokyo 机房 trojan 96ms #002'
+  - '日本组 日本Tokyo 机房 trojan 96ms #003'
+  - '日本组 日本Tokyo 机房 trojan 98ms #004'
+  - '日本组 日本Tokyo 机房 trojan 102ms #005'
+  - '日本组 日本Tokyo 机房 trojan 102ms #006'
+  - '日本组 日本Tokyo 机房 vmess 104ms #007'
+  - '日本组 日本Tokyo 家宽 vless 141ms #008'
+  - '日本组 日本Tokyo 机房 ss 475ms #009'
+  - '日本组 日本Tokyo 机房 hysteria2 510ms #010'
+  - '日本组 日本Tokyo 机房 vless 524ms #011'
+  - '日本组 日本Chiyoda City 家宽 vless 562ms #012'
+  - '日本组 日本Tokyo 机房 vless 573ms #013'
+  - '日本组 日本Tokyo 机房 ss 759ms #014'
+  - '日本组 日本Osaka 机房 vless 802ms #015'
+  - '日本组 日本Minamishinagawa 机房 vless 836ms #016'
+  - '日本组 日本Tokyo 机房 vless 892ms #017'
+  - '日本组 日本Tokyo 机房 trojan 905ms #018'
+  - '日本组 日本Tokyo 机房 ss 972ms #019'
+  - '日本组 日本Tokyo 家宽 hysteria2 1018ms #020'
+  - '日本组 日本Tokyo 家宽 vless 1020ms #021'
+  - '日本组 日本Tokyo 机房 ss 1021ms #022'
+  - '日本组 日本Tokyo 家宽 vless 1150ms #023'
+  - '日本组 日本Tokyo 机房 vless 1276ms #024'
+  - '日本组 日本Chiyoda City 家宽 vmess 1357ms #025'
+  - '日本组 日本Minamishinagawa 机房 vless 1365ms #026'
+  - '日本组 日本Tokyo 机房 vless 1411ms #027'
+  - '日本组 日本Tokyo 机房 vless 1446ms #028'
+  - '日本组 日本Chiyoda City 家宽 vless 1489ms #029'
+  - '日本组 日本Tokyo 家宽 vless 1547ms #030'
+  - '日本组 日本Tokyo 机房 trojan 1548ms #031'
+  - '日本组 日本Yokohama 机房 vless 1800ms #032'
+  - '日本组 日本Tokyo 机房 vless 1872ms #033'
+  - '日本组 日本Tokyo 机房 vless 1988ms #034'
+  - '日本组 日本Tokyo 家宽 vless 2083ms #035'
+  - '日本组 日本Chiyoda City 家宽 vless 2106ms #036'
+  - '日本组 日本Osaka 机房 vless 2603ms #037'
+  - '日本组 日本Osaka 机房 vless 2627ms #038'
+  - '日本组 日本Minamishinagawa 机房 vless 2628ms #039'
+  - '日本组 日本Minamishinagawa 机房 vless 2650ms #040'
+  - '日本组 日本Tokyo 家宽 trojan 2703ms #041'
+  - '日本组 日本Yokohama 机房 trojan 2714ms #042'
+  - '日本组 日本Osaka 家宽 vless 2725ms #043'
+  - '日本组 日本Akiruno 机房 trojan 2729ms #044'
+  - '日本组 日本Tokyo 机房 trojan 2732ms #045'
+  - '日本组 日本Tokyo 家宽 trojan 2737ms #046'
+  - '日本组 日本Tokyo 机房 trojan 2739ms #047'
+  - '日本组 日本Tokyo 机房 trojan 2752ms #048'
+  - '日本组 日本Osaka 机房 trojan 2759ms #049'
+  - '日本组 日本Tokyo 机房 trojan 2784ms #050'
+  - '日本组 日本Tokyo 机房 trojan 2802ms #051'
+  - '日本组 日本Tokyo 机房 trojan 2803ms #052'
+  - '日本组 日本Osaka 机房 trojan 2817ms #053'
+  - '日本组 日本Tokyo 机房 trojan 2823ms #054'
+  - '日本组 日本Tokyo 家宽 trojan 2829ms #055'
+  - '日本组 日本Tokyo 机房 trojan 2859ms #056'
+  - '日本组 日本Minamishinagawa 机房 trojan 2873ms #057'
+  - '日本组 日本Tokyo 家宽 trojan 2934ms #058'
+  - '日本组 日本Tokyo 机房 trojan 2943ms #059'
+  - '日本组 日本Minamishinagawa 机房 trojan 2962ms #060'
 rules:
 - MATCH,手动选择

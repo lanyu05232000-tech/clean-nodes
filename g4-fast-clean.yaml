@@ -5,80 +5,7 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: '速度干净组 澳大利亚South Brisbane 机房 vmess 540ms #001'
-  type: vmess
-  network: ws
-  server: 1.1.1.1
-  port: 443
-  uuid: 36f71b02-04bf-4ab6-8f17-850a002b448d
-  servername: usbk.cfip.top
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: usbk.cfip.top
-    path: /cctv13/hd.m3u8
-- name: '速度干净组 ItalyFigino 机房 vmess 541ms #002'
-  type: vmess
-  network: ws
-  server: 217.138.197.171
-  port: 443
-  uuid: 435c978e-2f48-4194-8d04-38cc79a24421
-  skip-cert-verify: true
-  tls: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.29870011.xyz
-    path: /path/191019072927
-- name: '速度干净组 美国Chicago 机房 vless 890ms #003'
-  type: vless
-  network: ws
-  server: 199.232.239.239
-  port: 443
-  uuid: af3a7e12-989a-454c-fcae-d00fd50c5237
-  servername: mr_anonoijji.global.ssl.fastly.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: mr_anonoijji.global.ssl.fastly.net
-    path: /?ed=2056?/TELEGRAM--BYA--CHANEL---
-- name: '速度干净组 The NetherlandsAmsterdam 机房 ss 998ms #004'
-  server: 108.181.122.170
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
-- name: '速度干净组 SpainBarcelona 机房 ss 1010ms #005'
-  type: ss
-  server: 108.181.121.178
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-  udp: true
-- name: '速度干净组 美国Charlotte 家宽 vless 1028ms #006'
-  server: 82.148.230.250
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: '速度干净组 日本Tokyo 机房 trojan 1068ms #007'
+- name: '速度干净组 日本Tokyo 机房 trojan 95ms #001'
   type: trojan
   network: ws
   server: 172.104.120.92
@@ -96,7 +23,135 @@ proxies:
     headers:
       Host: hhcm.hhxaf.cc.cd
     path: /
-- name: '速度干净组 日本Tokyo 机房 trojan 1113ms #008'
+- name: '速度干净组 加拿大Toronto 机房 vless 95ms #002'
+  type: vless
+  network: ws
+  server: 162.159.152.155
+  port: 443
+  uuid: 0667820d-f8a9-4652-a3b9-efadc06af433
+  servername: sni.aizrf.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: sni.aizrf.com
+    path: /snippets/ip=tp50000.kr.proxyip.fgfw.eu.org:50000
+- name: '速度干净组 德国Frankfurt Am Main 机房 vless 96ms #003'
+  type: vless
+  network: tcp
+  server: 91.107.172.48
+  port: 443
+  uuid: a4246c1c-207d-40c9-b85f-beca7d88f54f
+  servername: de.v2bazzar.ir
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: '速度干净组 美国Newark 机房 vless 96ms #004'
+  type: vless
+  network: ws
+  server: 172.67.168.193
+  port: 443
+  uuid: a50ea41d-10b1-4351-9ae2-6d92f501a3a0
+  servername: gamang.gpj2.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: gamang.gpj2.dpdns.org
+    path: /Free-VPN-Geo-Project/185.66.165.51-443
+- name: '速度干净组 加拿大Toronto 机房 vless 97ms #005'
+  network: ws
+  port: 443
+  server: 162.159.158.179
+  servername: iok990.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+- name: '速度干净组 美国Newark 机房 vmess 97ms #006'
+  type: vmess
+  server: 172.67.153.127
+  port: 443
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: www.windowsmsidownloads.com
+  servername: www.windowsmsidownloads.com
+- name: '速度干净组 德国Nuremberg 机房 vless 97ms #007'
+  type: vless
+  network: grpc
+  server: 91.99.196.0
+  port: 443
+  uuid: 0711cb9e-5925-4425-b59d-eae99375fa27
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: '速度干净组 美国New York 家宽 vless 98ms #008'
+  server: 38.125.120.177
+  port: 443
+  udp: true
+  type: vless
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: '速度干净组 英国London 机房 ss 98ms #009'
+  type: ss
+  server: 13.135.161.144
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+  udp: true
+- client-fingerprint: chrome
+  name: '速度干净组 美国Ashburn 机房 vless 99ms #010'
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  server: 5.161.16.83
+  servername: www.oracle.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+- name: '速度干净组 IranFarrāshband 机房 hysteria2 99ms #011'
+  type: hysteria2
+  server: 45.81.19.251
+  port: 443
+  password: DBUklcvOyH
+  sni: web.bale.ai
+  skip-cert-verify: true
+- name: '速度干净组 美国Phoenix 机房 tuic 99ms #012'
+  type: tuic
+  server: 147.224.251.52
+  port: 443
+  uuid: 25a54c97-c3c3-4505-8d11-93d742eff8fb
+  password: RBK3FbuEqeWNvM5JxAtKV0bI
+  udp: true
+  congestion-controller: bbr
+  sni: 129.146.243.146.sslip.io
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: '速度干净组 日本Tokyo 机房 trojan 102ms #013'
   type: trojan
   network: ws
   server: 172.104.86.229
@@ -114,316 +169,7 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: '速度干净组 英国Blackburn 机房 vmess 1142ms #009'
-  type: vmess
-  network: ws
-  server: 57.128.189.143
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: lammaland.org
-    path: linkvws
-- flow: xtls-rprx-vision
-  name: '速度干净组 PolandWroclaw 机房 vless 1232ms #010'
-  network: tcp
-  port: 443
-  server: 83.168.122.242
-  servername: pine-cabinet-l26.river-fishing.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3328f319-dc53-4d89-99b7-fa3168382aad
-- name: '速度干净组 日本Tokyo 机房 vless 1301ms #011'
-  server: 139.162.91.235
-  port: 443
-  udp: true
-  type: vless
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-  tls: true
-  reality-opts:
-    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-    short-id: 04bc2d25
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '速度干净组 加拿大Montreal 机房 vmess 1401ms #012'
-  type: vmess
-  network: ws
-  server: 198.41.212.122
-  port: 443
-  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
-  skip-cert-verify: false
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: fr1.trump2023.org
-    path: /
-- name: '速度干净组 英国London 机房 ss 1545ms #013'
-  type: ss
-  server: 35.178.33.70
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: '速度干净组 TürkiyeIstanbul 机房 vless 1640ms #014'
-  type: vless
-  network: tcp
-  server: 77.92.151.89
-  port: 443
-  uuid: adc23ea9-8fb1-49eb-9756-3954e2152ecb
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: '速度干净组 美国Newark 机房 http 1656ms #015'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '速度干净组 澳大利亚Sylvania 机房 vmess 1658ms #016'
-  type: vmess
-  network: ws
-  server: 119.252.190.115
-  port: 443
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  skip-cert-verify: true
-  tls: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.23376046.xyz
-    path: /path/191019072927
-- name: '速度干净组 加拿大Vancouver 机房 vmess 1664ms #017'
-  type: vmess
-  network: ws
-  server: 158.51.123.34
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- name: '速度干净组 PolandGdansk 机房 vmess 1682ms #018'
-  type: vmess
-  network: ws
-  server: 194.15.196.172
-  port: 443
-  uuid: 4d0247e0-d1da-444c-9cda-8cc20e4e4435
-  skip-cert-verify: true
-  tls: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.87416132.xyz
-    path: /path/191019072927
-- name: '速度干净组 RussiaSt Petersburg 机房 hysteria2 1733ms #019'
-  type: hysteria2
-  server: 188.225.39.176
-  port: 443
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  sni: www.godotengine.org
-  skip-cert-verify: true
-- name: '速度干净组 日本Tokyo 机房 vless 1743ms #020'
-  server: 139.162.91.247
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  tls: true
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '速度干净组 美国Newark 机房 vmess 1744ms #021'
-  type: vmess
-  server: 172.66.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '速度干净组 台湾Taichung 家宽 vmess 1750ms #022'
-  type: vmess
-  network: ws
-  server: 211.22.180.68
-  port: 443
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  skip-cert-verify: true
-  tls: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.82131333.xyz
-    path: /path/191019072927
-- name: '速度干净组 MoldovaChisinau 机房 vmess 1809ms #023'
-  type: vmess
-  network: ws
-  server: 178.175.135.155
-  port: 443
-  uuid: 7e4219ae-8bf1-4f79-902b-4f259c64533d
-  skip-cert-verify: true
-  tls: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.22860692.xyz
-    path: /path/191019072927
-- name: '速度干净组 美国Newark 机房 vmess 1847ms #024'
-  type: vmess
-  network: ws
-  server: 172.67.199.34
-  port: 443
-  uuid: 6fea1649-425b-4092-bf53-29792152c925
-  skip-cert-verify: false
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: us-lb.sshkit.org
-    path: /
-- client-fingerprint: randomized
-  flow: xtls-rprx-vision
-  name: '速度干净组 RussiaMoscow 机房 vless 1854ms #025'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw
-    short-id: c1f4f0440051d708
-  server: 13.143.184.179
-  servername: assets-sh-8.worlds-aii-agents.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 08af031d-a1a8-4e1c-be3b-f99c89d428b3
-- name: '速度干净组 美国Charlotte 家宽 vless 1887ms #026'
-  server: 82.148.230.249
-  port: 443
-  udp: true
-  type: vless
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
-  servername: www.apple.com
-  client-fingerprint: random
-- name: '速度干净组 加拿大Toronto 机房 vmess 1894ms #027'
-  type: vmess
-  server: 188.114.96.1
-  port: 443
-  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /truth
-    headers:
-      Host: www.windowsmsidownloads.com
-  servername: www.windowsmsidownloads.com
-- name: '速度干净组 美国St Louis 机房 vmess 1895ms #028'
-  type: vmess
-  server: 209.126.84.189
-  port: 443
-  uuid: 2c981164-9b93-4bca-94ff-b78d3f8498d7
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vmessws
-    headers:
-      Host: 209.126.84.189
-- name: '速度干净组 日本Minamishinagawa 机房 vless 1901ms #029'
-  server: 45.63.127.213
-  port: 443
-  udp: true
-  type: vless
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-  tls: true
-  reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: b68f7194
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '速度干净组 美国Phoenix 机房 tuic 1904ms #030'
-  type: tuic
-  server: 147.224.251.52
-  port: 443
-  uuid: 25a54c97-c3c3-4505-8d11-93d742eff8fb
-  password: RBK3FbuEqeWNvM5JxAtKV0bI
-  udp: true
-  congestion-controller: bbr
-  sni: 129.146.243.146.sslip.io
-  skip-cert-verify: false
-  alpn:
-  - h3
-- client-fingerprint: chrome
-  name: '速度干净组 美国Newark 机房 vless 1931ms #031'
-  network: ws
-  port: 443
-  server: 104.16.240.35
-  servername: senflarelink-node-p6rbgp.pages.dev
-  tls: true
-  type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  ws-opts:
-    headers:
-      Host: senflarelink-node-p6rbgp.pages.dev
-    path: /
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '速度干净组 德国Falkenstein 机房 vless 1932ms #032'
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: a7eaa85e1caf87f3
-  server: 78.47.57.251
-  servername: www.asus.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
-- name: '速度干净组 日本Tokyo 机房 vmess 1981ms #033'
+- name: '速度干净组 日本Tokyo 机房 vmess 104ms #014'
   type: vmess
   network: ws
   server: 92.38.178.93
@@ -437,380 +183,7 @@ proxies:
     headers:
       Host: 92.38.178.93
     path: linkvws
-- name: '速度干净组 美国Los Angeles 家宽 vless 1983ms #034'
-  server: 38.76.150.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: random
-- name: '速度干净组 FinlandHelsinki 家宽 vless 1992ms #035'
-  type: vless
-  network: ws
-  server: 193.233.199.59
-  port: 443
-  uuid: ff0b6ba8-bed0-4c4d-bbc9-23af47582615
-  servername: wstg.datasynctrue.online
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  encryption: none
-  packet-encoding: xudp
-  ws-opts:
-    headers:
-      Host: wstg.datasynctrue.online
-    path: /api/connect
-- name: '速度干净组 日本Tokyo 机房 vless 1994ms #036'
-  server: 139.162.91.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
-  tls: true
-  reality-opts:
-    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
-    short-id: 83fcd6d1
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '速度干净组 BelizeBelmopan 机房 vmess 1996ms #037'
-  type: vmess
-  server: 203.30.191.4
-  port: 443
-  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /AUIKN8AU
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: unsafe
-  encryption: none
-  name: '速度干净组 加拿大Toronto 机房 vless 2005ms #038'
-  network: xhttp
-  port: 443
-  server: 188.114.98.0
-  servername: res-g4wj.sagereef.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  xhttp-opts:
-    host: res-g4wj.sagereef.org
-    mode: auto
-    path: /api/v1/media/upload/
-    reuse-settings:
-      max-concurrency: 16-32
-      max-connections: '0'
-    sc-max-each-post-bytes: 1000000
-    sc-min-posts-interval-ms: 30
-    x-padding-bytes: 100-1000
-  xudp: true
-- name: '速度干净组 IrelandDublin 机房 ss 2038ms #039'
-  type: ss
-  server: 54.194.37.36
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: '速度干净组 美国Newark 机房 vless 2058ms #040'
-  type: vless
-  network: ws
-  server: 104.21.74.63
-  port: 443
-  uuid: 72d1797c-cef8-410a-b8fd-db9104dc3cb0
-  servername: amooaliii.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  packet-encoding: xudp
-  encryption: none
-  ws-opts:
-    headers:
-      Host: amooaliii.net
-    path: /jdhfyws
-- name: '速度干净组 日本Tokyo 机房 vless 2075ms #041'
-  server: 139.162.91.137
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  tls: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '速度干净组 新加坡Singapore 机房 hysteria2 2084ms #042'
-  type: hysteria2
-  server: 18.141.233.65
-  port: 443
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  skip-cert-verify: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '速度干净组 IsraelTel Aviv 家宽 vless 2147ms #043'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
-    short-id: 174f04d72624a174
-  server: 109.66.98.59
-  servername: e9cc2et.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 90b92c89-a06d-4e83-8ea9-75f95bdb3824
-- client-fingerprint: chrome
-  name: '速度干净组 美国Newark 机房 vless 2172ms #044'
-  network: ws
-  port: 443
-  server: 104.21.84.217
-  servername: ws.holograms.media
-  tls: true
-  type: vless
-  udp: true
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  ws-opts:
-    headers:
-      Host: ws.holograms.media
-    path: /ws
-- client-fingerprint: chrome
-  name: '速度干净组 美国Newark 机房 vless 2175ms #045'
-  network: ws
-  port: 443
-  server: 104.16.243.154
-  servername: senflarelink-node-0oycgn.pages.dev
-  tls: true
-  type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  ws-opts:
-    headers:
-      Host: senflarelink-node-0oycgn.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: '速度干净组 美国Newark 机房 vless 2178ms #046'
-  network: ws
-  port: 443
-  server: 172.67.74.177
-  servername: youtube-the-user1980ai.894565.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
-  ws-opts:
-    headers:
-      Host: youtube-the-user1980ai.894565.xyz
-    path: /youtube-user1980ai
-- name: '速度干净组 英国London 机房 vmess 2202ms #047'
-  type: vmess
-  network: ws
-  server: 102.177.189.101
-  port: 443
-  uuid: 8f74ec8a-971c-11ed-a8fc-0242ac120002
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 4fc128ce-4845-11f0-a948-6a75f667b472.ShomaParvazRoYadetonNist-BypassIsHere.lat
-    path: /4fc128ce-4845-11f0-a948-6a75f667b472?ed=2365
-- client-fingerprint: firefox
-  name: '速度干净组 The NetherlandsEindhoven 家宽 vless 2206ms #048'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: CddXI65B988urC0KJuHpUA6xbdEW6IqIpNqp1Y0aRRU
-    short-id: 7607f9298c49f75f
-  server: 85.10.144.28
-  servername: cdn7.foldrift.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: ca6a0d30-d355-4c4b-9718-0007eb5f69ab
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '速度干净组 PolandWarsaw 家宽 vless 2207ms #049'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  server: 31.59.159.22
-  servername: plk.milas.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '速度干净组 IsraelTel Aviv 家宽 vless 2210ms #050'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
-    short-id: 174f04d72624a174
-  server: 109.66.98.59
-  servername: e9cc2et.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: c45ff544-1c1b-425d-80a7-467c4fc8f223
-- name: '速度干净组 BelizeBelmopan 机房 vmess 2235ms #051'
-  type: vmess
-  server: 203.30.188.120
-  port: 443
-  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /IYKLD53M
-    headers:
-      Host: opfr1.v2rayfree1.xyz
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '速度干净组 IsraelTel Aviv 家宽 vless 2265ms #052'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-    short-id: 9efb5271d6c5a1c1
-  server: 109.66.98.189
-  servername: 3f5607t.nl20.safetunn.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 737c406f-15f4-452d-9929-76aabe2ff69c
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '速度干净组 PolandWarsaw 家宽 vless 2274ms #053'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  server: 31.59.159.27
-  servername: plk.milas.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-- name: '速度干净组 美国San Francisco 家宽 vmess 2281ms #054'
-  type: vmess
-  server: 165.140.216.142
-  port: 443
-  uuid: b65a2d69-5634-42a2-e4be-54e8a6176900
-  alterId: 0
-  cipher: auto
-  tls: false
-- name: '速度干净组 South AfricaVereeniging 机房 vless 2286ms #055'
-  type: vless
-  server: 102.130.126.38
-  port: 443
-  uuid: 7eade002-2405-43cd-8702-7c17e78ecbf7
-  network: grpc
-  tls: true
-  grpc-opts:
-    grpc-service-name: grpc
-  servername: free.modkit.site
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4
-    short-id: ''
-- name: '速度干净组 FinlandHelsinki 家宽 vless 2305ms #056'
-  type: vless
-  network: ws
-  server: 62.60.229.255
-  port: 443
-  uuid: d9f20a29-239e-46ab-82bb-fa0d69e480f9
-  servername: billowing-scene-fd36.amirmohammad13860008.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  packet-encoding: xudp
-  encryption: none
-  ws-opts:
-    headers:
-      Host: billowing-scene-fd36.amirmohammad13860008.workers.dev
-    path: /proxyip=13.192.18.59
-- name: '速度干净组 美国New York 机房 vmess 2352ms #057'
-  type: vmess
-  server: 169.197.141.159
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /linkvws
-  servername: avgobeat.org
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '速度干净组 德国Frankfurt 机房 ss 2356ms #058'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 18.199.160.93
-  type: ss
-  udp: true
-- name: '速度干净组 澳大利亚Sydney 机房 vless 2368ms #059'
-  type: vless
-  network: tcp
-  server: 172.105.169.70
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  servername: 172.105.169.70
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  encryption: none
-  xudp: true
-  packet-encoding: xudp
-- name: '速度干净组 德国Frankfurt 机房 vless 2373ms #060'
-  type: vless
-  network: tcp
-  server: 18.153.81.34
-  port: 443
-  uuid: ad73ff14-a0e3-46d1-adc0-02ca29a32485
-  skip-cert-verify: false
-  udp: true
-  encryption: none
-  packet-encoding: xudp
-- name: '速度干净组 加拿大Montreal 机房 vmess 2388ms #061'
-  type: vmess
-  network: ws
-  server: 104.20.77.131
-  port: 443
-  uuid: 91a4ed1f-f693-4685-a6be-f0981d6f2613
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: tree.blanku.me
-    path: /wss28885
-- name: '速度干净组 新加坡Singapore 机房 vless 2403ms #062'
+- name: '速度干净组 新加坡Singapore 机房 vless 110ms #015'
   type: vless
   network: ws
   server: 43.156.200.201
@@ -825,116 +198,405 @@ proxies:
     headers:
       Host: c.eoa.ccwu.cc
     path: /
+- name: '速度干净组 美国Newark 机房 vless 117ms #016'
+  type: vless
+  network: ws
+  server: 104.18.35.85
+  port: 443
+  uuid: 060a8fe8-7175-4ded-94a5-d9808bc645b6
+  servername: cf.vless.sandesh.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: cf.vless.sandesh.fr
+    path: /?TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI?ed=512
+- name: '速度干净组 德国Frankfurt am Main 机房 vless 119ms #017'
+  type: vless
+  network: xhttp
+  server: 139.162.145.100
+  port: 443
+  uuid: 697eabfd-653c-4da2-8b3f-b4806e0b60aa
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: '速度干净组 FinlandHelsinki 机房 vless 119ms #018'
+  type: vless
+  network: tcp
+  server: 65.109.145.54
+  port: 443
+  uuid: 8f82acbe-f328-471a-8000-fbea349e6ce0
+  servername: dedic.app-browser.org
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+- name: '速度干净组 美国Newark 机房 vless 141ms #019'
+  type: vless
+  network: ws
+  server: 104.21.10.181
+  port: 443
+  uuid: 3beeaf86-5522-4278-a1e9-b24a776552cd
+  servername: gamang.gpj1.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: gamang.gpj1.dpdns.org
+    path: /Free-VPN-Geo-Project/181.41.194.176-15565
+- name: '速度干净组 美国Newark 机房 vless 141ms #020'
+  type: vless
+  network: ws
+  server: 104.21.89.180
+  port: 443
+  uuid: 89b3cbba-e6ac-485a-9481-976a0415eab9
+  servername: pPAL03.BRoLin-sepHirOTh.workErs.DeV
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: randomized
+  ws-opts:
+    headers:
+      Host: pPAL03.BRoLin-sepHirOTh.workErs.DeV
+    path: /qn78oYBl1tBV1nXf?ed=2560
+- name: '速度干净组 美国Ashburn 机房 vless 141ms #021'
+  type: vless
+  network: ws
+  server: 172.66.132.196
+  port: 443
+  uuid: 92f481b6-ad92-43e4-a683-2bb0aeaa9846
+  servername: dw.alibichareh.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: random
+  ws-opts:
+    headers:
+      Host: dw.alibichareh.dpdns.org
+    path: /Tel-
+- name: '速度干净组 美国Chicago 机房 trojan 145ms #022'
+  type: trojan
+  server: 90.98.22.173
+  port: 443
+  password: PZ21Lf0lOv43ISp3wWtpOg
+  sni: office.net
+  udp: true
+  client-fingerprint: chrome
+- name: '速度干净组 IsraelTel Aviv 家宽 vless 153ms #023'
+  server: 109.66.98.59
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+- alterId: 0
+  cipher: auto
+  name: '速度干净组 美国Santa Clara 家宽 vmess 158ms #024'
+  network: tcp
+  port: 1270
+  server: 23.157.40.85
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-cfb
+  name: '速度干净组 MalaysiaKuala Lumpur 机房 ss 166ms #025'
   password: amazonskr05
   port: 443
-  server: 47.251.252.188
+  server: 47.250.112.63
   type: ss
   udp: true
-  name: '速度干净组 美国Minkler 机房 ss 2414ms #063'
+- name: '速度干净组 加拿大Toronto 机房 vless 166ms #026'
+  type: vless
+  network: ws
+  server: 188.114.96.6
+  port: 443
+  uuid: 8df60790-c903-4661-b85d-64c0009378e5
+  servername: F1.paRsa.fiLegEar-Sg.Me
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: F1.paRsa.fiLegEar-Sg.Me
+    path: /
+- name: '速度干净组 美国Newark 机房 vless 167ms #027'
+  type: vless
+  network: ws
+  server: 172.67.74.104
+  port: 443
+  uuid: 8b63cf90-830c-4fd8-a911-9e84fd7a5898
+  servername: s.s.google.com.b5r.ir.
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: s.s.google.com.b5r.ir.
+    path: /vpnowl-vpnowl-vpnowl-vpnowl-vpnowl-vpnowl-vpnowl-vpnowl?ed=2560
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '速度干净组 IsraelTel Aviv 家宽 vless 168ms #028'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  server: 109.66.98.59
+  servername: e9cc2et.se-p1.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9ba22e6-6a65-404a-a117-7a512332506e
+- name: '速度干净组 美国Newark 机房 vless 169ms #029'
+  type: vless
+  network: ws
+  server: 104.20.5.134
+  port: 443
+  uuid: 89b3cbba-e6ac-485a-9481-976a0415eab9
+  servername: Bpb-v.PaGES.DEV
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: Bpb-v.PaGES.DEV
+    path: /LtZFqGz6qD8jBoHW/MTI5LjE1OS4yNDEuMTcy
+- name: '速度干净组 美国Newark 机房 vless 170ms #030'
+  type: vless
+  network: grpc
+  server: 104.17.147.22
+  port: 443
+  uuid: 08ef1330-8ffb-4001-a15e-96befc065c06
+  servername: hq3.newretr432as.info
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: firefox
+- name: '速度干净组 IrelandDublin 机房 ss 178ms #031'
+  server: 34.243.251.175
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: '速度干净组 美国Newark 机房 vless 186ms #032'
+  type: vless
+  network: ws
+  server: 172.66.47.115
+  port: 443
+  uuid: 89b3cbba-e6ac-485a-9481-976a0415eab9
+  servername: V2ngfAST.PaGEs.dEV
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: V2ngfAST.PaGEs.dEV
+    path: /Md0h8BtdvxWJ8JOi?ed=2560
+- name: '速度干净组 德国Falkenstein 机房 vless 190ms #033'
+  type: vless
+  network: tcp
+  server: 91.99.125.215
+  port: 443
+  uuid: bc4f49dc-2c50-49ac-b8fa-d3020a5e65de
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: '速度干净组 新加坡Singapore 机房 vless 191ms #034'
+  type: vless
+  network: tcp
+  server: 139.162.61.57
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: 139.162.61.57
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+- name: '速度干净组 The NetherlandsAmsterdam 家宽 vless 193ms #035'
+  network: grpc
+  port: 443
+  server: 187.55.160.9
+  servername: alder-fen.cdn.cachefleet.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 25b55b5a-e100-4b46-a77d-7ce4af6fb721
+- name: '速度干净组 美国Secaucus 机房 vless 198ms #036'
+  type: vless
+  network: grpc
+  server: 184.174.80.250
+  port: 443
+  uuid: 401374e6-df77-41fb-f638-dad8184f175b
+  servername: pqh23v4.hiddendom.shop
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: '速度干净组 台湾Taichung 家宽 vmess 208ms #037'
+  type: vmess
+  network: ws
+  server: 211.22.180.68
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.82131333.xyz
+    path: /path/191019072927
 - password: ''
   port: 443
-  server: 172.64.68.89
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   username: ''
   udp: true
-  name: '速度干净组 美国Newark 机房 http 2415ms #064'
-- client-fingerprint: chrome
-  name: '速度干净组 加拿大Toronto 机房 vless 2428ms #065'
-  network: ws
-  port: 443
-  server: 162.159.197.1
-  servername: senflarelink-node-vg9nl7.pages.dev
-  tls: true
-  type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  ws-opts:
-    headers:
-      Host: senflarelink-node-vg9nl7.pages.dev
-    path: /
-- name: '速度干净组 美国Newark 机房 vless 2429ms #066'
-  network: ws
-  port: 443
-  server: 104.17.145.145
-  servername: youtube-user1980ai.894565.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
-- name: '速度干净组 美国Newark 机房 vless 2436ms #067'
+  name: '速度干净组 美国Newark 机房 http 210ms #038'
+- name: '速度干净组 美国Newark 机房 vless 211ms #039'
   type: vless
   network: ws
-  server: 104.18.45.137
+  server: 104.24.219.219
   port: 443
-  uuid: 72d1797c-cef8-410a-b8fd-db9104dc3cb0
-  servername: amooaliii.net
+  uuid: 690e09cb-dd0a-48ee-aaf0-398fd1d127bc
+  servername: vpn.6662221.xyz
   skip-cert-verify: false
   tls: true
   udp: true
-  client-fingerprint: chrome
-  packet-encoding: xudp
-  encryption: none
+  tfo: false
   ws-opts:
     headers:
-      Host: amooaliii.net
-    path: /jdhfyws
-- name: '速度干净组 新加坡Singapore 机房 hysteria2 2468ms #068'
+      Host: vpn.6662221.xyz
+- name: '速度干净组 美国Columbus 机房 hysteria2 213ms #040'
+  server: 3.16.50.88
+  port: 443
+  udp: true
   type: hysteria2
-  server: 54.255.1.222
-  port: 443
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-us-004.fastervpn.world
   skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: '速度干净组 美国Kansas City 家宽 ss 2475ms #069'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 109.104.152.88
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: '速度干净组 美国Newark 机房 vless 2475ms #070'
-  network: ws
+- name: '速度干净组 HungaryBudapest 机房 vless 216ms #041'
+  type: vless
+  network: grpc
+  server: 141.11.203.139
   port: 443
-  server: 104.16.243.52
-  servername: senflarelink-node-muy1en.pages.dev
+  uuid: 401374e6-df77-41fb-f638-dad8184f175b
+  servername: pqh23v5.hiddendom.shop
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: '速度干净组 美国Newark 机房 vmess 231ms #042'
+  type: vmess
+  server: 172.67.156.121
+  port: 443
+  uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /truth
+    headers:
+      Host: www.gptcloudai.com
+  servername: www.gptcloudai.com
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '速度干净组 IndonesiaCikarang 家宽 vless 233ms #043'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  server: 31.59.197.38
+  servername: nld.milas.click
   tls: true
   type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  ws-opts:
-    headers:
-      Host: senflarelink-node-muy1en.pages.dev
-    path: /
-- name: '速度干净组 加拿大Toronto 机房 vmess 2485ms #071'
-  type: vmess
-  server: 198.41.203.6
+  udp: true
+  uuid: ce60038e-92df-41ab-8a8b-91ae2bd16c04
+- name: '速度干净组 德国Nuremberg 机房 vless 238ms #044'
+  type: vless
+  network: xhttp
+  server: 91.99.67.193
   port: 443
-  uuid: f33957e8-372e-4fba-99ed-f4db32cce9e5
-  alterId: 0
-  cipher: auto
+  uuid: 3cf69055-74e9-4f7e-9121-d9a9f15ca79d
+  skip-cert-verify: false
   tls: true
-  network: ws
-  ws-opts:
-    path: /ray
-    headers:
-      Host: fr2.cfcdn4.xyz
-- name: '速度干净组 德国Frankfurt am Main 机房 vmess 2498ms #072'
-  type: vmess
-  network: ws
-  server: 57.129.59.195
+  udp: true
+  tfo: false
+- client-fingerprint: firefox
+  name: '速度干净组 The NetherlandsAmsterdam 机房 vless 240ms #045'
+  network: tcp
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
+  reality-opts:
+    public-key: ESJ2U9PkcAv-sYIlfRae61tGN66Y2ZR3-kLXp_QRJX8
+    short-id: 9f4a4ab7b3879b8a
+  server: 195.63.143.23
+  servername: cdn2.quillside.net
   tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: kampong.org
-    path: linkvws
-- name: '速度干净组 新加坡Singapore 机房 vless 2533ms #073'
+  type: vless
+  udp: true
+  uuid: ca6a0d30-d355-4c4b-9718-0007eb5f69ab
+- server: 109.66.98.59
+  port: 443
+  type: vless
+  uuid: 90b92c89-a06d-4e83-8ea9-75f95bdb3824
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: e9cc2et.se-p1.hopnode.icu
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  client-fingerprint: firefox
+  network: tcp
+  name: '速度干净组 IsraelTel Aviv 家宽 vless 243ms #046'
+- name: '速度干净组 德国Frankfurt am Main 机房 vless 257ms #047'
+  server: 31.59.169.173
+  port: 443
+  udp: true
+  type: vless
+  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+  tls: true
+  reality-opts:
+    public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
+    short-id: f3893dce87b95694
+  servername: 31-59-169-173.sslip.io
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '速度干净组 新加坡Singapore 机房 vless 268ms #048'
   type: vless
   network: ws
   server: 43.156.2.91
@@ -949,88 +611,403 @@ proxies:
     headers:
       Host: c.eoa.ccwu.cc
     path: /
-- name: '速度干净组 美国Washington 机房 vmess 2552ms #074'
+- name: '速度干净组 PolandGdansk 机房 vmess 268ms #049'
   type: vmess
-  server: 141.101.114.20
+  network: ws
+  server: 194.15.196.172
   port: 443
-  uuid: 176b598f-445b-41ac-9d2a-430c5c4df26a
+  uuid: 4d0247e0-d1da-444c-9cda-8cc20e4e4435
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.87416132.xyz
+    path: /path/191019072927
+- name: '速度干净组 Costa RicaPozos 机房 vmess 271ms #050'
+  type: vmess
+  server: 190.93.245.2
+  port: 443
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   ws-opts:
-    path: /dongtaiwang.com
+    path: /
     headers:
-      Host: clash1.trump2023.net
-- name: '速度干净组 美国Chicago 机房 vless 2561ms #075'
+      Host: lg1.trump2023.us
+- name: '速度干净组 美国Newark 机房 vless 272ms #051'
   type: vless
   network: ws
-  server: 199.232.245.90
+  server: 104.16.14.1
   port: 443
-  uuid: d27a232b-de94-4204-9bae-b0c243c6b93c
-  servername: default.ssl.fastly.net
+  uuid: 711627d2-1662-4e98-a3d6-086fd4fd4d31
+  servername: 5nrvx1irwfiyq8nqbaiztizua8t8xg0d.pages.dev
   skip-cert-verify: false
   tls: true
   udp: true
-  encryption: none
-  packet-encoding: xudp
+  tfo: false
+  client-fingerprint: chrome
   ws-opts:
     headers:
-      Host: newip.global.ssl.fastly.neT.
+      Host: 5nrvx1irwfiyq8nqbaiztizua8t8xg0d.pages.dev
+    path: /iqySBCJZh3v7AmTx?ed=2560
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '速度干净组 德国Frankfurt am Main 机房 vless 274ms #052'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: 31.172.71.141
+  servername: anytype.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- name: '速度干净组 台湾Taipei 机房 hysteria2 282ms #053'
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 103.115.109.49
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: '速度干净组 美国Newark 机房 vless 282ms #054'
+  network: ws
+  port: 443
+  server: 104.16.243.154
+  servername: senflarelink-node-0oycgn.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-0oycgn.pages.dev
     path: /
-- name: '速度干净组 美国Chicago 机房 vless 2581ms #076'
+- client-fingerprint: chrome
+  name: '速度干净组 加拿大Toronto 机房 vless 283ms #055'
+  network: ws
+  port: 443
+  server: 162.159.197.1
+  servername: senflarelink-node-vg9nl7.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-vg9nl7.pages.dev
+    path: /
+- name: '速度干净组 美国Newark 机房 vless 285ms #056'
   type: vless
   network: ws
-  server: 199.232.78.128
+  server: 104.21.32.1
   port: 443
-  uuid: 60c60f87-cfbf-4930-9f5c-a4a3a3736f5c
-  servername: bhdldnhwdbrjdaj.global.ssl.fastly.net
+  uuid: 0503fa3c-f914-4421-a1e5-72c1f8d781a2
+  servername: hpgbag3g9kik7ase4cn1tt8inexozr4nji7.pages.dev
   skip-cert-verify: false
   tls: true
   udp: true
   tfo: false
   ws-opts:
     headers:
-      Host: bhdldnhwdbrjdaj.global.ssl.fastly.net
-    path: /
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '速度干净组 IrelandDublin 机房 ss 2597ms #077'
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+      Host: hpgbag3g9kik7ase4cn1tt8inexozr4nji7.pages.dev
+    path: /wGEZwUQmT9ld3Qa5/dHVyay5yYWRpY2FsaXphdGlvbi5pciwxMDQuMTY4LjEwMi4xNjM=
+- name: '速度干净组 美国Newark 机房 vless 287ms #057'
+  type: vless
+  network: ws
+  server: 104.26.1.108
   port: 443
-  server: 52.215.77.131
-  type: ss
-  udp: true
-- name: '速度干净组 Costa RicaPozos 机房 vmess 2617ms #078'
-  type: vmess
-  server: 190.93.244.200
-  port: 443
-  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-  alterId: 0
-  cipher: auto
+  uuid: 6780a3c0-a98c-4622-b894-8e34167f7b31
+  servername: blog.ruangguru.com.servpn.my.id
+  skip-cert-verify: false
   tls: true
-  network: ws
+  udp: true
+  tfo: false
   ws-opts:
-    path: /IYKLD53M
-- name: '速度干净组 香港San Po Kong 机房 vmess 2618ms #079'
+    headers:
+      Host: blog.ruangguru.com.servpn.my.id
+    path: /id5?ed=2560/?MTMVPN---MTMVPN---MTMVPN---MTMVPN
+- name: '速度干净组 South AfricaJohannesburg 机房 ss 300ms #058'
+  type: ss
+  server: 20.164.209.198
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: IdBspBchqpInOZFK
+  udp: true
+- name: '速度干净组 英国London 机房 ss 302ms #059'
+  type: ss
+  server: 18.132.52.104
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+  udp: true
+- name: '速度干净组 MoldovaChisinau 机房 vmess 306ms #060'
   type: vmess
   network: ws
-  server: 161.129.34.102
+  server: 178.175.135.155
   port: 443
-  uuid: ec736482-173e-3eff-9114-b49df8056e7d
+  uuid: 7e4219ae-8bf1-4f79-902b-4f259c64533d
   skip-cert-verify: true
   tls: true
-  alterId: 0
+  alterId: 64
   cipher: auto
   ws-opts:
     headers:
-      Host: 161.129.34.102
-    path: /
-- name: '速度干净组 新加坡Singapore 机房 hysteria2 2631ms #080'
-  type: hysteria2
-  server: 13.228.168.117
+      Host: www.22860692.xyz
+    path: /path/191019072927
+- name: '速度干净组 IrelandDublin 机房 ss 309ms #061'
+  type: ss
+  server: 52.215.37.96
   port: 443
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '速度干净组 英国London 机房 ss 310ms #062'
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 52.56.88.106
+  type: ss
+  udp: true
+- name: '速度干净组 美国Newark 机房 vless 310ms #063'
+  type: vless
+  network: ws
+  server: 172.67.75.172
+  port: 443
+  uuid: a6dd00f2-de2a-4c3c-bc0a-0e9818e95dde
+  servername: GErmaNy-exK.pAGEs.DEV
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: randomized
+  ws-opts:
+    headers:
+      Host: GErmaNy-exK.pAGEs.DEV
+    path: /Tel-
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '速度干净组 德国Falkenstein 机房 vless 311ms #064'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
+    short-id: a7eaa85e1caf87f3
+  server: 78.47.57.251
+  servername: www.asus.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
+- name: '速度干净组 美国Newark 机房 vless 313ms #065'
+  type: vless
+  network: ws
+  server: 162.159.38.87
+  port: 443
+  uuid: 51fd7401-7ad7-4573-8940-40b2f2259c3a
+  servername: m1.amirsub.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  packet-encoding: xudp
+  encryption: none
+  ws-opts:
+    headers:
+      Host: m1.amirsub.dpdns.org
+    path: /proxyip
+- name: '速度干净组 美国Charlotte 家宽 vless 319ms #066'
+  server: 82.148.230.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  servername: www.apple.com
+  client-fingerprint: random
+- name: '速度干净组 德国Falkenstein 机房 vless 333ms #067'
+  type: vless
+  network: tcp
+  server: 91.99.117.223
+  port: 443
+  uuid: 04a68e50-8c5c-447d-8416-9cc075e78a85
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '速度干净组 德国Frankfurt 机房 ss 334ms #068'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 18.199.160.93
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '速度干净组 IsraelTel Aviv 家宽 vless 335ms #069'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  server: 109.66.98.59
+  servername: e9cc2et.se-p1.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 38fb8354-b664-4c72-b33b-38ff00021b6c
+- name: '速度干净组 澳大利亚Sylvania 机房 vmess 339ms #070'
+  type: vmess
+  network: ws
+  server: 119.252.190.115
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.23376046.xyz
+    path: /path/191019072927
+- name: '速度干净组 美国Reston 机房 vless 340ms #071'
+  type: vless
+  network: tcp
+  server: 15.204.150.39
+  port: 443
+  uuid: e20ebe01-1815-4c09-8e77-fb2f168263ce
+  servername: 147135001178.sec22org.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: '速度干净组 美国Newark 机房 vless 343ms #072'
+  type: vless
+  network: ws
+  server: 172.67.175.106
+  port: 443
+  uuid: 16d7a04d-e6f4-479f-8914-80d3817317f9
+  servername: ed19-dc7.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: ed19-dc7.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '速度干净组 美国Newark 机房 vless 353ms #073'
+  network: ws
+  port: 443
+  server: 172.67.74.177
+  servername: youtube-the-user1980ai.894565.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  ws-opts:
+    headers:
+      Host: youtube-the-user1980ai.894565.xyz
+    path: /youtube-user1980ai
+- name: '速度干净组 FinlandHelsinki 机房 vless 354ms #074'
+  type: vless
+  network: ws
+  server: 65.109.217.125
+  port: 443
+  uuid: 65552811-b845-476a-aa1f-8bc52115e8fe
+  servername: check-host.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: check-host.net
+    path: /
+- name: '速度干净组 美国Newark 机房 vless 376ms #075'
+  network: ws
+  port: 443
+  server: 104.21.52.2
+  servername: 9-m9.5a0bf842-dd8f-4ce0-8894-e4081516948b.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2240d8f8-898f-4988-8c08-ac724aa06ddb
+- name: '速度干净组 美国Newark 机房 vless 381ms #076'
+  type: vless
+  network: ws
+  server: 172.66.44.118
+  port: 443
+  uuid: 63005378-e32e-4e23-bc6e-84812f147a6f
+  servername: configmr.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: configmr.pages.dev
+    path: /VrChX4o5oasIm4In?ed=2560
+- name: '速度干净组 台湾Taipei 机房 hysteria2 383ms #077'
+  server: 160.187.100.109
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: '速度干净组 EstoniaTallinn 机房 vless 383ms #078'
+  server: 31.58.212.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: firefox
+- name: '速度干净组 德国Frankfurt am Main 机房 vless 384ms #079'
+  type: vless
+  server: 43.165.7.185
+  port: 443
+  uuid: 8a3f7f73-1959-46ce-8f04-1b657ea56715
+  network: tcp
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 5MU2xZRm3k2e1hqcTQ5PZxtf1qQSC8GA5FW-Is0cTSQ
+    short-id: ef93f16f
+  flow: xtls-rprx-vision
+- name: '速度干净组 美国San Jose 家宽 vless 391ms #080'
+  server: 173.249.207.201
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
+    short-id: d1c51c91c8878dc1
+  servername: aws.amazon.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: 自动测速
   type: url-test
@@ -1038,169 +1015,169 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - '速度干净组 澳大利亚South Brisbane 机房 vmess 540ms #001'
-  - '速度干净组 ItalyFigino 机房 vmess 541ms #002'
-  - '速度干净组 美国Chicago 机房 vless 890ms #003'
-  - '速度干净组 The NetherlandsAmsterdam 机房 ss 998ms #004'
-  - '速度干净组 SpainBarcelona 机房 ss 1010ms #005'
-  - '速度干净组 美国Charlotte 家宽 vless 1028ms #006'
-  - '速度干净组 日本Tokyo 机房 trojan 1068ms #007'
-  - '速度干净组 日本Tokyo 机房 trojan 1113ms #008'
-  - '速度干净组 英国Blackburn 机房 vmess 1142ms #009'
-  - '速度干净组 PolandWroclaw 机房 vless 1232ms #010'
-  - '速度干净组 日本Tokyo 机房 vless 1301ms #011'
-  - '速度干净组 加拿大Montreal 机房 vmess 1401ms #012'
-  - '速度干净组 英国London 机房 ss 1545ms #013'
-  - '速度干净组 TürkiyeIstanbul 机房 vless 1640ms #014'
-  - '速度干净组 美国Newark 机房 http 1656ms #015'
-  - '速度干净组 澳大利亚Sylvania 机房 vmess 1658ms #016'
-  - '速度干净组 加拿大Vancouver 机房 vmess 1664ms #017'
-  - '速度干净组 PolandGdansk 机房 vmess 1682ms #018'
-  - '速度干净组 RussiaSt Petersburg 机房 hysteria2 1733ms #019'
-  - '速度干净组 日本Tokyo 机房 vless 1743ms #020'
-  - '速度干净组 美国Newark 机房 vmess 1744ms #021'
-  - '速度干净组 台湾Taichung 家宽 vmess 1750ms #022'
-  - '速度干净组 MoldovaChisinau 机房 vmess 1809ms #023'
-  - '速度干净组 美国Newark 机房 vmess 1847ms #024'
-  - '速度干净组 RussiaMoscow 机房 vless 1854ms #025'
-  - '速度干净组 美国Charlotte 家宽 vless 1887ms #026'
-  - '速度干净组 加拿大Toronto 机房 vmess 1894ms #027'
-  - '速度干净组 美国St Louis 机房 vmess 1895ms #028'
-  - '速度干净组 日本Minamishinagawa 机房 vless 1901ms #029'
-  - '速度干净组 美国Phoenix 机房 tuic 1904ms #030'
-  - '速度干净组 美国Newark 机房 vless 1931ms #031'
-  - '速度干净组 德国Falkenstein 机房 vless 1932ms #032'
-  - '速度干净组 日本Tokyo 机房 vmess 1981ms #033'
-  - '速度干净组 美国Los Angeles 家宽 vless 1983ms #034'
-  - '速度干净组 FinlandHelsinki 家宽 vless 1992ms #035'
-  - '速度干净组 日本Tokyo 机房 vless 1994ms #036'
-  - '速度干净组 BelizeBelmopan 机房 vmess 1996ms #037'
-  - '速度干净组 加拿大Toronto 机房 vless 2005ms #038'
-  - '速度干净组 IrelandDublin 机房 ss 2038ms #039'
-  - '速度干净组 美国Newark 机房 vless 2058ms #040'
-  - '速度干净组 日本Tokyo 机房 vless 2075ms #041'
-  - '速度干净组 新加坡Singapore 机房 hysteria2 2084ms #042'
-  - '速度干净组 IsraelTel Aviv 家宽 vless 2147ms #043'
-  - '速度干净组 美国Newark 机房 vless 2172ms #044'
-  - '速度干净组 美国Newark 机房 vless 2175ms #045'
-  - '速度干净组 美国Newark 机房 vless 2178ms #046'
-  - '速度干净组 英国London 机房 vmess 2202ms #047'
-  - '速度干净组 The NetherlandsEindhoven 家宽 vless 2206ms #048'
-  - '速度干净组 PolandWarsaw 家宽 vless 2207ms #049'
-  - '速度干净组 IsraelTel Aviv 家宽 vless 2210ms #050'
-  - '速度干净组 BelizeBelmopan 机房 vmess 2235ms #051'
-  - '速度干净组 IsraelTel Aviv 家宽 vless 2265ms #052'
-  - '速度干净组 PolandWarsaw 家宽 vless 2274ms #053'
-  - '速度干净组 美国San Francisco 家宽 vmess 2281ms #054'
-  - '速度干净组 South AfricaVereeniging 机房 vless 2286ms #055'
-  - '速度干净组 FinlandHelsinki 家宽 vless 2305ms #056'
-  - '速度干净组 美国New York 机房 vmess 2352ms #057'
-  - '速度干净组 德国Frankfurt 机房 ss 2356ms #058'
-  - '速度干净组 澳大利亚Sydney 机房 vless 2368ms #059'
-  - '速度干净组 德国Frankfurt 机房 vless 2373ms #060'
-  - '速度干净组 加拿大Montreal 机房 vmess 2388ms #061'
-  - '速度干净组 新加坡Singapore 机房 vless 2403ms #062'
-  - '速度干净组 美国Minkler 机房 ss 2414ms #063'
-  - '速度干净组 美国Newark 机房 http 2415ms #064'
-  - '速度干净组 加拿大Toronto 机房 vless 2428ms #065'
-  - '速度干净组 美国Newark 机房 vless 2429ms #066'
-  - '速度干净组 美国Newark 机房 vless 2436ms #067'
-  - '速度干净组 新加坡Singapore 机房 hysteria2 2468ms #068'
-  - '速度干净组 美国Kansas City 家宽 ss 2475ms #069'
-  - '速度干净组 美国Newark 机房 vless 2475ms #070'
-  - '速度干净组 加拿大Toronto 机房 vmess 2485ms #071'
-  - '速度干净组 德国Frankfurt am Main 机房 vmess 2498ms #072'
-  - '速度干净组 新加坡Singapore 机房 vless 2533ms #073'
-  - '速度干净组 美国Washington 机房 vmess 2552ms #074'
-  - '速度干净组 美国Chicago 机房 vless 2561ms #075'
-  - '速度干净组 美国Chicago 机房 vless 2581ms #076'
-  - '速度干净组 IrelandDublin 机房 ss 2597ms #077'
-  - '速度干净组 Costa RicaPozos 机房 vmess 2617ms #078'
-  - '速度干净组 香港San Po Kong 机房 vmess 2618ms #079'
-  - '速度干净组 新加坡Singapore 机房 hysteria2 2631ms #080'
+  - '速度干净组 日本Tokyo 机房 trojan 95ms #001'
+  - '速度干净组 加拿大Toronto 机房 vless 95ms #002'
+  - '速度干净组 德国Frankfurt Am Main 机房 vless 96ms #003'
+  - '速度干净组 美国Newark 机房 vless 96ms #004'
+  - '速度干净组 加拿大Toronto 机房 vless 97ms #005'
+  - '速度干净组 美国Newark 机房 vmess 97ms #006'
+  - '速度干净组 德国Nuremberg 机房 vless 97ms #007'
+  - '速度干净组 美国New York 家宽 vless 98ms #008'
+  - '速度干净组 英国London 机房 ss 98ms #009'
+  - '速度干净组 美国Ashburn 机房 vless 99ms #010'
+  - '速度干净组 IranFarrāshband 机房 hysteria2 99ms #011'
+  - '速度干净组 美国Phoenix 机房 tuic 99ms #012'
+  - '速度干净组 日本Tokyo 机房 trojan 102ms #013'
+  - '速度干净组 日本Tokyo 机房 vmess 104ms #014'
+  - '速度干净组 新加坡Singapore 机房 vless 110ms #015'
+  - '速度干净组 美国Newark 机房 vless 117ms #016'
+  - '速度干净组 德国Frankfurt am Main 机房 vless 119ms #017'
+  - '速度干净组 FinlandHelsinki 机房 vless 119ms #018'
+  - '速度干净组 美国Newark 机房 vless 141ms #019'
+  - '速度干净组 美国Newark 机房 vless 141ms #020'
+  - '速度干净组 美国Ashburn 机房 vless 141ms #021'
+  - '速度干净组 美国Chicago 机房 trojan 145ms #022'
+  - '速度干净组 IsraelTel Aviv 家宽 vless 153ms #023'
+  - '速度干净组 美国Santa Clara 家宽 vmess 158ms #024'
+  - '速度干净组 MalaysiaKuala Lumpur 机房 ss 166ms #025'
+  - '速度干净组 加拿大Toronto 机房 vless 166ms #026'
+  - '速度干净组 美国Newark 机房 vless 167ms #027'
+  - '速度干净组 IsraelTel Aviv 家宽 vless 168ms #028'
+  - '速度干净组 美国Newark 机房 vless 169ms #029'
+  - '速度干净组 美国Newark 机房 vless 170ms #030'
+  - '速度干净组 IrelandDublin 机房 ss 178ms #031'
+  - '速度干净组 美国Newark 机房 vless 186ms #032'
+  - '速度干净组 德国Falkenstein 机房 vless 190ms #033'
+  - '速度干净组 新加坡Singapore 机房 vless 191ms #034'
+  - '速度干净组 The NetherlandsAmsterdam 家宽 vless 193ms #035'
+  - '速度干净组 美国Secaucus 机房 vless 198ms #036'
+  - '速度干净组 台湾Taichung 家宽 vmess 208ms #037'
+  - '速度干净组 美国Newark 机房 http 210ms #038'
+  - '速度干净组 美国Newark 机房 vless 211ms #039'
+  - '速度干净组 美国Columbus 机房 hysteria2 213ms #040'
+  - '速度干净组 HungaryBudapest 机房 vless 216ms #041'
+  - '速度干净组 美国Newark 机房 vmess 231ms #042'
+  - '速度干净组 IndonesiaCikarang 家宽 vless 233ms #043'
+  - '速度干净组 德国Nuremberg 机房 vless 238ms #044'
+  - '速度干净组 The NetherlandsAmsterdam 机房 vless 240ms #045'
+  - '速度干净组 IsraelTel Aviv 家宽 vless 243ms #046'
+  - '速度干净组 德国Frankfurt am Main 机房 vless 257ms #047'
+  - '速度干净组 新加坡Singapore 机房 vless 268ms #048'
+  - '速度干净组 PolandGdansk 机房 vmess 268ms #049'
+  - '速度干净组 Costa RicaPozos 机房 vmess 271ms #050'
+  - '速度干净组 美国Newark 机房 vless 272ms #051'
+  - '速度干净组 德国Frankfurt am Main 机房 vless 274ms #052'
+  - '速度干净组 台湾Taipei 机房 hysteria2 282ms #053'
+  - '速度干净组 美国Newark 机房 vless 282ms #054'
+  - '速度干净组 加拿大Toronto 机房 vless 283ms #055'
+  - '速度干净组 美国Newark 机房 vless 285ms #056'
+  - '速度干净组 美国Newark 机房 vless 287ms #057'
+  - '速度干净组 South AfricaJohannesburg 机房 ss 300ms #058'
+  - '速度干净组 英国London 机房 ss 302ms #059'
+  - '速度干净组 MoldovaChisinau 机房 vmess 306ms #060'
+  - '速度干净组 IrelandDublin 机房 ss 309ms #061'
+  - '速度干净组 英国London 机房 ss 310ms #062'
+  - '速度干净组 美国Newark 机房 vless 310ms #063'
+  - '速度干净组 德国Falkenstein 机房 vless 311ms #064'
+  - '速度干净组 美国Newark 机房 vless 313ms #065'
+  - '速度干净组 美国Charlotte 家宽 vless 319ms #066'
+  - '速度干净组 德国Falkenstein 机房 vless 333ms #067'
+  - '速度干净组 德国Frankfurt 机房 ss 334ms #068'
+  - '速度干净组 IsraelTel Aviv 家宽 vless 335ms #069'
+  - '速度干净组 澳大利亚Sylvania 机房 vmess 339ms #070'
+  - '速度干净组 美国Reston 机房 vless 340ms #071'
+  - '速度干净组 美国Newark 机房 vless 343ms #072'
+  - '速度干净组 美国Newark 机房 vless 353ms #073'
+  - '速度干净组 FinlandHelsinki 机房 vless 354ms #074'
+  - '速度干净组 美国Newark 机房 vless 376ms #075'
+  - '速度干净组 美国Newark 机房 vless 381ms #076'
+  - '速度干净组 台湾Taipei 机房 hysteria2 383ms #077'
+  - '速度干净组 EstoniaTallinn 机房 vless 383ms #078'
+  - '速度干净组 德国Frankfurt am Main 机房 vless 384ms #079'
+  - '速度干净组 美国San Jose 家宽 vless 391ms #080'
 - name: 手动选择
   type: select
   proxies:
   - 自动测速
-  - '速度干净组 澳大利亚South Brisbane 机房 vmess 540ms #001'
-  - '速度干净组 ItalyFigino 机房 vmess 541ms #002'
-  - '速度干净组 美国Chicago 机房 vless 890ms #003'
-  - '速度干净组 The NetherlandsAmsterdam 机房 ss 998ms #004'
-  - '速度干净组 SpainBarcelona 机房 ss 1010ms #005'
-  - '速度干净组 美国Charlotte 家宽 vless 1028ms #006'
-  - '速度干净组 日本Tokyo 机房 trojan 1068ms #007'
-  - '速度干净组 日本Tokyo 机房 trojan 1113ms #008'
-  - '速度干净组 英国Blackburn 机房 vmess 1142ms #009'
-  - '速度干净组 PolandWroclaw 机房 vless 1232ms #010'
-  - '速度干净组 日本Tokyo 机房 vless 1301ms #011'
-  - '速度干净组 加拿大Montreal 机房 vmess 1401ms #012'
-  - '速度干净组 英国London 机房 ss 1545ms #013'
-  - '速度干净组 TürkiyeIstanbul 机房 vless 1640ms #014'
-  - '速度干净组 美国Newark 机房 http 1656ms #015'
-  - '速度干净组 澳大利亚Sylvania 机房 vmess 1658ms #016'
-  - '速度干净组 加拿大Vancouver 机房 vmess 1664ms #017'
-  - '速度干净组 PolandGdansk 机房 vmess 1682ms #018'
-  - '速度干净组 RussiaSt Petersburg 机房 hysteria2 1733ms #019'
-  - '速度干净组 日本Tokyo 机房 vless 1743ms #020'
-  - '速度干净组 美国Newark 机房 vmess 1744ms #021'
-  - '速度干净组 台湾Taichung 家宽 vmess 1750ms #022'
-  - '速度干净组 MoldovaChisinau 机房 vmess 1809ms #023'
-  - '速度干净组 美国Newark 机房 vmess 1847ms #024'
-  - '速度干净组 RussiaMoscow 机房 vless 1854ms #025'
-  - '速度干净组 美国Charlotte 家宽 vless 1887ms #026'
-  - '速度干净组 加拿大Toronto 机房 vmess 1894ms #027'
-  - '速度干净组 美国St Louis 机房 vmess 1895ms #028'
-  - '速度干净组 日本Minamishinagawa 机房 vless 1901ms #029'
-  - '速度干净组 美国Phoenix 机房 tuic 1904ms #030'
-  - '速度干净组 美国Newark 机房 vless 1931ms #031'
-  - '速度干净组 德国Falkenstein 机房 vless 1932ms #032'
-  - '速度干净组 日本Tokyo 机房 vmess 1981ms #033'
-  - '速度干净组 美国Los Angeles 家宽 vless 1983ms #034'
-  - '速度干净组 FinlandHelsinki 家宽 vless 1992ms #035'
-  - '速度干净组 日本Tokyo 机房 vless 1994ms #036'
-  - '速度干净组 BelizeBelmopan 机房 vmess 1996ms #037'
-  - '速度干净组 加拿大Toronto 机房 vless 2005ms #038'
-  - '速度干净组 IrelandDublin 机房 ss 2038ms #039'
-  - '速度干净组 美国Newark 机房 vless 2058ms #040'
-  - '速度干净组 日本Tokyo 机房 vless 2075ms #041'
-  - '速度干净组 新加坡Singapore 机房 hysteria2 2084ms #042'
-  - '速度干净组 IsraelTel Aviv 家宽 vless 2147ms #043'
-  - '速度干净组 美国Newark 机房 vless 2172ms #044'
-  - '速度干净组 美国Newark 机房 vless 2175ms #045'
-  - '速度干净组 美国Newark 机房 vless 2178ms #046'
-  - '速度干净组 英国London 机房 vmess 2202ms #047'
-  - '速度干净组 The NetherlandsEindhoven 家宽 vless 2206ms #048'
-  - '速度干净组 PolandWarsaw 家宽 vless 2207ms #049'
-  - '速度干净组 IsraelTel Aviv 家宽 vless 2210ms #050'
-  - '速度干净组 BelizeBelmopan 机房 vmess 2235ms #051'
-  - '速度干净组 IsraelTel Aviv 家宽 vless 2265ms #052'
-  - '速度干净组 PolandWarsaw 家宽 vless 2274ms #053'
-  - '速度干净组 美国San Francisco 家宽 vmess 2281ms #054'
-  - '速度干净组 South AfricaVereeniging 机房 vless 2286ms #055'
-  - '速度干净组 FinlandHelsinki 家宽 vless 2305ms #056'
-  - '速度干净组 美国New York 机房 vmess 2352ms #057'
-  - '速度干净组 德国Frankfurt 机房 ss 2356ms #058'
-  - '速度干净组 澳大利亚Sydney 机房 vless 2368ms #059'
-  - '速度干净组 德国Frankfurt 机房 vless 2373ms #060'
-  - '速度干净组 加拿大Montreal 机房 vmess 2388ms #061'
-  - '速度干净组 新加坡Singapore 机房 vless 2403ms #062'
-  - '速度干净组 美国Minkler 机房 ss 2414ms #063'
-  - '速度干净组 美国Newark 机房 http 2415ms #064'
-  - '速度干净组 加拿大Toronto 机房 vless 2428ms #065'
-  - '速度干净组 美国Newark 机房 vless 2429ms #066'
-  - '速度干净组 美国Newark 机房 vless 2436ms #067'
-  - '速度干净组 新加坡Singapore 机房 hysteria2 2468ms #068'
-  - '速度干净组 美国Kansas City 家宽 ss 2475ms #069'
-  - '速度干净组 美国Newark 机房 vless 2475ms #070'
-  - '速度干净组 加拿大Toronto 机房 vmess 2485ms #071'
-  - '速度干净组 德国Frankfurt am Main 机房 vmess 2498ms #072'
-  - '速度干净组 新加坡Singapore 机房 vless 2533ms #073'
-  - '速度干净组 美国Washington 机房 vmess 2552ms #074'
-  - '速度干净组 美国Chicago 机房 vless 2561ms #075'
-  - '速度干净组 美国Chicago 机房 vless 2581ms #076'
-  - '速度干净组 IrelandDublin 机房 ss 2597ms #077'
-  - '速度干净组 Costa RicaPozos 机房 vmess 2617ms #078'
-  - '速度干净组 香港San Po Kong 机房 vmess 2618ms #079'
-  - '速度干净组 新加坡Singapore 机房 hysteria2 2631ms #080'
+  - '速度干净组 日本Tokyo 机房 trojan 95ms #001'
+  - '速度干净组 加拿大Toronto 机房 vless 95ms #002'
+  - '速度干净组 德国Frankfurt Am Main 机房 vless 96ms #003'
+  - '速度干净组 美国Newark 机房 vless 96ms #004'
+  - '速度干净组 加拿大Toronto 机房 vless 97ms #005'
+  - '速度干净组 美国Newark 机房 vmess 97ms #006'
+  - '速度干净组 德国Nuremberg 机房 vless 97ms #007'
+  - '速度干净组 美国New York 家宽 vless 98ms #008'
+  - '速度干净组 英国London 机房 ss 98ms #009'
+  - '速度干净组 美国Ashburn 机房 vless 99ms #010'
+  - '速度干净组 IranFarrāshband 机房 hysteria2 99ms #011'
+  - '速度干净组 美国Phoenix 机房 tuic 99ms #012'
+  - '速度干净组 日本Tokyo 机房 trojan 102ms #013'
+  - '速度干净组 日本Tokyo 机房 vmess 104ms #014'
+  - '速度干净组 新加坡Singapore 机房 vless 110ms #015'
+  - '速度干净组 美国Newark 机房 vless 117ms #016'
+  - '速度干净组 德国Frankfurt am Main 机房 vless 119ms #017'
+  - '速度干净组 FinlandHelsinki 机房 vless 119ms #018'
+  - '速度干净组 美国Newark 机房 vless 141ms #019'
+  - '速度干净组 美国Newark 机房 vless 141ms #020'
+  - '速度干净组 美国Ashburn 机房 vless 141ms #021'
+  - '速度干净组 美国Chicago 机房 trojan 145ms #022'
+  - '速度干净组 IsraelTel Aviv 家宽 vless 153ms #023'
+  - '速度干净组 美国Santa Clara 家宽 vmess 158ms #024'
+  - '速度干净组 MalaysiaKuala Lumpur 机房 ss 166ms #025'
+  - '速度干净组 加拿大Toronto 机房 vless 166ms #026'
+  - '速度干净组 美国Newark 机房 vless 167ms #027'
+  - '速度干净组 IsraelTel Aviv 家宽 vless 168ms #028'
+  - '速度干净组 美国Newark 机房 vless 169ms #029'
+  - '速度干净组 美国Newark 机房 vless 170ms #030'
+  - '速度干净组 IrelandDublin 机房 ss 178ms #031'
+  - '速度干净组 美国Newark 机房 vless 186ms #032'
+  - '速度干净组 德国Falkenstein 机房 vless 190ms #033'
+  - '速度干净组 新加坡Singapore 机房 vless 191ms #034'
+  - '速度干净组 The NetherlandsAmsterdam 家宽 vless 193ms #035'
+  - '速度干净组 美国Secaucus 机房 vless 198ms #036'
+  - '速度干净组 台湾Taichung 家宽 vmess 208ms #037'
+  - '速度干净组 美国Newark 机房 http 210ms #038'
+  - '速度干净组 美国Newark 机房 vless 211ms #039'
+  - '速度干净组 美国Columbus 机房 hysteria2 213ms #040'
+  - '速度干净组 HungaryBudapest 机房 vless 216ms #041'
+  - '速度干净组 美国Newark 机房 vmess 231ms #042'
+  - '速度干净组 IndonesiaCikarang 家宽 vless 233ms #043'
+  - '速度干净组 德国Nuremberg 机房 vless 238ms #044'
+  - '速度干净组 The NetherlandsAmsterdam 机房 vless 240ms #045'
+  - '速度干净组 IsraelTel Aviv 家宽 vless 243ms #046'
+  - '速度干净组 德国Frankfurt am Main 机房 vless 257ms #047'
+  - '速度干净组 新加坡Singapore 机房 vless 268ms #048'
+  - '速度干净组 PolandGdansk 机房 vmess 268ms #049'
+  - '速度干净组 Costa RicaPozos 机房 vmess 271ms #050'
+  - '速度干净组 美国Newark 机房 vless 272ms #051'
+  - '速度干净组 德国Frankfurt am Main 机房 vless 274ms #052'
+  - '速度干净组 台湾Taipei 机房 hysteria2 282ms #053'
+  - '速度干净组 美国Newark 机房 vless 282ms #054'
+  - '速度干净组 加拿大Toronto 机房 vless 283ms #055'
+  - '速度干净组 美国Newark 机房 vless 285ms #056'
+  - '速度干净组 美国Newark 机房 vless 287ms #057'
+  - '速度干净组 South AfricaJohannesburg 机房 ss 300ms #058'
+  - '速度干净组 英国London 机房 ss 302ms #059'
+  - '速度干净组 MoldovaChisinau 机房 vmess 306ms #060'
+  - '速度干净组 IrelandDublin 机房 ss 309ms #061'
+  - '速度干净组 英国London 机房 ss 310ms #062'
+  - '速度干净组 美国Newark 机房 vless 310ms #063'
+  - '速度干净组 德国Falkenstein 机房 vless 311ms #064'
+  - '速度干净组 美国Newark 机房 vless 313ms #065'
+  - '速度干净组 美国Charlotte 家宽 vless 319ms #066'
+  - '速度干净组 德国Falkenstein 机房 vless 333ms #067'
+  - '速度干净组 德国Frankfurt 机房 ss 334ms #068'
+  - '速度干净组 IsraelTel Aviv 家宽 vless 335ms #069'
+  - '速度干净组 澳大利亚Sylvania 机房 vmess 339ms #070'
+  - '速度干净组 美国Reston 机房 vless 340ms #071'
+  - '速度干净组 美国Newark 机房 vless 343ms #072'
+  - '速度干净组 美国Newark 机房 vless 353ms #073'
+  - '速度干净组 FinlandHelsinki 机房 vless 354ms #074'
+  - '速度干净组 美国Newark 机房 vless 376ms #075'
+  - '速度干净组 美国Newark 机房 vless 381ms #076'
+  - '速度干净组 台湾Taipei 机房 hysteria2 383ms #077'
+  - '速度干净组 EstoniaTallinn 机房 vless 383ms #078'
+  - '速度干净组 德国Frankfurt am Main 机房 vless 384ms #079'
+  - '速度干净组 美国San Jose 家宽 vless 391ms #080'
 rules:
 - MATCH,手动选择

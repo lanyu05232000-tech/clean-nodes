@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 01:03:29 +0000",
+ "generated_at": "2026-12-16 05:58:25 +0000",
  "sources": [
   "snakem982/proxypool",
   "meroseem/acaesub",
@@ -13,11 +13,11 @@
   "anaer/Sub",
   "ermaozi/get_subscribe"
  ],
- "pool": 4728,
- "tested": 4728,
- "alive": 1789,
- "home_found": 231,
- "clean_found": 748,
+ "pool": 4254,
+ "tested": 4254,
+ "alive": 1536,
+ "home_found": 239,
+ "clean_found": 704,
  "groups": {
   "g1-home-clean.yaml": {
    "nodes": 80,
@@ -25,31 +25,31 @@
   },
   "g2-clean.yaml": {
    "nodes": 80,
-   "v2ray_links": 77
+   "v2ray_links": 78
   },
   "g3-fast.yaml": {
    "nodes": 80,
-   "v2ray_links": 71
+   "v2ray_links": 77
   },
   "g4-fast-clean.yaml": {
    "nodes": 80,
-   "v2ray_links": 77
+   "v2ray_links": 78
   },
   "g5-best.yaml": {
    "nodes": 50,
    "v2ray_links": 50
   },
   "jp.yaml": {
-   "nodes": 45,
-   "v2ray_links": 45
+   "nodes": 60,
+   "v2ray_links": 60
   },
   "us.yaml": {
    "nodes": 60,
-   "v2ray_links": 55
+   "v2ray_links": 56
   },
   "hk.yaml": {
-   "nodes": 21,
-   "v2ray_links": 21
+   "nodes": 25,
+   "v2ray_links": 25
   },
   "hy2.yaml": {
    "nodes": 60,
@@ -61,7 +61,7 @@
   },
   "clash.yaml": {
    "nodes": 250,
-   "v2ray_links": 230,
+   "v2ray_links": 241,
    "proxy_groups": {
     "家宽干净": 80,
     "非家宽干净": 80,
