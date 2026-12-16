@@ -5,193 +5,35 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: '美国组 美国Seattle 机房 ss 96ms #001'
-  type: ss
-  server: 154.12.240.141
-  port: 443
-  cipher: aes-256-gcm
-  password: 0A1XMqChmURuRChe
-  udp: true
-- name: '美国组 美国Phoenix 机房 ss 97ms #002'
-  server: 173.244.56.6
+- name: '美国组 美国Los Angeles 机房 ss 732ms #001'
+  server: 108.181.9.202
   port: 443
   udp: true
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: '美国组 美国San Jose 机房 vless 97ms #003'
-  server: 18.144.176.31
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8251213a-d8d8-4386-990e-eb278943292d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
-    short-id: 99d2b87fbd
-  servername: www.amd.com
-  client-fingerprint: random
-- name: '美国组 美国Los Angeles 家宽 vless 97ms #004'
-  server: 38.76.150.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: random
-- name: '美国组 美国Columbus 机房 hysteria2 99ms #005'
-  server: 3.16.50.88
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 'off'
-  skip-cert-verify: true
-- name: '美国组 美国Los Angeles 机房 vless 101ms #006'
-  server: 172.235.32.253
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  tls: true
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '美国组 美国Los Angeles 机房 vless 102ms #007'
-  server: 172.235.50.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  tls: true
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '美国组 美国Seattle 机房 ss 106ms #008'
-  type: ss
-  server: 94.72.127.55
-  port: 443
-  cipher: aes-256-gcm
-  password: kRKZE3ZhECwawy1N
-  udp: true
-- name: '美国组 美国San Jose 家宽 vless 114ms #009'
-  server: 38.59.242.66
-  port: 443
-  udp: true
-  type: vless
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  tls: true
-  servername: senflarelink-node-6fsn9b.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-6fsn9b.pages.dev
-- name: '美国组 美国Phoenix 机房 ss 116ms #010'
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+- name: '美国组 美国Phoenix 机房 ss 775ms #002'
   server: 173.244.56.9
   port: 443
   udp: true
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-- port: 443
-  server: 35.233.232.48
-  skip-cert-verify: true
-  sni: 35.233.232.48
-  tls: true
-  type: http
-  name: '美国组 美国The Dalles 机房 http 126ms #011'
-- name: '美国组 美国Phoenix 机房 tuic 145ms #012'
-  type: tuic
-  server: 147.224.251.52
-  port: 443
-  uuid: 25a54c97-c3c3-4505-8d11-93d742eff8fb
-  password: RBK3FbuEqeWNvM5JxAtKV0bI
-  udp: true
-  congestion-controller: bbr
-  sni: 129.146.243.146.sslip.io
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: '美国组 美国Reston 机房 ss 151ms #013'
-  server: 15.204.247.244
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-- name: '美国组 美国Columbus 机房 ss 154ms #014'
-  server: 3.15.21.206
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: '美国组 美国Newark 机房 vless 164ms #015'
-  type: vless
-  network: grpc
-  server: 104.19.28.32
-  port: 443
-  uuid: 8344360f-0349-4784-a19f-33fd92e89389
-  servername: sync.2ml.bid
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: '美国组 美国Seattle 机房 vmess 175ms #016'
+- name: '美国组 美国Reston 机房 vmess 787ms #003'
   type: vmess
-  network: http
-  server: 96.43.86.4
+  network: ws
+  server: 40.160.16.219
   port: 443
-  uuid: 6b8bacb5-75b2-4a17-9d32-3d75b100e61e
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
-- name: '美国组 美国San Jose 机房 vless 187ms #017'
-  type: vless
-  network: ws
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
   ws-opts:
     headers:
-      Host: matrix.phonicsindia.mobi
-    path: /
-- name: '美国组 美国Secaucus 机房 vless 189ms #018'
-  type: vless
-  network: tcp
-  server: 85.9.194.75
-  port: 443
-  uuid: awlix_ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: '美国组 美国Chicago 机房 vless 192ms #019'
+      Host: serkat.org
+    path: linkvws
+- name: '美国组 美国Chicago 机房 vless 890ms #004'
   type: vless
   network: ws
   server: 199.232.239.239
@@ -207,19 +49,138 @@ proxies:
     headers:
       Host: mr_anonoijji.global.ssl.fastly.net
     path: /?ed=2056?/TELEGRAM--BYA--CHANEL---
-- name: '美国组 美国Newark 机房 vless 214ms #020'
-  type: vless
-  network: grpc
-  server: 172.67.192.112
+- name: '美国组 美国Charlotte 家宽 vless 1028ms #005'
+  server: 82.148.230.250
   port: 443
-  uuid: 8344360f-0349-4784-a19f-33fd92e89389
-  servername: sync.2ml.bid
+  udp: true
+  type: vless
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  servername: www.apple.com
+  client-fingerprint: chrome
+- port: 443
+  server: 35.233.232.48
+  skip-cert-verify: true
+  sni: 35.233.232.48
+  tls: true
+  type: http
+  name: '美国组 美国The Dalles 机房 http 1169ms #006'
+- name: '美国组 美国San Jose 机房 vmess 1208ms #007'
+  type: vmess
+  server: 192.9.250.241
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+  servername: avgobeat.org
+- name: '美国组 美国Newark 家宽 trojan 1230ms #008'
+  type: trojan
+  network: ws
+  server: 95.164.33.62
+  port: 443
+  password: 0b1371aa-649d-41dc-9126-338c87936500
+  skip-cert-verify: true
+  sni: sourceforge.net
+  ws-opts:
+    headers:
+      Host: sourceforge.net
+    path: /websocket
+- name: '美国组 美国Chicago 机房 vless 1346ms #009'
+  type: vless
+  network: xhttp
+  server: 31.57.185.189
+  port: 443
+  uuid: f3550e69-15fa-48aa-a182-1778175b57e2
   skip-cert-verify: false
   tls: true
   udp: true
   tfo: false
-  client-fingerprint: chrome
-- name: '美国组 美国St Louis 机房 vmess 222ms #021'
+- name: '美国组 美国St Louis 机房 vless 1524ms #010'
+  server: 207.244.243.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: '美国组 美国Newark 机房 http 1656ms #011'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '美国组 美国Newark 机房 vmess 1744ms #012'
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  username: 'null'
+  name: '美国组 美国Los Angeles 机房 http 1831ms #013'
+- name: '美国组 美国Newark 机房 vmess 1847ms #014'
+  type: vmess
+  network: ws
+  server: 172.67.199.34
+  port: 443
+  uuid: 6fea1649-425b-4092-bf53-29792152c925
+  skip-cert-verify: false
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: us-lb.sshkit.org
+    path: /
+- name: '美国组 美国Columbus 机房 hysteria2 1879ms #015'
+  type: hysteria2
+  server: 18.118.193.169
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+- name: '美国组 美国Charlotte 家宽 vless 1887ms #016'
+  server: 82.148.230.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  servername: www.apple.com
+  client-fingerprint: random
+- name: '美国组 美国St Louis 机房 vmess 1895ms #017'
   type: vmess
   server: 209.126.84.189
   port: 443
@@ -232,217 +193,74 @@ proxies:
     path: /vmessws
     headers:
       Host: 209.126.84.189
-- name: '美国组 美国Newark 机房 vless 232ms #022'
+- name: '美国组 美国Phoenix 机房 tuic 1904ms #018'
+  type: tuic
+  server: 147.224.251.52
+  port: 443
+  uuid: 25a54c97-c3c3-4505-8d11-93d742eff8fb
+  password: RBK3FbuEqeWNvM5JxAtKV0bI
+  udp: true
+  congestion-controller: bbr
+  sni: 129.146.243.146.sslip.io
+  skip-cert-verify: false
+  alpn:
+  - h3
+- client-fingerprint: chrome
+  name: '美国组 美国Newark 机房 vless 1931ms #019'
   network: ws
   port: 443
-  server: 104.21.0.1
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
+  server: 104.16.240.35
+  servername: senflarelink-node-p6rbgp.pages.dev
   tls: true
   type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: '美国组 美国Ashburn 机房 ss 248ms #023'
-  server: 108.181.133.138
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
-- name: '美国组 美国San Francisco 家宽 vmess 254ms #024'
-  type: vmess
-  server: 165.140.216.142
-  port: 443
-  uuid: b65a2d69-5634-42a2-e4be-54e8a6176900
-  alterId: 0
-  cipher: auto
-  tls: false
-- name: '美国组 美国Los Angeles 机房 ss 260ms #025'
-  server: 108.181.9.202
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: G5p6ww4o67HB
-- name: '美国组 美国San Jose 机房 vless 273ms #026'
-  server: 103.136.185.205
-  port: 443
-  udp: true
-  type: vless
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  tls: true
-  servername: senflarelink-node-85obl8.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
   ws-opts:
+    headers:
+      Host: senflarelink-node-p6rbgp.pages.dev
     path: /
-    headers:
-      Host: senflarelink-node-85obl8.pages.dev
-- name: '美国组 美国Newark 机房 vless 279ms #027'
-  type: vless
-  network: ws
-  server: 104.24.24.104
-  port: 443
-  uuid: fcb837fd-eb72-4944-b09a-2342188a41f3
-  servername: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
-    path: /1180286ff800fff7?ed=2560
-- name: '美国组 美国Newark 家宽 trojan 281ms #028'
-  type: trojan
-  network: ws
-  server: 95.164.33.62
-  port: 443
-  password: 0b1371aa-649d-41dc-9126-338c87936500
-  skip-cert-verify: true
-  sni: sourceforge.net
-  ws-opts:
-    headers:
-      Host: sourceforge.net
-    path: /websocket
-- name: '美国组 美国Charlotte 家宽 vless 300ms #029'
-  server: 82.148.230.250
+- name: '美国组 美国Los Angeles 家宽 vless 1983ms #020'
+  server: 38.76.150.25
   port: 443
   udp: true
   type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: '美国组 美国Miami 机房 vmess 301ms #030'
-  server: 67.220.74.188
-  port: 1270
-  udp: true
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  servername: gateway.icloud.com
+  client-fingerprint: random
+- name: '美国组 美国Jacksonville 机房 vmess 1991ms #021'
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: ws
+  server: 66.235.200.22
+  port: 443
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  skip-cert-verify: false
+  tls: true
   alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: '美国组 美国Columbus 机房 ss 309ms #031'
-  server: 18.225.77.180
+  ws-opts:
+    headers:
+      Host: lg10.cfcdn1.xyz
+    path: /
+- name: '美国组 美国Chicago 机房 ss 2014ms #022'
+  server: 67.220.73.247
   port: 443
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: '美国组 美国Los Angeles 家宽 hysteria2 318ms #032'
-  server: 172.87.24.53
-  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+- name: '美国组 美国Seattle 机房 hysteria2 2016ms #023'
+  server: 66.94.121.46
+  port: 443
   udp: true
   type: hysteria2
-  password: fce629d692a7b1ad71a17dae29d8b3c6
-  sni: 172.87.24.53
+  password: gf1:gfhysteria2024
+  sni: 66.94.121.46
   skip-cert-verify: true
-- name: '美国组 美国Los Angeles 机房 vless 319ms #033'
-  server: 172.235.51.71
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  tls: true
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '美国组 美国Newark 机房 vless 320ms #034'
-  type: vless
-  network: ws
-  server: 172.67.160.81
-  port: 443
-  uuid: fcb837fd-eb72-4944-b09a-2342188a41f3
-  servername: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
-    path: /1180286ff800fff7?ed=2560
-- name: '美国组 美国Newark 机房 vmess 337ms #035'
-  type: vmess
-  server: 104.18.42.163
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-  servername: guanwang.awsno.com
-- name: '美国组 美国Atlanta 家宽 ss 345ms #036'
-  server: 38.121.43.231
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '美国组 美国Los Angeles 机房 ss 348ms #037'
-  type: ss
-  server: 45.207.207.25
-  port: 443
-  cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
-  udp: true
-- name: '美国组 美国Newark 机房 vless 359ms #038'
-  type: vless
-  network: ws
-  server: 162.159.38.87
-  port: 443
-  uuid: 51fd7401-7ad7-4573-8940-40b2f2259c3a
-  servername: m1.amirsub.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  packet-encoding: xudp
-  encryption: none
-  ws-opts:
-    headers:
-      Host: m1.amirsub.dpdns.org
-    path: /proxyip
-- name: '美国组 美国Chicago 机房 vless 383ms #039'
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: bd6f4e13-80fd-4dd6-8de8-21f23f8c4cdf
-  network: ws
-  tls: true
-  ws-opts:
-    path: /
-    headers:
-      Host: pan1.global.ssl.fastly.net
-  servername: default.ssl.fastly.net
-- name: '美国组 美国Chicago 机房 vless 414ms #040'
-  type: vless
-  network: xhttp
-  server: 31.57.185.189
-  port: 443
-  uuid: f3550e69-15fa-48aa-a182-1778175b57e2
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: '美国组 美国Newark 机房 vless 421ms #041'
+- name: '美国组 美国Newark 机房 vless 2058ms #024'
   type: vless
   network: ws
   server: 104.21.74.63
@@ -459,7 +277,105 @@ proxies:
     headers:
       Host: amooaliii.net
     path: /jdhfyws
-- name: '美国组 美国Newark 机房 vless 443ms #042'
+- client-fingerprint: chrome
+  name: '美国组 美国Newark 机房 vless 2172ms #025'
+  network: ws
+  port: 443
+  server: 104.21.84.217
+  servername: ws.holograms.media
+  tls: true
+  type: vless
+  udp: true
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  ws-opts:
+    headers:
+      Host: ws.holograms.media
+    path: /ws
+- client-fingerprint: chrome
+  name: '美国组 美国Newark 机房 vless 2175ms #026'
+  network: ws
+  port: 443
+  server: 104.16.243.154
+  servername: senflarelink-node-0oycgn.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-0oycgn.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '美国组 美国Newark 机房 vless 2178ms #027'
+  network: ws
+  port: 443
+  server: 172.67.74.177
+  servername: youtube-the-user1980ai.894565.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  ws-opts:
+    headers:
+      Host: youtube-the-user1980ai.894565.xyz
+    path: /youtube-user1980ai
+- name: '美国组 美国San Francisco 家宽 vmess 2281ms #028'
+  type: vmess
+  server: 165.140.216.142
+  port: 443
+  uuid: b65a2d69-5634-42a2-e4be-54e8a6176900
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: '美国组 美国Miami 机房 vmess 2296ms #029'
+  server: 67.220.74.188
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: '美国组 美国New York 机房 vmess 2352ms #030'
+  type: vmess
+  server: 169.197.141.159
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /linkvws
+  servername: avgobeat.org
+- cipher: aes-256-cfb
+  password: amazonskr05
+  port: 443
+  server: 47.251.252.188
+  type: ss
+  udp: true
+  name: '美国组 美国Minkler 机房 ss 2414ms #031'
+- password: ''
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+  name: '美国组 美国Newark 机房 http 2415ms #032'
+- name: '美国组 美国Newark 机房 vless 2429ms #033'
+  network: ws
+  port: 443
+  server: 104.17.145.145
+  servername: youtube-user1980ai.894565.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+- name: '美国组 美国Newark 机房 vless 2436ms #034'
   type: vless
   network: ws
   server: 104.18.45.137
@@ -476,43 +392,134 @@ proxies:
     headers:
       Host: amooaliii.net
     path: /jdhfyws
-- name: '美国组 美国Newark 机房 vless 447ms #043'
-  type: vless
-  network: xhttp
-  server: 104.18.138.67
+- name: '美国组 美国Boardman 机房 hysteria2 2451ms #035'
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
-  uuid: 0280c276-641b-49af-b699-4931c30ac137
-  servername: norway.xn--nlqaa425dbaab446bbabd698meae.online.
+  server: 54.213.89.22
+  skip-cert-verify: true
+  sni: vk.com
+  tls: false
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: '美国组 美国Kansas City 家宽 ss 2475ms #036'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 109.104.152.88
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: '美国组 美国Newark 机房 vless 2475ms #037'
+  network: ws
+  port: 443
+  server: 104.16.243.52
+  servername: senflarelink-node-muy1en.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-muy1en.pages.dev
+    path: /
+- name: '美国组 美国Washington 机房 vmess 2552ms #038'
+  type: vmess
+  server: 141.101.114.20
+  port: 443
+  uuid: 176b598f-445b-41ac-9d2a-430c5c4df26a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /dongtaiwang.com
+    headers:
+      Host: clash1.trump2023.net
+- name: '美国组 美国Chicago 机房 vless 2561ms #039'
+  type: vless
+  network: ws
+  server: 199.232.245.90
+  port: 443
+  uuid: d27a232b-de94-4204-9bae-b0c243c6b93c
+  servername: default.ssl.fastly.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: newip.global.ssl.fastly.neT.
+    path: /
+- name: '美国组 美国Chicago 机房 vless 2581ms #040'
+  type: vless
+  network: ws
+  server: 199.232.78.128
+  port: 443
+  uuid: 60c60f87-cfbf-4930-9f5c-a4a3a3736f5c
+  servername: bhdldnhwdbrjdaj.global.ssl.fastly.net
   skip-cert-verify: false
   tls: true
   udp: true
   tfo: false
-  client-fingerprint: chrome
-- name: '美国组 美国Los Angeles 机房 vless 450ms #044'
+  ws-opts:
+    headers:
+      Host: bhdldnhwdbrjdaj.global.ssl.fastly.net
+    path: /
+- name: '美国组 美国Atlanta 家宽 ss 2619ms #041'
+  type: ss
+  server: 38.121.43.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '美国组 美国Santa Clara 家宽 vmess 2647ms #042'
+  network: tcp
+  port: 1270
+  server: 23.157.40.85
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '美国组 美国Newark 机房 vless 2693ms #043'
   type: vless
-  network: xhttp
-  server: 185.106.96.231
+  network: ws
+  server: 104.19.141.3
   port: 443
-  uuid: 7402e534-54dc-34cc-ac5b-c85ac6e236fd
-  servername: u785109us559.ccgfw.top
-  skip-cert-verify: false
+  uuid: bcce095a-9f98-4e23-a68c-8bbecb785dcd
+  servername: afrcloud1.c01.kr
+  skip-cert-verify: true
   tls: true
   udp: true
-  client-fingerprint: random
-  packet-encoding: xudp
-  encryption: none
-  xhttp-opts:
-    host: s559.ccgfw.top
-    path: /ssp-xhttp
-- name: '美国组 美国San Jose 家宽 hysteria2 451ms #045'
-  server: 173.249.207.119
+  tfo: false
+  ws-opts:
+    headers:
+      Host: afrcloud1.c01.kr
+    path: /213.35.100.31=47112
+- name: '美国组 美国Newark 机房 vless 2694ms #044'
+  type: vless
+  network: ws
+  server: 104.19.141.129
   port: 443
+  uuid: bcce095a-9f98-4e23-a68c-8bbecb785dcd
+  servername: afrcloud1.c01.kr
+  skip-cert-verify: true
+  tls: true
   udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: afrcloud1.c01.kr
+    path: /213.35.100.31=47112
+- name: '美国组 美国Boardman 机房 hysteria2 2706ms #045'
   type: hysteria2
-  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-  sni: cfg.summerleaf.me
-  skip-cert-verify: false
-- name: '美国组 美国Newark 机房 vless 452ms #046'
+  server: 16.148.5.63
+  port: 443
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  skip-cert-verify: true
+- name: '美国组 美国Newark 机房 vless 2708ms #046'
   type: vless
   network: ws
   server: 104.18.195.156
@@ -529,27 +536,137 @@ proxies:
     headers:
       Host: amooaliii.net
     path: /jdhfyws
-- name: '美国组 美国Newark 机房 vmess 454ms #047'
-  type: vmess
-  server: 172.67.156.121
+- name: '美国组 美国Columbus 机房 hysteria2 2712ms #047'
+  server: 3.16.50.88
   port: 443
-  uuid: e70a5b70-f63c-4450-af8b-f57130a55dff
-  alterId: 0
-  cipher: auto
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-us-004.fastervpn.world
+  skip-cert-verify: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '美国组 美国Kansas City 家宽 vless 2717ms #048'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 109.104.152.88
+  servername: cloudflare.com
   tls: true
-  network: ws
-  ws-opts:
-    path: /truth
-    headers:
-      Host: www.gptcloudai.com
-  servername: www.gptcloudai.com
-- name: '美国组 美国Pittsburgh 机房 vless 456ms #048'
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: '美国组 美国Los Angeles 机房 ss 2727ms #049'
+  type: ss
+  server: 45.207.207.25
+  port: 443
+  cipher: aes-256-gcm
+  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
+  udp: true
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: '美国组 美国Bellwood 家宽 vless 2756ms #050'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- name: '美国组 美国Chicago 机房 vless 2775ms #051'
   type: vless
   network: ws
-  server: 159.112.235.52
+  server: 151.101.69.223
   port: 443
-  uuid: 073d1d50-8478-47bf-a828-7a1b381931d5
-  servername: octopusss.net
+  uuid: 5f65c1ae-9e7a-48ea-8ecf-6822365cd177
+  servername: apiv2.global.ssl.fastly.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: apiv2.global.ssl.fastly.net
+    path: /
+- name: '美国组 美国Los Angeles 机房 vless 2784ms #052'
+  type: vless
+  network: xhttp
+  server: 185.106.96.231
+  port: 443
+  uuid: 7402e534-54dc-34cc-ac5b-c85ac6e236fd
+  servername: u785109us559.ccgfw.top
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: random
+  packet-encoding: xudp
+  encryption: none
+  xhttp-opts:
+    host: s559.ccgfw.top
+    path: /ssp-xhttp
+- name: '美国组 美国Los Angeles 机房 vmess 2794ms #053'
+  type: vmess
+  network: ws
+  server: 142.171.61.106
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.88166954.xyz
+    path: /path/1704188270531
+- name: '美国组 美国Los Angeles 机房 hysteria2 2848ms #054'
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: 108.181.9.242
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: '美国组 美国Newark 机房 vless 2848ms #055'
+  network: ws
+  port: 443
+  server: 104.16.240.57
+  servername: senflarelink-node-8cgpqq.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-8cgpqq.pages.dev
+    path: /
+- name: '美国组 美国Chicago 机房 vless 2851ms #056'
+  type: vless
+  network: ws
+  server: 146.75.57.7
+  port: 443
+  uuid: 8fdeb819-df0c-456d-9a1d-e3a9950ece4d
+  servername: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- name: '美国组 美国Newark 机房 vless 2858ms #057'
+  type: vless
+  network: ws
+  server: 162.159.38.87
+  port: 443
+  uuid: 51fd7401-7ad7-4573-8940-40b2f2259c3a
+  servername: m1.amirsub.dpdns.org
   skip-cert-verify: false
   tls: true
   udp: true
@@ -558,158 +675,47 @@ proxies:
   encryption: none
   ws-opts:
     headers:
-      Host: octopusss.net
-    path: /odiyfws
-- name: '美国组 美国Reston 机房 vmess 471ms #049'
+      Host: m1.amirsub.dpdns.org
+    path: /proxyip
+- name: '美国组 美国New York 家宽 vless 2864ms #058'
+  server: 38.125.120.177
+  port: 443
+  udp: true
+  type: vless
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: '美国组 美国Chicago 机房 vless 2897ms #059'
+  type: vless
+  network: xhttp
+  server: 199.232.237.245
+  port: 443
+  uuid: 8e9cbf76-b74a-46b3-8270-9453e281e613
+  servername: global.fastly.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+- name: '美国组 美国San Jose 机房 vmess 2931ms #060'
   type: vmess
   network: ws
-  server: 40.160.16.219
+  server: 142.4.110.44
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   skip-cert-verify: true
   tls: true
-  alterId: 0
+  alterId: 64
   cipher: auto
   ws-opts:
     headers:
-      Host: serkat.org
-    path: linkvws
-- name: '美国组 美国Newark 机房 vless 503ms #050'
-  type: vless
-  network: ws
-  server: 104.21.16.1
-  port: 443
-  uuid: 81caa837-c213-4731-a02e-662380ad1e2f
-  servername: cxrolvpn.freev2-edb.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: cxrolvpn.freev2-edb.workers.dev
-    path: /3BzRkDnEVV1LI56p?ed=2560
-- password: ''
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-  udp: true
-  name: '美国组 美国Newark 机房 http 506ms #051'
-- name: '美国组 美国St Louis 机房 vless 517ms #052'
-  server: 207.244.243.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-    short-id: d5f348390b201e86
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: '美国组 美国Newark 机房 vless 537ms #053'
-  type: vless
-  network: ws
-  server: 104.18.37.228
-  port: 443
-  uuid: 83afd88f-200f-4d89-bfc7-66eff160c1d8
-  servername: josni.hoyes.cloudns.ch
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: josni.hoyes.cloudns.ch
-    path: /?TELEGRAM-leviconfigs?ed=2560
-- name: '美国组 美国New York 家宽 vless 538ms #054'
-  server: 217.60.132.11
-  port: 443
-  udp: true
-  type: vless
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
-  client-fingerprint: firefox
-- name: '美国组 美国Ashburn 家宽 vless 541ms #055'
-  server: 84.75.64.196
-  port: 443
-  udp: true
-  type: vless
-  uuid: cd600c44-1030-4a83-aab0-39ce3504c22d
-  tls: true
-  reality-opts:
-    public-key: TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE
-    short-id: 8885adebb7620569
-  servername: 794b2ft.us9.hopnode.icu
-  client-fingerprint: ''
-- name: '美国组 美国Newark 机房 vless 545ms #056'
-  server: 172.66.0.118
-  port: 443
-  udp: true
-  type: vless
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  tls: true
-  servername: senflarelink-node-zg8qg8.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-zg8qg8.pages.dev
-- name: '美国组 美国Atlanta 家宽 ss 548ms #057'
-  server: 38.22.17.139
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-cfb
-  password: amazonskr05
-  port: 443
-  server: 47.251.252.188
-  type: ss
-  udp: true
-  name: '美国组 美国Minkler 机房 ss 557ms #058'
-- name: '美国组 美国Newark 机房 vless 560ms #059'
-  type: vless
-  network: ws
-  server: 104.16.79.73
-  port: 443
-  uuid: 83afd88f-200f-4d89-bfc7-66eff160c1d8
-  servername: josni.hoyes.cloudns.ch
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: josni.hoyes.cloudns.ch
-    path: /?TELEGRAM-leviconfigs?ed
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '美国组 美国Los Angeles 家宽 vless 570ms #060'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
-    short-id: e6052385636f0700
-  server: 179.254.94.184
-  servername: www.bing.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+      Host: www.24364264.xyz
+    path: /path/1704363182493
 proxy-groups:
 - name: 自动测速
   type: url-test
@@ -717,129 +723,129 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - '美国组 美国Seattle 机房 ss 96ms #001'
-  - '美国组 美国Phoenix 机房 ss 97ms #002'
-  - '美国组 美国San Jose 机房 vless 97ms #003'
-  - '美国组 美国Los Angeles 家宽 vless 97ms #004'
-  - '美国组 美国Columbus 机房 hysteria2 99ms #005'
-  - '美国组 美国Los Angeles 机房 vless 101ms #006'
-  - '美国组 美国Los Angeles 机房 vless 102ms #007'
-  - '美国组 美国Seattle 机房 ss 106ms #008'
-  - '美国组 美国San Jose 家宽 vless 114ms #009'
-  - '美国组 美国Phoenix 机房 ss 116ms #010'
-  - '美国组 美国The Dalles 机房 http 126ms #011'
-  - '美国组 美国Phoenix 机房 tuic 145ms #012'
-  - '美国组 美国Reston 机房 ss 151ms #013'
-  - '美国组 美国Columbus 机房 ss 154ms #014'
-  - '美国组 美国Newark 机房 vless 164ms #015'
-  - '美国组 美国Seattle 机房 vmess 175ms #016'
-  - '美国组 美国San Jose 机房 vless 187ms #017'
-  - '美国组 美国Secaucus 机房 vless 189ms #018'
-  - '美国组 美国Chicago 机房 vless 192ms #019'
-  - '美国组 美国Newark 机房 vless 214ms #020'
-  - '美国组 美国St Louis 机房 vmess 222ms #021'
-  - '美国组 美国Newark 机房 vless 232ms #022'
-  - '美国组 美国Ashburn 机房 ss 248ms #023'
-  - '美国组 美国San Francisco 家宽 vmess 254ms #024'
-  - '美国组 美国Los Angeles 机房 ss 260ms #025'
-  - '美国组 美国San Jose 机房 vless 273ms #026'
-  - '美国组 美国Newark 机房 vless 279ms #027'
-  - '美国组 美国Newark 家宽 trojan 281ms #028'
-  - '美国组 美国Charlotte 家宽 vless 300ms #029'
-  - '美国组 美国Miami 机房 vmess 301ms #030'
-  - '美国组 美国Columbus 机房 ss 309ms #031'
-  - '美国组 美国Los Angeles 家宽 hysteria2 318ms #032'
-  - '美国组 美国Los Angeles 机房 vless 319ms #033'
-  - '美国组 美国Newark 机房 vless 320ms #034'
-  - '美国组 美国Newark 机房 vmess 337ms #035'
-  - '美国组 美国Atlanta 家宽 ss 345ms #036'
-  - '美国组 美国Los Angeles 机房 ss 348ms #037'
-  - '美国组 美国Newark 机房 vless 359ms #038'
-  - '美国组 美国Chicago 机房 vless 383ms #039'
-  - '美国组 美国Chicago 机房 vless 414ms #040'
-  - '美国组 美国Newark 机房 vless 421ms #041'
-  - '美国组 美国Newark 机房 vless 443ms #042'
-  - '美国组 美国Newark 机房 vless 447ms #043'
-  - '美国组 美国Los Angeles 机房 vless 450ms #044'
-  - '美国组 美国San Jose 家宽 hysteria2 451ms #045'
-  - '美国组 美国Newark 机房 vless 452ms #046'
-  - '美国组 美国Newark 机房 vmess 454ms #047'
-  - '美国组 美国Pittsburgh 机房 vless 456ms #048'
-  - '美国组 美国Reston 机房 vmess 471ms #049'
-  - '美国组 美国Newark 机房 vless 503ms #050'
-  - '美国组 美国Newark 机房 http 506ms #051'
-  - '美国组 美国St Louis 机房 vless 517ms #052'
-  - '美国组 美国Newark 机房 vless 537ms #053'
-  - '美国组 美国New York 家宽 vless 538ms #054'
-  - '美国组 美国Ashburn 家宽 vless 541ms #055'
-  - '美国组 美国Newark 机房 vless 545ms #056'
-  - '美国组 美国Atlanta 家宽 ss 548ms #057'
-  - '美国组 美国Minkler 机房 ss 557ms #058'
-  - '美国组 美国Newark 机房 vless 560ms #059'
-  - '美国组 美国Los Angeles 家宽 vless 570ms #060'
+  - '美国组 美国Los Angeles 机房 ss 732ms #001'
+  - '美国组 美国Phoenix 机房 ss 775ms #002'
+  - '美国组 美国Reston 机房 vmess 787ms #003'
+  - '美国组 美国Chicago 机房 vless 890ms #004'
+  - '美国组 美国Charlotte 家宽 vless 1028ms #005'
+  - '美国组 美国The Dalles 机房 http 1169ms #006'
+  - '美国组 美国San Jose 机房 vmess 1208ms #007'
+  - '美国组 美国Newark 家宽 trojan 1230ms #008'
+  - '美国组 美国Chicago 机房 vless 1346ms #009'
+  - '美国组 美国St Louis 机房 vless 1524ms #010'
+  - '美国组 美国Newark 机房 http 1656ms #011'
+  - '美国组 美国Newark 机房 vmess 1744ms #012'
+  - '美国组 美国Los Angeles 机房 http 1831ms #013'
+  - '美国组 美国Newark 机房 vmess 1847ms #014'
+  - '美国组 美国Columbus 机房 hysteria2 1879ms #015'
+  - '美国组 美国Charlotte 家宽 vless 1887ms #016'
+  - '美国组 美国St Louis 机房 vmess 1895ms #017'
+  - '美国组 美国Phoenix 机房 tuic 1904ms #018'
+  - '美国组 美国Newark 机房 vless 1931ms #019'
+  - '美国组 美国Los Angeles 家宽 vless 1983ms #020'
+  - '美国组 美国Jacksonville 机房 vmess 1991ms #021'
+  - '美国组 美国Chicago 机房 ss 2014ms #022'
+  - '美国组 美国Seattle 机房 hysteria2 2016ms #023'
+  - '美国组 美国Newark 机房 vless 2058ms #024'
+  - '美国组 美国Newark 机房 vless 2172ms #025'
+  - '美国组 美国Newark 机房 vless 2175ms #026'
+  - '美国组 美国Newark 机房 vless 2178ms #027'
+  - '美国组 美国San Francisco 家宽 vmess 2281ms #028'
+  - '美国组 美国Miami 机房 vmess 2296ms #029'
+  - '美国组 美国New York 机房 vmess 2352ms #030'
+  - '美国组 美国Minkler 机房 ss 2414ms #031'
+  - '美国组 美国Newark 机房 http 2415ms #032'
+  - '美国组 美国Newark 机房 vless 2429ms #033'
+  - '美国组 美国Newark 机房 vless 2436ms #034'
+  - '美国组 美国Boardman 机房 hysteria2 2451ms #035'
+  - '美国组 美国Kansas City 家宽 ss 2475ms #036'
+  - '美国组 美国Newark 机房 vless 2475ms #037'
+  - '美国组 美国Washington 机房 vmess 2552ms #038'
+  - '美国组 美国Chicago 机房 vless 2561ms #039'
+  - '美国组 美国Chicago 机房 vless 2581ms #040'
+  - '美国组 美国Atlanta 家宽 ss 2619ms #041'
+  - '美国组 美国Santa Clara 家宽 vmess 2647ms #042'
+  - '美国组 美国Newark 机房 vless 2693ms #043'
+  - '美国组 美国Newark 机房 vless 2694ms #044'
+  - '美国组 美国Boardman 机房 hysteria2 2706ms #045'
+  - '美国组 美国Newark 机房 vless 2708ms #046'
+  - '美国组 美国Columbus 机房 hysteria2 2712ms #047'
+  - '美国组 美国Kansas City 家宽 vless 2717ms #048'
+  - '美国组 美国Los Angeles 机房 ss 2727ms #049'
+  - '美国组 美国Bellwood 家宽 vless 2756ms #050'
+  - '美国组 美国Chicago 机房 vless 2775ms #051'
+  - '美国组 美国Los Angeles 机房 vless 2784ms #052'
+  - '美国组 美国Los Angeles 机房 vmess 2794ms #053'
+  - '美国组 美国Los Angeles 机房 hysteria2 2848ms #054'
+  - '美国组 美国Newark 机房 vless 2848ms #055'
+  - '美国组 美国Chicago 机房 vless 2851ms #056'
+  - '美国组 美国Newark 机房 vless 2858ms #057'
+  - '美国组 美国New York 家宽 vless 2864ms #058'
+  - '美国组 美国Chicago 机房 vless 2897ms #059'
+  - '美国组 美国San Jose 机房 vmess 2931ms #060'
 - name: 手动选择
   type: select
   proxies:
   - 自动测速
-  - '美国组 美国Seattle 机房 ss 96ms #001'
-  - '美国组 美国Phoenix 机房 ss 97ms #002'
-  - '美国组 美国San Jose 机房 vless 97ms #003'
-  - '美国组 美国Los Angeles 家宽 vless 97ms #004'
-  - '美国组 美国Columbus 机房 hysteria2 99ms #005'
-  - '美国组 美国Los Angeles 机房 vless 101ms #006'
-  - '美国组 美国Los Angeles 机房 vless 102ms #007'
-  - '美国组 美国Seattle 机房 ss 106ms #008'
-  - '美国组 美国San Jose 家宽 vless 114ms #009'
-  - '美国组 美国Phoenix 机房 ss 116ms #010'
-  - '美国组 美国The Dalles 机房 http 126ms #011'
-  - '美国组 美国Phoenix 机房 tuic 145ms #012'
-  - '美国组 美国Reston 机房 ss 151ms #013'
-  - '美国组 美国Columbus 机房 ss 154ms #014'
-  - '美国组 美国Newark 机房 vless 164ms #015'
-  - '美国组 美国Seattle 机房 vmess 175ms #016'
-  - '美国组 美国San Jose 机房 vless 187ms #017'
-  - '美国组 美国Secaucus 机房 vless 189ms #018'
-  - '美国组 美国Chicago 机房 vless 192ms #019'
-  - '美国组 美国Newark 机房 vless 214ms #020'
-  - '美国组 美国St Louis 机房 vmess 222ms #021'
-  - '美国组 美国Newark 机房 vless 232ms #022'
-  - '美国组 美国Ashburn 机房 ss 248ms #023'
-  - '美国组 美国San Francisco 家宽 vmess 254ms #024'
-  - '美国组 美国Los Angeles 机房 ss 260ms #025'
-  - '美国组 美国San Jose 机房 vless 273ms #026'
-  - '美国组 美国Newark 机房 vless 279ms #027'
-  - '美国组 美国Newark 家宽 trojan 281ms #028'
-  - '美国组 美国Charlotte 家宽 vless 300ms #029'
-  - '美国组 美国Miami 机房 vmess 301ms #030'
-  - '美国组 美国Columbus 机房 ss 309ms #031'
-  - '美国组 美国Los Angeles 家宽 hysteria2 318ms #032'
-  - '美国组 美国Los Angeles 机房 vless 319ms #033'
-  - '美国组 美国Newark 机房 vless 320ms #034'
-  - '美国组 美国Newark 机房 vmess 337ms #035'
-  - '美国组 美国Atlanta 家宽 ss 345ms #036'
-  - '美国组 美国Los Angeles 机房 ss 348ms #037'
-  - '美国组 美国Newark 机房 vless 359ms #038'
-  - '美国组 美国Chicago 机房 vless 383ms #039'
-  - '美国组 美国Chicago 机房 vless 414ms #040'
-  - '美国组 美国Newark 机房 vless 421ms #041'
-  - '美国组 美国Newark 机房 vless 443ms #042'
-  - '美国组 美国Newark 机房 vless 447ms #043'
-  - '美国组 美国Los Angeles 机房 vless 450ms #044'
-  - '美国组 美国San Jose 家宽 hysteria2 451ms #045'
-  - '美国组 美国Newark 机房 vless 452ms #046'
-  - '美国组 美国Newark 机房 vmess 454ms #047'
-  - '美国组 美国Pittsburgh 机房 vless 456ms #048'
-  - '美国组 美国Reston 机房 vmess 471ms #049'
-  - '美国组 美国Newark 机房 vless 503ms #050'
-  - '美国组 美国Newark 机房 http 506ms #051'
-  - '美国组 美国St Louis 机房 vless 517ms #052'
-  - '美国组 美国Newark 机房 vless 537ms #053'
-  - '美国组 美国New York 家宽 vless 538ms #054'
-  - '美国组 美国Ashburn 家宽 vless 541ms #055'
-  - '美国组 美国Newark 机房 vless 545ms #056'
-  - '美国组 美国Atlanta 家宽 ss 548ms #057'
-  - '美国组 美国Minkler 机房 ss 557ms #058'
-  - '美国组 美国Newark 机房 vless 560ms #059'
-  - '美国组 美国Los Angeles 家宽 vless 570ms #060'
+  - '美国组 美国Los Angeles 机房 ss 732ms #001'
+  - '美国组 美国Phoenix 机房 ss 775ms #002'
+  - '美国组 美国Reston 机房 vmess 787ms #003'
+  - '美国组 美国Chicago 机房 vless 890ms #004'
+  - '美国组 美国Charlotte 家宽 vless 1028ms #005'
+  - '美国组 美国The Dalles 机房 http 1169ms #006'
+  - '美国组 美国San Jose 机房 vmess 1208ms #007'
+  - '美国组 美国Newark 家宽 trojan 1230ms #008'
+  - '美国组 美国Chicago 机房 vless 1346ms #009'
+  - '美国组 美国St Louis 机房 vless 1524ms #010'
+  - '美国组 美国Newark 机房 http 1656ms #011'
+  - '美国组 美国Newark 机房 vmess 1744ms #012'
+  - '美国组 美国Los Angeles 机房 http 1831ms #013'
+  - '美国组 美国Newark 机房 vmess 1847ms #014'
+  - '美国组 美国Columbus 机房 hysteria2 1879ms #015'
+  - '美国组 美国Charlotte 家宽 vless 1887ms #016'
+  - '美国组 美国St Louis 机房 vmess 1895ms #017'
+  - '美国组 美国Phoenix 机房 tuic 1904ms #018'
+  - '美国组 美国Newark 机房 vless 1931ms #019'
+  - '美国组 美国Los Angeles 家宽 vless 1983ms #020'
+  - '美国组 美国Jacksonville 机房 vmess 1991ms #021'
+  - '美国组 美国Chicago 机房 ss 2014ms #022'
+  - '美国组 美国Seattle 机房 hysteria2 2016ms #023'
+  - '美国组 美国Newark 机房 vless 2058ms #024'
+  - '美国组 美国Newark 机房 vless 2172ms #025'
+  - '美国组 美国Newark 机房 vless 2175ms #026'
+  - '美国组 美国Newark 机房 vless 2178ms #027'
+  - '美国组 美国San Francisco 家宽 vmess 2281ms #028'
+  - '美国组 美国Miami 机房 vmess 2296ms #029'
+  - '美国组 美国New York 机房 vmess 2352ms #030'
+  - '美国组 美国Minkler 机房 ss 2414ms #031'
+  - '美国组 美国Newark 机房 http 2415ms #032'
+  - '美国组 美国Newark 机房 vless 2429ms #033'
+  - '美国组 美国Newark 机房 vless 2436ms #034'
+  - '美国组 美国Boardman 机房 hysteria2 2451ms #035'
+  - '美国组 美国Kansas City 家宽 ss 2475ms #036'
+  - '美国组 美国Newark 机房 vless 2475ms #037'
+  - '美国组 美国Washington 机房 vmess 2552ms #038'
+  - '美国组 美国Chicago 机房 vless 2561ms #039'
+  - '美国组 美国Chicago 机房 vless 2581ms #040'
+  - '美国组 美国Atlanta 家宽 ss 2619ms #041'
+  - '美国组 美国Santa Clara 家宽 vmess 2647ms #042'
+  - '美国组 美国Newark 机房 vless 2693ms #043'
+  - '美国组 美国Newark 机房 vless 2694ms #044'
+  - '美国组 美国Boardman 机房 hysteria2 2706ms #045'
+  - '美国组 美国Newark 机房 vless 2708ms #046'
+  - '美国组 美国Columbus 机房 hysteria2 2712ms #047'
+  - '美国组 美国Kansas City 家宽 vless 2717ms #048'
+  - '美国组 美国Los Angeles 机房 ss 2727ms #049'
+  - '美国组 美国Bellwood 家宽 vless 2756ms #050'
+  - '美国组 美国Chicago 机房 vless 2775ms #051'
+  - '美国组 美国Los Angeles 机房 vless 2784ms #052'
+  - '美国组 美国Los Angeles 机房 vmess 2794ms #053'
+  - '美国组 美国Los Angeles 机房 hysteria2 2848ms #054'
+  - '美国组 美国Newark 机房 vless 2848ms #055'
+  - '美国组 美国Chicago 机房 vless 2851ms #056'
+  - '美国组 美国Newark 机房 vless 2858ms #057'
+  - '美国组 美国New York 家宽 vless 2864ms #058'
+  - '美国组 美国Chicago 机房 vless 2897ms #059'
+  - '美国组 美国San Jose 机房 vmess 2931ms #060'
 rules:
 - MATCH,手动选择

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15 17:23:57 +0000",
+ "generated_at": "2026-12-16 01:03:29 +0000",
  "sources": [
   "snakem982/proxypool",
   "meroseem/acaesub",
@@ -13,11 +13,11 @@
   "anaer/Sub",
   "ermaozi/get_subscribe"
  ],
- "pool": 4665,
- "tested": 4665,
- "alive": 2067,
+ "pool": 4728,
+ "tested": 4728,
+ "alive": 1789,
  "home_found": 231,
- "clean_found": 816,
+ "clean_found": 748,
  "groups": {
   "g1-home-clean.yaml": {
    "nodes": 80,
@@ -29,7 +29,7 @@
   },
   "g3-fast.yaml": {
    "nodes": 80,
-   "v2ray_links": 74
+   "v2ray_links": 71
   },
   "g4-fast-clean.yaml": {
    "nodes": 80,
@@ -40,12 +40,12 @@
    "v2ray_links": 50
   },
   "jp.yaml": {
-   "nodes": 52,
-   "v2ray_links": 52
+   "nodes": 45,
+   "v2ray_links": 45
   },
   "us.yaml": {
    "nodes": 60,
-   "v2ray_links": 57
+   "v2ray_links": 55
   },
   "hk.yaml": {
    "nodes": 21,
@@ -61,7 +61,7 @@
   },
   "clash.yaml": {
    "nodes": 250,
-   "v2ray_links": 240,
+   "v2ray_links": 230,
    "proxy_groups": {
     "家宽干净": 80,
     "非家宽干净": 80,
